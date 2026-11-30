@@ -1109,7 +1109,13 @@
       "createFailed": "Plan nije bilo moguće stvoriti",
       "applyFailed": "Plan nije bilo moguće primijeniti",
       "updateFailed": "Ažuriranje plana nije uspjelo",
-      "defaultName": "Plan {{n}}"
+      "defaultName": "Plan {{n}}",
+      "timesOnly": "__TODO__",
+      "timesOnlyTip": "__TODO__",
+      "timesOnlyTitle": "__TODO__",
+      "timesOnlyQuery": "__TODO__",
+      "timesOnlySaved": "__TODO__",
+      "recovery": "__TODO__"
     },
     "drying": "Sušenje",
     "lockSchedule": "Zaključaj na ovaj termin",
@@ -1219,7 +1225,8 @@
         "pendingUntil": "Još nije odlučeno — spreman {{time}}",
         "searchFor": "Istakni mečeve igrača {{name}} na mreži",
         "locateFeeder": "Prikaži {{label}} na mreži",
-        "feederNotDrawn": "Taj meč nije na mreži ovog dana"
+        "feederNotDrawn": "Taj meč nije na mreži ovog dana",
+        "openCard": "__TODO__"
       },
       "heading": "Inspektor",
       "back": "Natrag na radnje",
@@ -1237,7 +1244,9 @@
           "default": "zadano u factoryju — nisu priložena pravila rasporeda",
           "eventTiming": "__TODO__"
         }
-      }
+      },
+      "detach": "__TODO__",
+      "detachInspector": "__TODO__"
     },
     "byeScheduledTitle": "Meč je u rasporedu",
     "byeScheduledBody": "Ovaj meč već ima podatke u rasporedu. Dodjela BYE-a ostavit će termin na terenu zauzetim ako ga ne uklonite.",
@@ -1376,7 +1385,47 @@
       "notAfter": "__TODO__",
       "notBefore": "__TODO__",
       "linkedMatchUp": "__TODO__"
-    }
+    },
+    "recovery": {
+      "title": "__TODO__",
+      "intro": "__TODO__",
+      "none": "__TODO__",
+      "scheduler": "__TODO__",
+      "profileScheduler": "__TODO__",
+      "gridScheduler": "__TODO__",
+      "gridTiming": "__TODO__",
+      "singlesLimit": "__TODO__",
+      "tournamentLimits": "__TODO__",
+      "ready": "__TODO__",
+      "finish": "__TODO__",
+      "carryoverFinish": "__TODO__",
+      "carryoverNotPlaced": "__TODO__",
+      "startsHold": "__TODO__",
+      "beyond_one": "__TODO__",
+      "beyond_few": "__TODO__",
+      "beyond_other": "__TODO__",
+      "carryoverGroup": "__TODO__",
+      "noStartGroup": "__TODO__",
+      "anotherDay": "__TODO__",
+      "holds": "__TODO__",
+      "assumptions": "__TODO__",
+      "assumption": "__TODO__",
+      "defaultFormat": "__TODO__",
+      "unknownMinutes_one": "__TODO__",
+      "unknownMinutes_few": "__TODO__",
+      "unknownMinutes_other": "__TODO__",
+      "locked_one": "__TODO__",
+      "locked_few": "__TODO__",
+      "locked_other": "__TODO__",
+      "pacing": "__TODO__",
+      "saveAsPlan": "__TODO__",
+      "planName": "__TODO__",
+      "gridPlanName": "__TODO__",
+      "saved": "__TODO__",
+      "saveFailed": "__TODO__",
+      "failed": "__TODO__"
+    },
+    "markMatchesInProgress": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Čujna opscenost",
@@ -2434,7 +2483,16 @@
     "setTimeZone": "Postavi vremensku zonu",
     "setTimeZoneDetected": "(otkriveno: {{zone}})",
     "practiceNoneAllocated": "Ništa nije dodijeljeno",
-    "categoriesUndefined": "__TODO__"
+    "categoriesUndefined": "__TODO__",
+    "chartView": "__TODO__",
+    "registration": "__TODO__",
+    "noRegisteredPlayers": "__TODO__",
+    "playersSignedIn": "__TODO__",
+    "signInCount": "__TODO__",
+    "playersBySex": "__TODO__",
+    "entriesByCategory": "__TODO__",
+    "ageInYear": "__TODO__",
+    "unspecified": "__TODO__"
   },
   "drawers": {
     "editTournament": {
@@ -2875,7 +2933,7 @@
       "decisive": "Jednostran",
       "walkover": "Walkover / Diskvalifikacija",
       "showTodayView": "Prikaži današnji pregled",
-      "showCompetitivenessView": "Prikaži izjednačenost",
+      "showCompetitivenessView": "__STALE__Prikaži izjednačenost",
       "called": "Pozvano",
       "scheduleLocked": "Raspored zaključan",
       "hotkeyScoring": "Unos rezultata tipkovnim prečacima",
@@ -2887,7 +2945,8 @@
       "anyStatusDetail": "__TODO__",
       "statusStripLabel": "__TODO__",
       "eventLabel": "__TODO__",
-      "flightLabel": "__TODO__"
+      "flightLabel": "__TODO__",
+      "showStatusBar": "__TODO__"
     },
     "schedule": {
       "searchParticipants": "Pretraži sudionike",
@@ -3383,7 +3442,14 @@
       "exportStatCrew": "__TODO__",
       "statCrewNotComplete": "__TODO__",
       "statCrewAmbiguous": "__TODO__",
-      "statCrewFailed": "__TODO__"
+      "statCrewFailed": "__TODO__",
+      "decidedBy": "__TODO__",
+      "decisionMethods": {
+        "SHOOTOUT": "__TODO__",
+        "COMPETITION_RULE": "__TODO__",
+        "LOTS": "__TODO__",
+        "OFFICIAL_DECISION": "__TODO__"
+      }
     }
   },
   "publishing": {

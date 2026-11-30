@@ -932,7 +932,13 @@
       "createFailed": "Der Plan konnte nicht erstellt werden",
       "applyFailed": "Der Plan konnte nicht angewendet werden",
       "updateFailed": "Aktualisierung des Plans fehlgeschlagen",
-      "defaultName": "Plan {{n}}"
+      "defaultName": "Plan {{n}}",
+      "timesOnly": "__TODO__",
+      "timesOnlyTip": "__TODO__",
+      "timesOnlyTitle": "__TODO__",
+      "timesOnlyQuery": "__TODO__",
+      "timesOnlySaved": "__TODO__",
+      "recovery": "__TODO__"
     },
     "drying": "Trocknung",
     "lockSchedule": "Auf diesen Slot sperren",
@@ -1037,7 +1043,8 @@
         "pendingUntil": "Noch offen — bereit {{time}}",
         "searchFor": "Matches von {{name}} im Raster hervorheben",
         "locateFeeder": "{{label}} im Raster anzeigen",
-        "feederNotDrawn": "Dieses Match ist nicht im Raster dieses Tages"
+        "feederNotDrawn": "Dieses Match ist nicht im Raster dieses Tages",
+        "openCard": "__TODO__"
       },
       "heading": "Inspektor",
       "back": "Zurück zu den Aktionen",
@@ -1055,7 +1062,9 @@
           "default": "Factory-Standard — keine Spielplanungsrichtlinie angehängt",
           "eventTiming": "__TODO__"
         }
-      }
+      },
+      "detach": "__TODO__",
+      "detachInspector": "__TODO__"
     },
     "byeScheduledTitle": "Das Match ist angesetzt",
     "byeScheduledBody": "Dieses Match hat bereits Spielplandaten. Die Zuweisung eines BYE lässt den Platzslot belegt, sofern Sie ihn nicht entfernen.",
@@ -1189,7 +1198,44 @@
       "notAfter": "__TODO__",
       "notBefore": "__TODO__",
       "linkedMatchUp": "__TODO__"
-    }
+    },
+    "recovery": {
+      "title": "__TODO__",
+      "intro": "__TODO__",
+      "none": "__TODO__",
+      "scheduler": "__TODO__",
+      "profileScheduler": "__TODO__",
+      "gridScheduler": "__TODO__",
+      "gridTiming": "__TODO__",
+      "singlesLimit": "__TODO__",
+      "tournamentLimits": "__TODO__",
+      "ready": "__TODO__",
+      "finish": "__TODO__",
+      "carryoverFinish": "__TODO__",
+      "carryoverNotPlaced": "__TODO__",
+      "startsHold": "__TODO__",
+      "beyond_one": "__TODO__",
+      "beyond_other": "__TODO__",
+      "carryoverGroup": "__TODO__",
+      "noStartGroup": "__TODO__",
+      "anotherDay": "__TODO__",
+      "holds": "__TODO__",
+      "assumptions": "__TODO__",
+      "assumption": "__TODO__",
+      "defaultFormat": "__TODO__",
+      "unknownMinutes_one": "__TODO__",
+      "unknownMinutes_other": "__TODO__",
+      "locked_one": "__TODO__",
+      "locked_other": "__TODO__",
+      "pacing": "__TODO__",
+      "saveAsPlan": "__TODO__",
+      "planName": "__TODO__",
+      "gridPlanName": "__TODO__",
+      "saved": "__TODO__",
+      "saveFailed": "__TODO__",
+      "failed": "__TODO__"
+    },
+    "markMatchesInProgress": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Hörbare Obszönität",
@@ -2233,7 +2279,16 @@
     "setTimeZone": "Zeitzone festlegen",
     "setTimeZoneDetected": "(erkannt: {{zone}})",
     "practiceNoneAllocated": "Keine zugewiesen",
-    "categoriesUndefined": "__TODO__"
+    "categoriesUndefined": "__TODO__",
+    "chartView": "__TODO__",
+    "registration": "__TODO__",
+    "noRegisteredPlayers": "__TODO__",
+    "playersSignedIn": "__TODO__",
+    "signInCount": "__TODO__",
+    "playersBySex": "__TODO__",
+    "entriesByCategory": "__TODO__",
+    "ageInYear": "__TODO__",
+    "unspecified": "__TODO__"
   },
   "drawers": {
     "editTournament": {
@@ -2670,7 +2725,7 @@
       "decisive": "Eindeutig",
       "walkover": "Walkover / Disqualifiziert",
       "showTodayView": "Tagesansicht anzeigen",
-      "showCompetitivenessView": "Wettbewerbsdichte anzeigen",
+      "showCompetitivenessView": "__STALE__Wettbewerbsdichte anzeigen",
       "called": "Aufgerufen",
       "scheduleLocked": "Spielplan gesperrt",
       "hotkeyScoring": "Ergebniseingabe per Tastenkürzel",
@@ -2682,7 +2737,8 @@
       "anyStatusDetail": "__TODO__",
       "statusStripLabel": "__TODO__",
       "eventLabel": "__TODO__",
-      "flightLabel": "__TODO__"
+      "flightLabel": "__TODO__",
+      "showStatusBar": "__TODO__"
     },
     "schedule": {
       "searchParticipants": "Teilnehmer suchen",
@@ -3169,7 +3225,14 @@
       "exportStatCrew": "__TODO__",
       "statCrewNotComplete": "__TODO__",
       "statCrewAmbiguous": "__TODO__",
-      "statCrewFailed": "__TODO__"
+      "statCrewFailed": "__TODO__",
+      "decidedBy": "__TODO__",
+      "decisionMethods": {
+        "SHOOTOUT": "__TODO__",
+        "COMPETITION_RULE": "__TODO__",
+        "LOTS": "__TODO__",
+        "OFFICIAL_DECISION": "__TODO__"
+      }
     }
   },
   "publishing": {
