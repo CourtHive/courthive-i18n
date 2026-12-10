@@ -1411,7 +1411,11 @@
       "saveFailed": "Could not save the recovery plan",
       "failed": "Could not project the day"
     },
-    "markMatchesInProgress": "Mark matches in progress ({{count}})"
+    "markMatchesInProgress": "Mark matches in progress ({{count}})",
+    "sendMatchUp": "Send {{matchUp}} to court",
+    "courtQueue": "Queue",
+    "noSendCourts": "No courts available",
+    "sendUnavailable": "The placement is no longer available. Choose a court again."
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Audible Obscenity",
@@ -5694,5 +5698,14 @@
     "adminMail": "Inbox notification",
     "bug": "Bug report",
     "suggestion": "Suggestion"
+  },
+  "versionNotice": {
+    "update": "Update",
+    "available": "TMX {{deployed}} is available. Click Update to reload.",
+    "cached": "A new version of TMX is ready. Click Update to reload.",
+    "patch": "Factory patch mismatch. TMX uses {{client}} and the server uses {{server}}. You can continue editing.",
+    "minor": "Factory minor version mismatch. TMX uses {{client}} and the server uses {{server}}. You can continue editing.",
+    "major": "Factory major version mismatch. TMX uses {{client}} and the server uses {{server}}.",
+    "blocked": "Tournament changes are blocked until TMX and the server use the same major factory version."
   }
 }
