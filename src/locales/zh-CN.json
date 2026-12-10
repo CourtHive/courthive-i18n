@@ -1104,7 +1104,13 @@
       "createFailed": "无法创建方案",
       "applyFailed": "无法应用方案",
       "updateFailed": "方案更新失败",
-      "defaultName": "方案 {{n}}"
+      "defaultName": "方案 {{n}}",
+      "timesOnly": "__TODO__",
+      "timesOnlyTip": "__TODO__",
+      "timesOnlyTitle": "__TODO__",
+      "timesOnlyQuery": "__TODO__",
+      "timesOnlySaved": "__TODO__",
+      "recovery": "__TODO__"
     },
     "drying": "场地晾干中",
     "lockSchedule": "锁定到此时段",
@@ -1209,7 +1215,8 @@
         "pendingUntil": "尚未确定 — {{time}} 可就绪",
         "searchFor": "在网格中高亮 {{name}} 的比赛",
         "locateFeeder": "在网格中显示 {{label}}",
-        "feederNotDrawn": "该比赛不在本日网格中"
+        "feederNotDrawn": "该比赛不在本日网格中",
+        "openCard": "__TODO__"
       },
       "heading": "检查面板",
       "back": "返回操作",
@@ -1227,7 +1234,9 @@
           "default": "系统默认 — 未附加排程策略",
           "eventTiming": "__TODO__"
         }
-      }
+      },
+      "detach": "__TODO__",
+      "detachInspector": "__TODO__"
     },
     "byeScheduledTitle": "该比赛已排程",
     "byeScheduledBody": "这场比赛已有排程信息。若不移除，指定轮空后球场时段仍会被占用。",
@@ -1361,7 +1370,44 @@
       "notAfter": "__TODO__",
       "notBefore": "__TODO__",
       "linkedMatchUp": "__TODO__"
-    }
+    },
+    "recovery": {
+      "title": "__TODO__",
+      "intro": "__TODO__",
+      "none": "__TODO__",
+      "scheduler": "__TODO__",
+      "profileScheduler": "__TODO__",
+      "gridScheduler": "__TODO__",
+      "gridTiming": "__TODO__",
+      "singlesLimit": "__TODO__",
+      "tournamentLimits": "__TODO__",
+      "ready": "__TODO__",
+      "finish": "__TODO__",
+      "carryoverFinish": "__TODO__",
+      "carryoverNotPlaced": "__TODO__",
+      "startsHold": "__TODO__",
+      "beyond_other": "__TODO__",
+      "beyond_one": "__TODO__",
+      "carryoverGroup": "__TODO__",
+      "noStartGroup": "__TODO__",
+      "anotherDay": "__TODO__",
+      "holds": "__TODO__",
+      "assumptions": "__TODO__",
+      "assumption": "__TODO__",
+      "defaultFormat": "__TODO__",
+      "unknownMinutes_other": "__TODO__",
+      "unknownMinutes_one": "__TODO__",
+      "locked_other": "__TODO__",
+      "locked_one": "__TODO__",
+      "pacing": "__TODO__",
+      "saveAsPlan": "__TODO__",
+      "planName": "__TODO__",
+      "gridPlanName": "__TODO__",
+      "saved": "__TODO__",
+      "saveFailed": "__TODO__",
+      "failed": "__TODO__"
+    },
+    "markMatchesInProgress": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "言语猥亵",
@@ -2405,7 +2451,16 @@
     "setTimeZone": "设置时区",
     "setTimeZoneDetected": "（检测到：{{zone}}）",
     "practiceNoneAllocated": "未分配",
-    "categoriesUndefined": "__TODO__"
+    "categoriesUndefined": "__TODO__",
+    "chartView": "__TODO__",
+    "registration": "__TODO__",
+    "noRegisteredPlayers": "__TODO__",
+    "playersSignedIn": "__TODO__",
+    "signInCount": "__TODO__",
+    "playersBySex": "__TODO__",
+    "entriesByCategory": "__TODO__",
+    "ageInYear": "__TODO__",
+    "unspecified": "__TODO__"
   },
   "drawers": {
     "editTournament": {
@@ -2537,7 +2592,13 @@
       "qualifyingEntriesNotPlaced_one": "__TODO__",
       "insufficientPositions_other": "__TODO__",
       "insufficientPositions_one": "__TODO__",
-      "qualifyingDrawTooSmall": "__TODO__"
+      "qualifyingDrawTooSmall": "__TODO__",
+      "qualifyingGroupMethod": "__TODO__",
+      "qualifyingGroupSeeded": "__TODO__",
+      "qualifyingGroupRandom": "__TODO__",
+      "qualifyingGroupOperator": "__TODO__",
+      "qualifyingGroupHelp": "__TODO__",
+      "qualifyingGroupNoScale": "__TODO__"
     }
   },
   "toasts": {
@@ -2842,7 +2903,7 @@
       "decisive": "一边倒",
       "walkover": "轮空获胜 / 判负",
       "showTodayView": "显示今日视图",
-      "showCompetitivenessView": "显示竞争激烈度",
+      "showCompetitivenessView": "__STALE__显示竞争激烈度",
       "called": "已叫场",
       "scheduleLocked": "赛程已锁定",
       "hotkeyScoring": "快捷键比分录入",
@@ -2854,7 +2915,8 @@
       "anyStatusDetail": "__TODO__",
       "statusStripLabel": "__TODO__",
       "eventLabel": "__TODO__",
-      "flightLabel": "__TODO__"
+      "flightLabel": "__TODO__",
+      "showStatusBar": "__TODO__"
     },
     "schedule": {
       "searchParticipants": "搜索参赛者",
@@ -3105,7 +3167,10 @@
         "recalculateStats": "重新计算统计",
         "deleteDrawAndFlight": "__TODO__",
         "resetStructure": "__TODO__",
-        "placeQualifiers": "__TODO__"
+        "placeQualifiers": "__TODO__",
+        "selectForStructure": "__TODO__",
+        "noUnplacedParticipants": "__TODO__",
+        "noPositionAssignments": "__TODO__"
       },
       "placeQualifiers": {
         "title": "__TODO__",
@@ -3341,7 +3406,14 @@
       "exportStatCrew": "__TODO__",
       "statCrewNotComplete": "__TODO__",
       "statCrewAmbiguous": "__TODO__",
-      "statCrewFailed": "__TODO__"
+      "statCrewFailed": "__TODO__",
+      "decidedBy": "__TODO__",
+      "decisionMethods": {
+        "SHOOTOUT": "__TODO__",
+        "COMPETITION_RULE": "__TODO__",
+        "LOTS": "__TODO__",
+        "OFFICIAL_DECISION": "__TODO__"
+      }
     }
   },
   "publishing": {
