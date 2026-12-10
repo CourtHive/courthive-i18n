@@ -1110,7 +1110,13 @@
       "createFailed": "Plán se nepodařilo vytvořit",
       "applyFailed": "Plán se nepodařilo použít",
       "updateFailed": "Aktualizace plánu selhala",
-      "defaultName": "Plán {{n}}"
+      "defaultName": "Plán {{n}}",
+      "timesOnly": "__TODO__",
+      "timesOnlyTip": "__TODO__",
+      "timesOnlyTitle": "__TODO__",
+      "timesOnlyQuery": "__TODO__",
+      "timesOnlySaved": "__TODO__",
+      "recovery": "__TODO__"
     },
     "drying": "Sušení",
     "lockSchedule": "Zamknout na tento slot",
@@ -1225,7 +1231,8 @@
         "pendingUntil": "Ještě nerozhodnuto — připraven {{time}}",
         "searchFor": "Zvýraznit zápasy hráče {{name}} v mřížce",
         "locateFeeder": "Zobrazit {{label}} v mřížce",
-        "feederNotDrawn": "Tento zápas není v mřížce tohoto dne"
+        "feederNotDrawn": "Tento zápas není v mřížce tohoto dne",
+        "openCard": "__TODO__"
       },
       "heading": "Inspektor",
       "back": "Zpět na akce",
@@ -1243,7 +1250,9 @@
           "default": "výchozí nastavení factory — žádné pravidlo rozpisu není připojeno",
           "eventTiming": "__TODO__"
         }
-      }
+      },
+      "detach": "__TODO__",
+      "detachInspector": "__TODO__"
     },
     "byeScheduledTitle": "Zápas je v rozpisu",
     "byeScheduledBody": "Tento zápas už má údaje v rozpisu. Přiřazení BYE ponechá slot na kurtu obsazený, dokud jej neodeberete.",
@@ -1387,7 +1396,50 @@
       "notAfter": "__TODO__",
       "notBefore": "__TODO__",
       "linkedMatchUp": "__TODO__"
-    }
+    },
+    "recovery": {
+      "title": "__TODO__",
+      "intro": "__TODO__",
+      "none": "__TODO__",
+      "scheduler": "__TODO__",
+      "profileScheduler": "__TODO__",
+      "gridScheduler": "__TODO__",
+      "gridTiming": "__TODO__",
+      "singlesLimit": "__TODO__",
+      "tournamentLimits": "__TODO__",
+      "ready": "__TODO__",
+      "finish": "__TODO__",
+      "carryoverFinish": "__TODO__",
+      "carryoverNotPlaced": "__TODO__",
+      "startsHold": "__TODO__",
+      "beyond_one": "__TODO__",
+      "beyond_few": "__TODO__",
+      "beyond_many": "__TODO__",
+      "beyond_other": "__TODO__",
+      "carryoverGroup": "__TODO__",
+      "noStartGroup": "__TODO__",
+      "anotherDay": "__TODO__",
+      "holds": "__TODO__",
+      "assumptions": "__TODO__",
+      "assumption": "__TODO__",
+      "defaultFormat": "__TODO__",
+      "unknownMinutes_one": "__TODO__",
+      "unknownMinutes_few": "__TODO__",
+      "unknownMinutes_many": "__TODO__",
+      "unknownMinutes_other": "__TODO__",
+      "locked_one": "__TODO__",
+      "locked_few": "__TODO__",
+      "locked_many": "__TODO__",
+      "locked_other": "__TODO__",
+      "pacing": "__TODO__",
+      "saveAsPlan": "__TODO__",
+      "planName": "__TODO__",
+      "gridPlanName": "__TODO__",
+      "saved": "__TODO__",
+      "saveFailed": "__TODO__",
+      "failed": "__TODO__"
+    },
+    "markMatchesInProgress": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Slyšitelná obscenita",
@@ -2459,7 +2511,16 @@
     "setTimeZone": "Nastavit časové pásmo",
     "setTimeZoneDetected": "(zjištěno: {{zone}})",
     "practiceNoneAllocated": "Nic nepřiděleno",
-    "categoriesUndefined": "__TODO__"
+    "categoriesUndefined": "__TODO__",
+    "chartView": "__TODO__",
+    "registration": "__TODO__",
+    "noRegisteredPlayers": "__TODO__",
+    "playersSignedIn": "__TODO__",
+    "signInCount": "__TODO__",
+    "playersBySex": "__TODO__",
+    "entriesByCategory": "__TODO__",
+    "ageInYear": "__TODO__",
+    "unspecified": "__TODO__"
   },
   "drawers": {
     "editTournament": {
@@ -2599,7 +2660,13 @@
       "insufficientPositions_few": "__TODO__",
       "insufficientPositions_many": "__TODO__",
       "insufficientPositions_other": "__TODO__",
-      "qualifyingDrawTooSmall": "__TODO__"
+      "qualifyingDrawTooSmall": "__TODO__",
+      "qualifyingGroupMethod": "__TODO__",
+      "qualifyingGroupSeeded": "__TODO__",
+      "qualifyingGroupRandom": "__TODO__",
+      "qualifyingGroupOperator": "__TODO__",
+      "qualifyingGroupHelp": "__TODO__",
+      "qualifyingGroupNoScale": "__TODO__"
     }
   },
   "toasts": {
@@ -2904,7 +2971,7 @@
       "decisive": "Jednoznačný",
       "walkover": "Walkover / Diskvalifikace",
       "showTodayView": "Zobrazit dnešní přehled",
-      "showCompetitivenessView": "Zobrazit vyrovnanost",
+      "showCompetitivenessView": "__STALE__Zobrazit vyrovnanost",
       "called": "Vyvoláno",
       "scheduleLocked": "Rozpis uzamčen",
       "hotkeyScoring": "Zadávání skóre klávesovými zkratkami",
@@ -2916,7 +2983,8 @@
       "anyStatusDetail": "__TODO__",
       "statusStripLabel": "__TODO__",
       "eventLabel": "__TODO__",
-      "flightLabel": "__TODO__"
+      "flightLabel": "__TODO__",
+      "showStatusBar": "__TODO__"
     },
     "schedule": {
       "searchParticipants": "Hledat účastníky",
@@ -3173,7 +3241,10 @@
         "recalculateStats": "Přepočítat statistiky",
         "deleteDrawAndFlight": "__TODO__",
         "resetStructure": "__TODO__",
-        "placeQualifiers": "__TODO__"
+        "placeQualifiers": "__TODO__",
+        "selectForStructure": "__TODO__",
+        "noUnplacedParticipants": "__TODO__",
+        "noPositionAssignments": "__TODO__"
       },
       "placeQualifiers": {
         "title": "__TODO__",
@@ -3421,7 +3492,14 @@
       "exportStatCrew": "__TODO__",
       "statCrewNotComplete": "__TODO__",
       "statCrewAmbiguous": "__TODO__",
-      "statCrewFailed": "__TODO__"
+      "statCrewFailed": "__TODO__",
+      "decidedBy": "__TODO__",
+      "decisionMethods": {
+        "SHOOTOUT": "__TODO__",
+        "COMPETITION_RULE": "__TODO__",
+        "LOTS": "__TODO__",
+        "OFFICIAL_DECISION": "__TODO__"
+      }
     }
   },
   "publishing": {

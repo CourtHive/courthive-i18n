@@ -936,7 +936,13 @@
       "createFailed": "تعذّر إنشاء الخطة",
       "applyFailed": "تعذّر تطبيق الخطة",
       "updateFailed": "فشل تحديث الخطة",
-      "defaultName": "خطة {{n}}"
+      "defaultName": "خطة {{n}}",
+      "timesOnly": "__TODO__",
+      "timesOnlyTip": "__TODO__",
+      "timesOnlyTitle": "__TODO__",
+      "timesOnlyQuery": "__TODO__",
+      "timesOnlySaved": "__TODO__",
+      "recovery": "__TODO__"
     },
     "drying": "تجفيف الملعب",
     "lockSchedule": "القفل على هذه الفترة",
@@ -1061,7 +1067,8 @@
         "pendingUntil": "لم يُحسم بعد — جاهز في {{time}}",
         "searchFor": "تمييز مباريات {{name}} على الشبكة",
         "locateFeeder": "إظهار {{label}} على الشبكة",
-        "feederNotDrawn": "هذه المباراة ليست على شبكة هذا اليوم"
+        "feederNotDrawn": "هذه المباراة ليست على شبكة هذا اليوم",
+        "openCard": "__TODO__"
       },
       "heading": "لوحة الفحص",
       "back": "العودة إلى الإجراءات",
@@ -1079,7 +1086,9 @@
           "default": "الافتراضي في factory — لا توجد سياسة جدولة مرفقة",
           "eventTiming": "__TODO__"
         }
-      }
+      },
+      "detach": "__TODO__",
+      "detachInspector": "__TODO__"
     },
     "byeScheduledTitle": "المباراة مجدولة",
     "byeScheduledBody": "هذه المباراة لديها بيانات جدولة بالفعل. إسناد BYE سيُبقي فترة الملعب مشغولة ما لم تُزلها.",
@@ -1233,7 +1242,56 @@
       "notAfter": "__TODO__",
       "notBefore": "__TODO__",
       "linkedMatchUp": "__TODO__"
-    }
+    },
+    "recovery": {
+      "title": "__TODO__",
+      "intro": "__TODO__",
+      "none": "__TODO__",
+      "scheduler": "__TODO__",
+      "profileScheduler": "__TODO__",
+      "gridScheduler": "__TODO__",
+      "gridTiming": "__TODO__",
+      "singlesLimit": "__TODO__",
+      "tournamentLimits": "__TODO__",
+      "ready": "__TODO__",
+      "finish": "__TODO__",
+      "carryoverFinish": "__TODO__",
+      "carryoverNotPlaced": "__TODO__",
+      "startsHold": "__TODO__",
+      "beyond_zero": "__TODO__",
+      "beyond_one": "__TODO__",
+      "beyond_two": "__TODO__",
+      "beyond_few": "__TODO__",
+      "beyond_many": "__TODO__",
+      "beyond_other": "__TODO__",
+      "carryoverGroup": "__TODO__",
+      "noStartGroup": "__TODO__",
+      "anotherDay": "__TODO__",
+      "holds": "__TODO__",
+      "assumptions": "__TODO__",
+      "assumption": "__TODO__",
+      "defaultFormat": "__TODO__",
+      "unknownMinutes_zero": "__TODO__",
+      "unknownMinutes_one": "__TODO__",
+      "unknownMinutes_two": "__TODO__",
+      "unknownMinutes_few": "__TODO__",
+      "unknownMinutes_many": "__TODO__",
+      "unknownMinutes_other": "__TODO__",
+      "locked_zero": "__TODO__",
+      "locked_one": "__TODO__",
+      "locked_two": "__TODO__",
+      "locked_few": "__TODO__",
+      "locked_many": "__TODO__",
+      "locked_other": "__TODO__",
+      "pacing": "__TODO__",
+      "saveAsPlan": "__TODO__",
+      "planName": "__TODO__",
+      "gridPlanName": "__TODO__",
+      "saved": "__TODO__",
+      "saveFailed": "__TODO__",
+      "failed": "__TODO__"
+    },
+    "markMatchesInProgress": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "سباب مسموع",
@@ -2333,7 +2391,16 @@
     "setTimeZone": "تعيين المنطقة الزمنية",
     "setTimeZoneDetected": "(المكتشفة: {{zone}})",
     "practiceNoneAllocated": "لم يُخصَّص شيء",
-    "categoriesUndefined": "__TODO__"
+    "categoriesUndefined": "__TODO__",
+    "chartView": "__TODO__",
+    "registration": "__TODO__",
+    "noRegisteredPlayers": "__TODO__",
+    "playersSignedIn": "__TODO__",
+    "signInCount": "__TODO__",
+    "playersBySex": "__TODO__",
+    "entriesByCategory": "__TODO__",
+    "ageInYear": "__TODO__",
+    "unspecified": "__TODO__"
   },
   "drawers": {
     "editTournament": {
@@ -2481,7 +2548,13 @@
       "insufficientPositions_few": "__TODO__",
       "insufficientPositions_many": "__TODO__",
       "insufficientPositions_other": "__TODO__",
-      "qualifyingDrawTooSmall": "__TODO__"
+      "qualifyingDrawTooSmall": "__TODO__",
+      "qualifyingGroupMethod": "__TODO__",
+      "qualifyingGroupSeeded": "__TODO__",
+      "qualifyingGroupRandom": "__TODO__",
+      "qualifyingGroupOperator": "__TODO__",
+      "qualifyingGroupHelp": "__TODO__",
+      "qualifyingGroupNoScale": "__TODO__"
     }
   },
   "toasts": {
@@ -2786,7 +2859,7 @@
       "decisive": "حاسمة",
       "walkover": "فوز بدون لعب / خسارة بالانسحاب",
       "showTodayView": "عرض اليوم",
-      "showCompetitivenessView": "عرض درجة التكافؤ",
+      "showCompetitivenessView": "__STALE__عرض درجة التكافؤ",
       "called": "تم النداء",
       "scheduleLocked": "الجدول مقفل",
       "hotkeyScoring": "إدخال النتيجة بمفاتيح الاختصار",
@@ -2798,7 +2871,8 @@
       "anyStatusDetail": "__TODO__",
       "statusStripLabel": "__TODO__",
       "eventLabel": "__TODO__",
-      "flightLabel": "__TODO__"
+      "flightLabel": "__TODO__",
+      "showStatusBar": "__TODO__"
     },
     "schedule": {
       "searchParticipants": "البحث عن مشاركين",
@@ -3061,7 +3135,10 @@
         "recalculateStats": "إعادة حساب الإحصائيات",
         "deleteDrawAndFlight": "__TODO__",
         "resetStructure": "__TODO__",
-        "placeQualifiers": "__TODO__"
+        "placeQualifiers": "__TODO__",
+        "selectForStructure": "__TODO__",
+        "noUnplacedParticipants": "__TODO__",
+        "noPositionAssignments": "__TODO__"
       },
       "placeQualifiers": {
         "title": "__TODO__",
@@ -3321,7 +3398,14 @@
       "exportStatCrew": "__TODO__",
       "statCrewNotComplete": "__TODO__",
       "statCrewAmbiguous": "__TODO__",
-      "statCrewFailed": "__TODO__"
+      "statCrewFailed": "__TODO__",
+      "decidedBy": "__TODO__",
+      "decisionMethods": {
+        "SHOOTOUT": "__TODO__",
+        "COMPETITION_RULE": "__TODO__",
+        "LOTS": "__TODO__",
+        "OFFICIAL_DECISION": "__TODO__"
+      }
     }
   },
   "publishing": {

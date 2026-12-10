@@ -933,7 +933,13 @@
       "createFailed": "Não foi possível criar o plano",
       "applyFailed": "Não foi possível aplicar o plano",
       "updateFailed": "Falha ao atualizar o plano",
-      "defaultName": "Plano {{n}}"
+      "defaultName": "Plano {{n}}",
+      "timesOnly": "__TODO__",
+      "timesOnlyTip": "__TODO__",
+      "timesOnlyTitle": "__TODO__",
+      "timesOnlyQuery": "__TODO__",
+      "timesOnlySaved": "__TODO__",
+      "recovery": "__TODO__"
     },
     "drying": "Secando",
     "lockSchedule": "Bloquear neste horário",
@@ -1043,7 +1049,8 @@
         "pendingUntil": "Ainda a definir — pronto às {{time}}",
         "searchFor": "Destacar as partidas de {{name}} na grade",
         "locateFeeder": "Mostrar {{label}} na grade",
-        "feederNotDrawn": "Essa partida não está na grade deste dia"
+        "feederNotDrawn": "Essa partida não está na grade deste dia",
+        "openCard": "__TODO__"
       },
       "heading": "Inspetor",
       "back": "Voltar às ações",
@@ -1061,7 +1068,9 @@
           "default": "padrão do factory — nenhuma política de programação anexada",
           "eventTiming": "__TODO__"
         }
-      }
+      },
+      "detach": "__TODO__",
+      "detachInspector": "__TODO__"
     },
     "byeScheduledTitle": "A partida está programada",
     "byeScheduledBody": "Esta partida já tem informações de programação. Atribuir um BYE deixará o horário da quadra ocupado se você não o remover.",
@@ -1200,7 +1209,47 @@
       "notAfter": "__TODO__",
       "notBefore": "__TODO__",
       "linkedMatchUp": "__TODO__"
-    }
+    },
+    "recovery": {
+      "title": "__TODO__",
+      "intro": "__TODO__",
+      "none": "__TODO__",
+      "scheduler": "__TODO__",
+      "profileScheduler": "__TODO__",
+      "gridScheduler": "__TODO__",
+      "gridTiming": "__TODO__",
+      "singlesLimit": "__TODO__",
+      "tournamentLimits": "__TODO__",
+      "ready": "__TODO__",
+      "finish": "__TODO__",
+      "carryoverFinish": "__TODO__",
+      "carryoverNotPlaced": "__TODO__",
+      "startsHold": "__TODO__",
+      "beyond_one": "__TODO__",
+      "beyond_many": "__TODO__",
+      "beyond_other": "__TODO__",
+      "carryoverGroup": "__TODO__",
+      "noStartGroup": "__TODO__",
+      "anotherDay": "__TODO__",
+      "holds": "__TODO__",
+      "assumptions": "__TODO__",
+      "assumption": "__TODO__",
+      "defaultFormat": "__TODO__",
+      "unknownMinutes_one": "__TODO__",
+      "unknownMinutes_many": "__TODO__",
+      "unknownMinutes_other": "__TODO__",
+      "locked_one": "__TODO__",
+      "locked_many": "__TODO__",
+      "locked_other": "__TODO__",
+      "pacing": "__TODO__",
+      "saveAsPlan": "__TODO__",
+      "planName": "__TODO__",
+      "gridPlanName": "__TODO__",
+      "saved": "__TODO__",
+      "saveFailed": "__TODO__",
+      "failed": "__TODO__"
+    },
+    "markMatchesInProgress": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Obscenidade Audível",
@@ -2258,7 +2307,16 @@
     "setTimeZone": "Definir fuso horário",
     "setTimeZoneDetected": "(detectado: {{zone}})",
     "practiceNoneAllocated": "Nenhuma alocada",
-    "categoriesUndefined": "__TODO__"
+    "categoriesUndefined": "__TODO__",
+    "chartView": "__TODO__",
+    "registration": "__TODO__",
+    "noRegisteredPlayers": "__TODO__",
+    "playersSignedIn": "__TODO__",
+    "signInCount": "__TODO__",
+    "playersBySex": "__TODO__",
+    "entriesByCategory": "__TODO__",
+    "ageInYear": "__TODO__",
+    "unspecified": "__TODO__"
   },
   "drawers": {
     "editTournament": {
@@ -2394,7 +2452,13 @@
       "insufficientPositions_one": "__TODO__",
       "insufficientPositions_many": "__TODO__",
       "insufficientPositions_other": "__TODO__",
-      "qualifyingDrawTooSmall": "__TODO__"
+      "qualifyingDrawTooSmall": "__TODO__",
+      "qualifyingGroupMethod": "__TODO__",
+      "qualifyingGroupSeeded": "__TODO__",
+      "qualifyingGroupRandom": "__TODO__",
+      "qualifyingGroupOperator": "__TODO__",
+      "qualifyingGroupHelp": "__TODO__",
+      "qualifyingGroupNoScale": "__TODO__"
     }
   },
   "toasts": {
@@ -2699,7 +2763,7 @@
       "decisive": "Decisiva",
       "walkover": "Walkover / Desclassificado",
       "showTodayView": "Mostrar a visão de hoje",
-      "showCompetitivenessView": "Mostrar competitividade",
+      "showCompetitivenessView": "__STALE__Mostrar competitividade",
       "called": "Chamada",
       "scheduleLocked": "Programação bloqueada",
       "hotkeyScoring": "Lançamento de placar por atalhos",
@@ -2711,7 +2775,8 @@
       "anyStatusDetail": "__TODO__",
       "statusStripLabel": "__TODO__",
       "eventLabel": "__TODO__",
-      "flightLabel": "__TODO__"
+      "flightLabel": "__TODO__",
+      "showStatusBar": "__TODO__"
     },
     "schedule": {
       "searchParticipants": "Buscar participantes",
@@ -2965,7 +3030,10 @@
         "recalculateStats": "Recalcular estatísticas",
         "deleteDrawAndFlight": "__TODO__",
         "resetStructure": "__TODO__",
-        "placeQualifiers": "__TODO__"
+        "placeQualifiers": "__TODO__",
+        "selectForStructure": "__TODO__",
+        "noUnplacedParticipants": "__TODO__",
+        "noPositionAssignments": "__TODO__"
       },
       "placeQualifiers": {
         "title": "__TODO__",
@@ -3207,7 +3275,14 @@
       "exportStatCrew": "__TODO__",
       "statCrewNotComplete": "__TODO__",
       "statCrewAmbiguous": "__TODO__",
-      "statCrewFailed": "__TODO__"
+      "statCrewFailed": "__TODO__",
+      "decidedBy": "__TODO__",
+      "decisionMethods": {
+        "SHOOTOUT": "__TODO__",
+        "COMPETITION_RULE": "__TODO__",
+        "LOTS": "__TODO__",
+        "OFFICIAL_DECISION": "__TODO__"
+      }
     }
   },
   "publishing": {

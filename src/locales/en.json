@@ -1108,7 +1108,13 @@
       "createFailed": "Could not create plan",
       "applyFailed": "Could not apply plan",
       "updateFailed": "Plan update failed",
-      "defaultName": "Plan {{n}}"
+      "defaultName": "Plan {{n}}",
+      "timesOnly": "Save times only",
+      "timesOnlyTip": "Keep this plan's times and remove its court assignments",
+      "timesOnlyTitle": "Save this plan as times only?",
+      "timesOnlyQuery": "Every planned match keeps its date and time and loses its court. Made official, it clears any court the match holds, including one left from an earlier day.",
+      "timesOnlySaved": "Plan saved as times only",
+      "recovery": "Plan recovery…"
     },
     "drying": "Drying",
     "lockSchedule": "Lock to this slot",
@@ -1213,7 +1219,8 @@
         "pendingUntil": "Still to be decided — ready {{time}}",
         "searchFor": "Highlight {{name}}'s matches on the grid",
         "locateFeeder": "Show {{label}} on the grid",
-        "feederNotDrawn": "That match is not on this day's grid"
+        "feederNotDrawn": "That match is not on this day's grid",
+        "openCard": "Open participant card for {{name}}"
       },
       "heading": "Inspector",
       "back": "Back to actions",
@@ -1231,7 +1238,9 @@
           "default": "factory default — no scheduling policy attached",
           "eventTiming": "set for this event"
         }
-      }
+      },
+      "detach": "Detach",
+      "detachInspector": "Detach inspector"
     },
     "byeScheduledTitle": "Match is scheduled",
     "byeScheduledBody": "This match already has scheduling information. Assigning a BYE will leave the court slot occupied unless you remove it.",
@@ -1365,7 +1374,44 @@
       "notAfter": "Days after {{date}} are not offered: {{matchUp}}, which this match feeds into, is scheduled {{when}}. Move or clear that match to schedule this one later.",
       "notBefore": "Days before {{date}} are not offered: {{matchUp}}, which feeds into this match, is scheduled {{when}}.",
       "linkedMatchUp": "a linked match"
-    }
+    },
+    "recovery": {
+      "title": "Plan recovery",
+      "intro": "Projects {{date}} with the matches carried over from earlier days, under both release policies. Nothing changes until you save a plan and make it official.",
+      "none": "No matches are carried over from an earlier day.",
+      "scheduler": "Projection scheduler",
+      "profileScheduler": "Profile (times only)",
+      "gridScheduler": "Court grid (times and courts)",
+      "gridTiming": "The grid assigns courts and order of play. Projected times use each assigned court’s availability and the scheduling policy.",
+      "singlesLimit": "Singles per player",
+      "tournamentLimits": "Tournament limits",
+      "ready": "Release as courts and players free up",
+      "finish": "Wait for the carryover to finish",
+      "carryoverFinish": "Carryover finishes at {{time}}",
+      "carryoverNotPlaced": "No carryover fits the day",
+      "startsHold": "{{hold}} of {{timed}} start times hold",
+      "beyond_one": "{{count}} of {{total}} needs another day",
+      "beyond_other": "{{count}} of {{total}} need another day",
+      "carryoverGroup": "Carried over",
+      "noStartGroup": "No start time",
+      "anotherDay": "Another day",
+      "holds": "holds",
+      "assumptions": "Assumptions in force",
+      "assumption": "{{format}}: {{average}} min, {{rest}} min rest",
+      "defaultFormat": "Default format",
+      "unknownMinutes_one": "{{count}} carried match has no known duration, so the finish may be early",
+      "unknownMinutes_other": "{{count}} carried matches have no known duration, so the finish may be early",
+      "locked_one": "{{count}} schedule-locked match stays as it is",
+      "locked_other": "{{count}} schedule-locked matches stay as they are",
+      "pacing": "The scheduler starts a round in waves as courts allow, so only a round's first matches can keep a shared start time.",
+      "saveAsPlan": "Save as plan",
+      "planName": "Recovery {{date}} · {{policy}}",
+      "gridPlanName": "Recovery {{date}} · {{policy}} · Court grid",
+      "saved": "Recovery plan saved. Review it here, then make it official.",
+      "saveFailed": "Could not save the recovery plan",
+      "failed": "Could not project the day"
+    },
+    "markMatchesInProgress": "Mark matches in progress ({{count}})"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Audible Obscenity",
@@ -2409,7 +2455,16 @@
     "setTimeZone": "Set time zone",
     "setTimeZoneDetected": "(detected: {{zone}})",
     "practiceNoneAllocated": "None allocated",
-    "categoriesUndefined": "Undefined, used by events: {{names}}"
+    "categoriesUndefined": "Undefined, used by events: {{names}}",
+    "chartView": "Overview chart",
+    "registration": "Registration",
+    "noRegisteredPlayers": "No players registered yet.",
+    "playersSignedIn": "Players signed in",
+    "signInCount": "{{signedIn}} of {{total}} players",
+    "playersBySex": "Players by sex",
+    "entriesByCategory": "Event entries by category",
+    "ageInYear": "Age in {{year}}",
+    "unspecified": "Unspecified"
   },
   "drawers": {
     "editTournament": {
@@ -2541,7 +2596,13 @@
       "qualifyingEntriesNotPlaced_other": "{{count}} qualifying entries were not placed in qualifying (draw size {{drawSize}}): {{names}}",
       "insufficientPositions_one": "{{entries}} entries for {{places}} places: 1 more than the draw can hold. Enlarge the draw, or move an entry to the alternates.",
       "insufficientPositions_other": "{{entries}} entries for {{places}} places: {{count}} more than the draw can hold. Enlarge the draw, or move entries to the alternates.",
-      "qualifyingDrawTooSmall": "A qualifying draw of {{drawSize}} cannot hold {{entriesCount}} qualifying entries. Choose a larger draw size or withdraw entries first."
+      "qualifyingDrawTooSmall": "A qualifying draw of {{drawSize}} cannot hold {{entriesCount}} qualifying entries. Choose a larger draw size or withdraw entries first.",
+      "qualifyingGroupMethod": "Qualifying distribution",
+      "qualifyingGroupSeeded": "Seeded",
+      "qualifyingGroupRandom": "Random",
+      "qualifyingGroupOperator": "Operator",
+      "qualifyingGroupHelp": "How the qualifying structures that feed the same round share their entries. Seeded orders them by {{scaleName}}; Operator leaves each structure for you to fill.",
+      "qualifyingGroupNoScale": "How the qualifying structures that feed the same round share their entries. Seeded is not available: no qualifying entry has a value for the active rating scale. Operator leaves each structure for you to fill."
     }
   },
   "toasts": {
@@ -2846,7 +2907,7 @@
       "decisive": "Decisive",
       "walkover": "Walkover / Defaulted",
       "showTodayView": "Show today view",
-      "showCompetitivenessView": "Show competitiveness",
+      "showCompetitivenessView": "Show competitiveness bar",
       "called": "Called",
       "scheduleLocked": "Schedule locked",
       "hotkeyScoring": "Hotkey score entry",
@@ -2856,9 +2917,10 @@
       "statusLabel": "Status",
       "statusDetailLabel": "Status detail",
       "anyStatusDetail": "Any detail",
-      "statusStripLabel": "Quick status filter",
+      "statusStripLabel": "Quick match filters",
       "eventLabel": "Event",
-      "flightLabel": "Flight"
+      "flightLabel": "Flight",
+      "showStatusBar": "Show match status bar"
     },
     "schedule": {
       "searchParticipants": "Search participants",
@@ -3109,7 +3171,10 @@
         "recalculateStats": "Recalculate stats",
         "deleteDrawAndFlight": "Delete draw and flight",
         "resetStructure": "Reset structure",
-        "placeQualifiers": "Place qualifiers"
+        "placeQualifiers": "Place qualifiers",
+        "selectForStructure": "Select participants for {{structureName}} (up to {{count}})",
+        "noUnplacedParticipants": "No unplaced participants are available for this structure",
+        "noPositionAssignments": "No position assignments generated"
       },
       "placeQualifiers": {
         "title": "Place qualifiers",
@@ -3345,7 +3410,14 @@
       "exportStatCrew": "Export StatCrew",
       "statCrewNotComplete": "StatCrew can be exported once the dual is complete",
       "statCrewAmbiguous": "These teams met more than once, so the StatCrew game cannot be told apart",
-      "statCrewFailed": "The StatCrew file could not be produced"
+      "statCrewFailed": "The StatCrew file could not be produced",
+      "decidedBy": "Decided by",
+      "decisionMethods": {
+        "SHOOTOUT": "Shootout",
+        "COMPETITION_RULE": "Competition rule",
+        "LOTS": "Lots",
+        "OFFICIAL_DECISION": "Official decision"
+      }
     }
   },
   "publishing": {
@@ -5025,7 +5097,7 @@
       "openSlotsTargetDrawSize": "{{open}} open places: target draw size {{limit}}, {{accepted}} accepted.",
       "openSlotsDrawPositions": "{{open}} open places: a draw of {{limit}}, {{accepted}} accepted.",
       "openSlotsSanctionedDrawSize": "{{open}} open places: sanctioned draw size {{limit}}, {{accepted}} accepted.",
-      "openSlotsHeld": "{{open}} open places: {{limit}} of {{drawPositions}} draw positions, after {{qualifiers}} for qualifiers and {{wildcards}} for wildcards; {{accepted}} accepted.",
+      "openSlotsHeld": "{{open}} open places: {{limit}} of {{drawPositions}} draw positions, after {{qualifierPositions}} for qualifiers and {{wildcards}} for wildcards; {{accepted}} accepted.",
       "noLimit": "This event sets no entries limit or draw size, so no open places are counted.",
       "count": "Alternates to promote (1 to {{max}})",
       "willPromote": "Will be promoted, in order:",
