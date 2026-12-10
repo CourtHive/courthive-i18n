@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.13.4](https://github.com/CourtHive/courthive-i18n/compare/v0.13.3...v0.13.4) (2026-12-10)
+
+
+### Bug Fixes
+
+* **i18n:** sync en.json from TMX ([27df95a](https://github.com/CourtHive/courthive-i18n/commit/27df95aef5e632c5be792b0fde030278a2fc2e72))
+* **i18n:** sync en.json from TMX ([#190](https://github.com/CourtHive/courthive-i18n/issues/190)) ([27df95a](https://github.com/CourtHive/courthive-i18n/commit/27df95aef5e632c5be792b0fde030278a2fc2e72))
+
 ## [0.13.3](https://github.com/CourtHive/courthive-i18n/compare/v0.13.2...v0.13.3) (2026-11-23)
 
 
