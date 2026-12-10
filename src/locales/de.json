@@ -1235,7 +1235,11 @@
       "saveFailed": "__TODO__",
       "failed": "__TODO__"
     },
-    "markMatchesInProgress": "__TODO__"
+    "markMatchesInProgress": "__TODO__",
+    "sendMatchUp": "__TODO__",
+    "courtQueue": "__TODO__",
+    "noSendCourts": "__TODO__",
+    "sendUnavailable": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Hörbare Obszönität",
@@ -5694,5 +5698,14 @@
     "adminMail": "__TODO__",
     "bug": "__TODO__",
     "suggestion": "__TODO__"
+  },
+  "versionNotice": {
+    "update": "__TODO__",
+    "available": "__TODO__",
+    "cached": "__TODO__",
+    "patch": "__TODO__",
+    "minor": "__TODO__",
+    "major": "__TODO__",
+    "blocked": "__TODO__"
   }
 }
