@@ -5694,5 +5694,33 @@
     "adminMail": "Inbox notification",
     "bug": "Bug report",
     "suggestion": "Suggestion"
+  },
+  "policyTemplates": {
+    "heading": "Templates",
+    "count_one": "{{count}} template to adopt",
+    "count_other": "{{count}} templates to adopt",
+    "intro": "A template is a starting point, not an authority. Adopting one copies it into a policy you own. Later changes to the template never change your copy.",
+    "adoptedHeading": "Adopted policies",
+    "adopt": "Adopt",
+    "adoptTitle": "Adopt {{template}}",
+    "adoptHint": "This copies the template into a policy your provider owns. You can change your copy by publishing a new version.",
+    "adopted": "Adopted as {{name}}",
+    "adoptedFrom": "Adopted from {{template}} v{{version}}",
+    "edited": "Edited",
+    "engineDefault": "The engine's default, maintained by CourtHive.",
+    "modelledOn": "Modelled on {{source}}.",
+    "notMaintained": "CourtHive does not keep it up to date with that source, and {{source}} has not endorsed it.",
+    "policyName": "Policy name",
+    "displayName": "Display name",
+    "displayNameHint": "Optional. Shown on tournaments that use it",
+    "version": "Version",
+    "pointsAuthority": "Points authority",
+    "pointsAuthorityHint": "The label on every point this policy awards",
+    "loadFailed": "Templates could not be loaded",
+    "errors": {
+      "name": "The policy name must be capital letters, digits and underscores, starting with a letter",
+      "version": "The version must look like 1.0.0",
+      "pointsAuthority": "A ranking-points policy needs a points authority of its own"
+    }
   }
 }

@@ -5760,5 +5760,34 @@
     "adminMail": "__TODO__",
     "bug": "__TODO__",
     "suggestion": "__TODO__"
+  },
+  "policyTemplates": {
+    "heading": "__TODO__",
+    "count_one": "__TODO__",
+    "count_few": "__TODO__",
+    "count_other": "__TODO__",
+    "intro": "__TODO__",
+    "adoptedHeading": "__TODO__",
+    "adopt": "__TODO__",
+    "adoptTitle": "__TODO__",
+    "adoptHint": "__TODO__",
+    "adopted": "__TODO__",
+    "adoptedFrom": "__TODO__",
+    "edited": "__TODO__",
+    "engineDefault": "__TODO__",
+    "modelledOn": "__TODO__",
+    "notMaintained": "__TODO__",
+    "policyName": "__TODO__",
+    "displayName": "__TODO__",
+    "displayNameHint": "__TODO__",
+    "version": "__TODO__",
+    "pointsAuthority": "__TODO__",
+    "pointsAuthorityHint": "__TODO__",
+    "loadFailed": "__TODO__",
+    "errors": {
+      "name": "__TODO__",
+      "version": "__TODO__",
+      "pointsAuthority": "__TODO__"
+    }
   }
 }
