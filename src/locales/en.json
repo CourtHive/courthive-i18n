@@ -1411,7 +1411,24 @@
       "saveFailed": "Could not save the recovery plan",
       "failed": "Could not project the day"
     },
-    "markMatchesInProgress": "Mark matches in progress ({{count}})"
+    "markMatchesInProgress": "Mark matches in progress ({{count}})",
+    "previousCourt": "Previous court",
+    "nextCourt": "Next court",
+    "cell": {
+      "final": "Final",
+      "retired": "Ret.",
+      "defaulted": "Def.",
+      "walkover": "W/O",
+      "doubleWalkover": "D. W/O",
+      "abandoned": "Abandoned",
+      "cancelled": "Cancelled",
+      "live": "Live",
+      "called": "Called",
+      "waiting": "Waiting",
+      "tbd": "TBD",
+      "bye": "BYE",
+      "winner": "winner"
+    }
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Audible Obscenity",

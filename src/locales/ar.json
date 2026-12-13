@@ -1291,7 +1291,24 @@
       "saveFailed": "__TODO__",
       "failed": "__TODO__"
     },
-    "markMatchesInProgress": "__TODO__"
+    "markMatchesInProgress": "__TODO__",
+    "previousCourt": "__TODO__",
+    "nextCourt": "__TODO__",
+    "cell": {
+      "final": "__TODO__",
+      "retired": "__TODO__",
+      "defaulted": "__TODO__",
+      "walkover": "__TODO__",
+      "doubleWalkover": "__TODO__",
+      "abandoned": "__TODO__",
+      "cancelled": "__TODO__",
+      "live": "__TODO__",
+      "called": "__TODO__",
+      "waiting": "__TODO__",
+      "tbd": "__TODO__",
+      "bye": "__TODO__",
+      "winner": "__TODO__"
+    }
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "سباب مسموع",
