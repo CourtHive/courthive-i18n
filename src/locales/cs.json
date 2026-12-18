@@ -331,6 +331,16 @@
         "autoReplaceQualifiers": "Automaticky nahradit kvalifikanta, když se změní výsledek kvalifikace",
         "autoRemoveQualifiers": "Automaticky odebrat kvalifikanta, když je odebrán výsledek kvalifikace"
       }
+    },
+    "versions": {
+      "label": "__TODO__",
+      "serverFactory": "__TODO__",
+      "unavailable": "__TODO__",
+      "mismatch": "__TODO__",
+      "browser": "__TODO__",
+      "copy": "__TODO__",
+      "copied": "__TODO__",
+      "copyFailed": "__TODO__"
     }
   },
   "system": {
@@ -1057,7 +1067,8 @@
       "draw": "Podle pavouka",
       "round": "Podle kola",
       "structure": "Podle struktury",
-      "time": "Podle času"
+      "time": "Podle času",
+      "status": "__TODO__"
     },
     "showCompleted": "Zobrazit dokončené",
     "callToCourt": "Vyvolat na kurt",
@@ -1284,7 +1295,8 @@
       "time": {
         "ok": "Tento čas vypadá dosažitelně.",
         "warn": "Tento čas je ohrožen:",
-        "alert": "Tento čas nelze dodržet:"
+        "alert": "Tento čas nelze dodržet:",
+        "late": "__TODO__"
       }
     },
     "venueFrame": {
@@ -1390,7 +1402,25 @@
       "cleared_one": "__TODO__",
       "cleared_few": "__TODO__",
       "cleared_many": "__TODO__",
-      "cleared_other": "__TODO__"
+      "cleared_other": "__TODO__",
+      "tooltipUnfinished_one": "__TODO__",
+      "tooltipUnfinished_few": "__TODO__",
+      "tooltipUnfinished_many": "__TODO__",
+      "tooltipUnfinished_other": "__TODO__",
+      "explanationUnfinished_one": "__TODO__",
+      "explanationUnfinished_few": "__TODO__",
+      "explanationUnfinished_many": "__TODO__",
+      "explanationUnfinished_other": "__TODO__",
+      "unfinishedHeading": "__TODO__",
+      "moveNote": "__TODO__",
+      "moveSelected_one": "__TODO__",
+      "moveSelected_few": "__TODO__",
+      "moveSelected_many": "__TODO__",
+      "moveSelected_other": "__TODO__",
+      "moved_one": "__TODO__",
+      "moved_few": "__TODO__",
+      "moved_many": "__TODO__",
+      "moved_other": "__TODO__"
     },
     "dateBounds": {
       "notAfter": "__TODO__",
@@ -1439,7 +1469,30 @@
       "saveFailed": "__TODO__",
       "failed": "__TODO__"
     },
-    "markMatchesInProgress": "__TODO__"
+    "markMatchesInProgress": "__TODO__",
+    "pastTimeCount_one": "__TODO__",
+    "pastTimeCount_few": "__TODO__",
+    "pastTimeCount_many": "__TODO__",
+    "pastTimeCount_other": "__TODO__",
+    "sendMatchUp": "__TODO__",
+    "courtQueue": "__TODO__",
+    "noSendCourts": "__TODO__",
+    "sendUnavailable": "__TODO__",
+    "cell": {
+      "final": "__TODO__",
+      "retired": "__TODO__",
+      "defaulted": "__TODO__",
+      "walkover": "__TODO__",
+      "doubleWalkover": "__TODO__",
+      "abandoned": "__TODO__",
+      "cancelled": "__TODO__",
+      "live": "__TODO__",
+      "called": "__TODO__",
+      "waiting": "__TODO__",
+      "tbd": "__TODO__",
+      "bye": "__TODO__",
+      "winner": "__TODO__"
+    }
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Slyšitelná obscenita",
@@ -1814,7 +1867,10 @@
       "saveConflict": "Server má novější verzi tohoto turnaje. Nic nebylo uloženo a vaše lokální kopie zůstala zachována. Načtení kopie ze serveru ji nahradí.",
       "saveExists": "Tento turnaj na serveru již existuje. Nic nebylo uloženo a vaše lokální kopie zůstala zachována.",
       "saveUncertain": "Nelze potvrdit, že uložení dorazilo na server. Vaše lokální kopie zůstala zachována; zkuste to znovu.",
-      "loadServerCopy": "Načíst kopii ze serveru"
+      "loadServerCopy": "Načíst kopii ze serveru",
+      "serverCopyUnknown": "__TODO__",
+      "serverCopyUnchecked": "__TODO__",
+      "goOnlineUnchecked": "__TODO__"
     },
     "manageAccess": {
       "title": "Spravovat přístup",
@@ -2740,7 +2796,9 @@
     "durableChangeNeedsReview": "Dřívější změna vyžaduje kontrolu. Před pokračováním obnovte turnaj.",
     "durableCommandNotStored": "Trvalý příkaz nelze pro tuto relaci uložit",
     "durableQueueFailed": "Změnu nelze trvale zařadit do fronty; nechte tuto stránku otevřenou",
-    "overwriteNotConfirmed": "__TODO__"
+    "overwriteNotConfirmed": "__TODO__",
+    "importIdentityCollision": "__TODO__",
+    "importTeamSaveFailed": "__TODO__"
   },
   "loginMenu": {
     "authorization": "Autorizace",
@@ -2984,7 +3042,8 @@
       "statusStripLabel": "__TODO__",
       "eventLabel": "__TODO__",
       "flightLabel": "__TODO__",
-      "showStatusBar": "__TODO__"
+      "showStatusBar": "__TODO__",
+      "incomplete": "__TODO__"
     },
     "schedule": {
       "searchParticipants": "Hledat účastníky",
@@ -5050,7 +5109,8 @@
     "noScheduled": "V tento den nejsou žádné naplánované zápasy k vyřešení",
     "noConflicts": "V tento den nejsou žádné konflikty hráčů k vyřešení",
     "resolveConflicts": "Vyřešit konflikty hráčů?",
-    "nowOccupied": "Slot Nyní na tomto kurtu je obsazený"
+    "nowOccupied": "Slot Nyní na tomto kurtu je obsazený",
+    "courtInPlay": "__TODO__"
   },
   "welcome": {
     "events": "Vytvářejte soutěže, spravujte pavouky a veďte turnaje od začátku do konce.",
@@ -5132,7 +5192,16 @@
     "delivered": "Doručeno",
     "notDelivered": "Nedoručeno",
     "retry": "Zkusit znovu",
-    "clickToRetry": "Kliknutím ji odešlete znovu."
+    "clickToRetry": "Kliknutím ji odešlete znovu.",
+    "sent": "__TODO__",
+    "readBy": "__TODO__",
+    "delete": "__TODO__",
+    "deleteConfirm": "__TODO__",
+    "deleted": "__TODO__",
+    "deleteFailed": "__TODO__",
+    "readReceipts": "__TODO__",
+    "readReceiptsHint": "__TODO__",
+    "readReceiptsFailed": "__TODO__"
   },
   "drawActions": {
     "pagePlayoff": "Page play-off",
@@ -5289,7 +5358,27 @@
       "refusedExplain_many": "__TODO__",
       "refusedExplain_other": "__TODO__",
       "notScorable": "__TODO__",
-      "refusedByFactory": "__TODO__"
+      "refusedByFactory": "__TODO__",
+      "bye": "__TODO__",
+      "hasResult": "__TODO__",
+      "hasScore": "__TODO__"
+    },
+    "moveToToday": {
+      "label": "__TODO__",
+      "confirmTitle_one": "__TODO__",
+      "confirmTitle_few": "__TODO__",
+      "confirmTitle_many": "__TODO__",
+      "confirmTitle_other": "__TODO__",
+      "confirmExplain": "__TODO__",
+      "skipped_one": "__TODO__",
+      "skipped_few": "__TODO__",
+      "skipped_many": "__TODO__",
+      "skipped_other": "__TODO__",
+      "nothingToMove": "__TODO__",
+      "moved_one": "__TODO__",
+      "moved_few": "__TODO__",
+      "moved_many": "__TODO__",
+      "moved_other": "__TODO__"
     }
   },
   "groupings": {
@@ -5357,7 +5446,14 @@
     "issuesWithErrors": "Problémy rozpisu — alespoň jeden je chyba",
     "issuesWarningsOnly": "Problémy rozpisu — jen upozornění, žádné chyby",
     "warningBars": "Pruhy upozornění",
-    "warningBarsHint": "Zobrazovat problémy úrovně upozornění v buňkách mřížky. Chyby se zobrazují vždy."
+    "warningBarsHint": "Zobrazovat problémy úrovně upozornění v buňkách mřížky. Chyby se zobrazují vždy.",
+    "cellLayout": "__TODO__",
+    "cellLayoutHint": "__TODO__",
+    "cellLayoutAuto": "__TODO__",
+    "cellLayoutTiles": "__TODO__",
+    "cellLayoutCards": "__TODO__",
+    "cellLayoutDraw": "__TODO__",
+    "cellLayoutClassic": "__TODO__"
   },
   "scheduleResults": {
     "title": "Výsledky rozpisu",
@@ -5826,5 +5922,14 @@
     "adminMail": "__TODO__",
     "bug": "__TODO__",
     "suggestion": "__TODO__"
+  },
+  "versionNotice": {
+    "update": "__TODO__",
+    "available": "__TODO__",
+    "cached": "__TODO__",
+    "patch": "__TODO__",
+    "minor": "__TODO__",
+    "major": "__TODO__",
+    "blocked": "__TODO__"
   }
 }
