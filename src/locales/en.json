@@ -331,6 +331,16 @@
         "autoReplaceQualifiers": "Auto-replace a qualifier when a qualifying result changes",
         "autoRemoveQualifiers": "Auto-remove a qualifier when a qualifying result is removed"
       }
+    },
+    "versions": {
+      "label": "Versions",
+      "serverFactory": "server competition-factory",
+      "unavailable": "unavailable",
+      "mismatch": "The server runs a different competition-factory version from this page",
+      "browser": "Browser",
+      "copy": "Copy versions",
+      "copied": "Versions copied",
+      "copyFailed": "Could not copy the versions"
     }
   },
   "system": {
@@ -1055,7 +1065,8 @@
       "draw": "By Draw",
       "round": "By Round",
       "structure": "By Structure",
-      "time": "By Time"
+      "time": "By Time",
+      "status": "By Status"
     },
     "showCompleted": "Show completed",
     "callToCourt": "Call to court",
@@ -1272,7 +1283,8 @@
       "time": {
         "ok": "This time looks achievable.",
         "warn": "This time is at risk:",
-        "alert": "This time cannot be met:"
+        "alert": "This time cannot be met:",
+        "late": "Scheduled {{time}}, {{duration}} ago."
       }
     },
     "venueFrame": {
@@ -1368,7 +1380,17 @@
       "clearSelected_one": "Clear {{count}} match",
       "clearSelected_other": "Clear {{count}} matches",
       "cleared_one": "Cleared the schedule of {{count}} match",
-      "cleared_other": "Cleared the schedule of {{count}} matches"
+      "cleared_other": "Cleared the schedule of {{count}} matches",
+      "tooltipUnfinished_one": "{{count}} match from an earlier day has no result and is still dated that day",
+      "tooltipUnfinished_other": "{{count}} matches from earlier days have no result and are still dated those days",
+      "explanationUnfinished_one": "{{count}} match is still scheduled on an earlier day without a result. Today's schedule does not list it until it moves to today.",
+      "explanationUnfinished_other": "{{count}} matches are still scheduled on earlier days without a result. Today's schedule does not list them until they move to today.",
+      "unfinishedHeading": "Unfinished, still dated an earlier day",
+      "moveNote": "Moving to today keeps the score and status, and removes the earlier court and time. The matches wait in today's Scheduled list to be put on a court.",
+      "moveSelected_one": "Move {{count}} match to today",
+      "moveSelected_other": "Move {{count}} matches to today",
+      "moved_one": "Moved {{count}} match to today",
+      "moved_other": "Moved {{count}} matches to today"
     },
     "dateBounds": {
       "notAfter": "Days after {{date}} are not offered: {{matchUp}}, which this match feeds into, is scheduled {{when}}. Move or clear that match to schedule this one later.",
@@ -1411,7 +1433,28 @@
       "saveFailed": "Could not save the recovery plan",
       "failed": "Could not project the day"
     },
-    "markMatchesInProgress": "Mark matches in progress ({{count}})"
+    "markMatchesInProgress": "Mark matches in progress ({{count}})",
+    "pastTimeCount_one": "{{count}} past time",
+    "pastTimeCount_other": "{{count}} past time",
+    "sendMatchUp": "Send {{matchUp}} to court",
+    "courtQueue": "Queue",
+    "noSendCourts": "No courts available",
+    "sendUnavailable": "The placement is no longer available. Choose a court again.",
+    "cell": {
+      "final": "Final",
+      "retired": "Ret.",
+      "defaulted": "Def.",
+      "walkover": "W/O",
+      "doubleWalkover": "D. W/O",
+      "abandoned": "Abandoned",
+      "cancelled": "Cancelled",
+      "live": "Live",
+      "called": "Called",
+      "waiting": "Waiting",
+      "tbd": "TBD",
+      "bye": "BYE",
+      "winner": "winner"
+    }
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Audible Obscenity",
@@ -1786,7 +1829,10 @@
       "saveConflict": "The server has a newer version of this tournament. Nothing was saved and your local copy was kept. Loading the server copy replaces it.",
       "saveExists": "This tournament already exists on the server. Nothing was saved and your local copy was kept.",
       "saveUncertain": "Could not confirm the save reached the server. Your local copy was kept; try again.",
-      "loadServerCopy": "Load server copy"
+      "loadServerCopy": "Load server copy",
+      "serverCopyUnknown": "The server's copy of this tournament could not be read, so nothing was sent and your local copy was kept. Try again when the server can be reached.",
+      "serverCopyUnchecked": "The server's copy was last changed {{time}}. This copy was not loaded from the server, so it may not include that change.",
+      "goOnlineUnchecked": "The server's copy was last changed {{time}}. This offline copy cannot be checked against it, so it may not include that change. Going online replaces the server's copy with this one; cancel to stay offline."
     },
     "manageAccess": {
       "title": "Manage access",
@@ -2676,7 +2722,9 @@
     "durableChangeNeedsReview": "An earlier change needs review. Refresh the tournament before continuing.",
     "durableCommandNotStored": "Durable command could not be stored for this session",
     "durableQueueFailed": "The change could not be queued durably; keep this page open",
-    "overwriteNotConfirmed": "Not saved — the other score stands. Submit again to overwrite it."
+    "overwriteNotConfirmed": "Not saved — the other score stands. Submit again to overwrite it.",
+    "importIdentityCollision": "Import stopped at data row {{row}} because more than one player could match the same ID. Check the identifier column and retry.",
+    "importTeamSaveFailed": "The individuals are saved, but the teams could not be saved. Retry the import to finish creating the teams."
   },
   "loginMenu": {
     "authorization": "Authorization",
@@ -2920,7 +2968,8 @@
       "statusStripLabel": "Quick match filters",
       "eventLabel": "Event",
       "flightLabel": "Flight",
-      "showStatusBar": "Show match status bar"
+      "showStatusBar": "Show match status bar",
+      "incomplete": "Incomplete"
     },
     "schedule": {
       "searchParticipants": "Search participants",
@@ -4934,7 +4983,8 @@
     "noScheduled": "No scheduled matches to resolve on this day",
     "noConflicts": "No player conflicts to resolve on this day",
     "resolveConflicts": "Resolve player conflicts?",
-    "nowOccupied": "That court's Now slot is occupied"
+    "nowOccupied": "That court's Now slot is occupied",
+    "courtInPlay": "Live on one court at the same time"
   },
   "welcome": {
     "events": "Create events, manage draws, and run tournaments from start to finish.",
@@ -5016,7 +5066,16 @@
     "delivered": "Delivered",
     "notDelivered": "Not delivered",
     "retry": "Retry",
-    "clickToRetry": "Click to send it again."
+    "clickToRetry": "Click to send it again.",
+    "sent": "Sent",
+    "readBy": "Read by {{count}}",
+    "delete": "Delete",
+    "deleteConfirm": "Delete this message for everyone? Its text is erased.",
+    "deleted": "Message deleted",
+    "deleteFailed": "The message could not be deleted.",
+    "readReceipts": "Send read receipts",
+    "readReceiptsHint": "Let others see when you have read their messages.",
+    "readReceiptsFailed": "Your read receipts setting could not be saved."
   },
   "drawActions": {
     "pagePlayoff": "Page Playoff",
@@ -5165,7 +5224,21 @@
       "refusedExplain_one": "Nothing was changed. {{count}} selected match would be refused:",
       "refusedExplain_other": "Nothing was changed. {{count}} selected matches would be refused:",
       "notScorable": "not ready to score",
-      "refusedByFactory": "refused"
+      "refusedByFactory": "refused",
+      "bye": "a bye",
+      "hasResult": "already has a result",
+      "hasScore": "has a score this status would clear (Abandoned keeps it)"
+    },
+    "moveToToday": {
+      "label": "Move to today",
+      "confirmTitle_one": "Move {{count}} match to today",
+      "confirmTitle_other": "Move {{count}} matches to today",
+      "confirmExplain": "Each keeps its score and status. Its earlier court and time are removed, and it waits in today's Scheduled list to be put on a court.",
+      "skipped_one": "{{count}} selected match is left alone: it has a result, is not dated on an earlier day, or its schedule is locked.",
+      "skipped_other": "{{count}} selected matches are left alone: they have a result, are not dated on an earlier day, or their schedule is locked.",
+      "nothingToMove": "None of the selected matches is dated on an earlier day without a result.",
+      "moved_one": "Moved {{count}} match to today",
+      "moved_other": "Moved {{count}} matches to today"
     }
   },
   "groupings": {
@@ -5231,7 +5304,14 @@
     "issuesWithErrors": "Scheduling issues — at least one is an error",
     "issuesWarningsOnly": "Scheduling issues — warnings only, no errors",
     "warningBars": "Warning bars",
-    "warningBarsHint": "Show warning-severity issues on grid cells. Errors are always shown."
+    "warningBarsHint": "Show warning-severity issues on grid cells. Errors are always shown.",
+    "cellLayout": "Cells",
+    "cellLayoutHint": "How each matchUp is drawn in the grid. Auto uses Tiles up to 10 courts and Classic above that.",
+    "cellLayoutAuto": "Auto",
+    "cellLayoutTiles": "Tiles",
+    "cellLayoutCards": "Cards",
+    "cellLayoutDraw": "Draw",
+    "cellLayoutClassic": "Classic"
   },
   "scheduleResults": {
     "title": "Scheduling Results",
@@ -5694,5 +5774,14 @@
     "adminMail": "Inbox notification",
     "bug": "Bug report",
     "suggestion": "Suggestion"
+  },
+  "versionNotice": {
+    "update": "Update",
+    "available": "TMX {{deployed}} is available. Click Update to reload.",
+    "cached": "A new version of TMX is ready. Click Update to reload.",
+    "patch": "Factory patch mismatch. TMX uses {{client}} and the server uses {{server}}. You can continue editing.",
+    "minor": "Factory minor version mismatch. TMX uses {{client}} and the server uses {{server}}. You can continue editing.",
+    "major": "Factory major version mismatch. TMX uses {{client}} and the server uses {{server}}.",
+    "blocked": "Tournament changes are blocked until TMX and the server use the same major factory version."
   }
 }

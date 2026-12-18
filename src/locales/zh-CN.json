@@ -327,6 +327,16 @@
         "autoReplaceQualifiers": "资格赛结果更改时自动替换晋级选手",
         "autoRemoveQualifiers": "删除资格赛结果时自动移除晋级选手"
       }
+    },
+    "versions": {
+      "label": "__TODO__",
+      "serverFactory": "__TODO__",
+      "unavailable": "__TODO__",
+      "mismatch": "__TODO__",
+      "browser": "__TODO__",
+      "copy": "__TODO__",
+      "copied": "__TODO__",
+      "copyFailed": "__TODO__"
     }
   },
   "system": {
@@ -1051,7 +1061,8 @@
       "draw": "按签表",
       "round": "按轮次",
       "structure": "按结构",
-      "time": "按时间"
+      "time": "按时间",
+      "status": "__TODO__"
     },
     "showCompleted": "显示已完成",
     "callToCourt": "叫上场",
@@ -1268,7 +1279,8 @@
       "time": {
         "ok": "此时间看起来可行。",
         "warn": "此时间存在风险：",
-        "alert": "此时间无法满足："
+        "alert": "此时间无法满足：",
+        "late": "__TODO__"
       }
     },
     "venueFrame": {
@@ -1364,7 +1376,17 @@
       "clearSelected_other": "__TODO__",
       "clearSelected_one": "__TODO__",
       "cleared_other": "__TODO__",
-      "cleared_one": "__TODO__"
+      "cleared_one": "__TODO__",
+      "tooltipUnfinished_other": "__TODO__",
+      "tooltipUnfinished_one": "__TODO__",
+      "explanationUnfinished_other": "__TODO__",
+      "explanationUnfinished_one": "__TODO__",
+      "unfinishedHeading": "__TODO__",
+      "moveNote": "__TODO__",
+      "moveSelected_other": "__TODO__",
+      "moveSelected_one": "__TODO__",
+      "moved_other": "__TODO__",
+      "moved_one": "__TODO__"
     },
     "dateBounds": {
       "notAfter": "__TODO__",
@@ -1407,7 +1429,28 @@
       "saveFailed": "__TODO__",
       "failed": "__TODO__"
     },
-    "markMatchesInProgress": "__TODO__"
+    "markMatchesInProgress": "__TODO__",
+    "pastTimeCount_other": "__TODO__",
+    "pastTimeCount_one": "__TODO__",
+    "sendMatchUp": "__TODO__",
+    "courtQueue": "__TODO__",
+    "noSendCourts": "__TODO__",
+    "sendUnavailable": "__TODO__",
+    "cell": {
+      "final": "__TODO__",
+      "retired": "__TODO__",
+      "defaulted": "__TODO__",
+      "walkover": "__TODO__",
+      "doubleWalkover": "__TODO__",
+      "abandoned": "__TODO__",
+      "cancelled": "__TODO__",
+      "live": "__TODO__",
+      "called": "__TODO__",
+      "waiting": "__TODO__",
+      "tbd": "__TODO__",
+      "bye": "__TODO__",
+      "winner": "__TODO__"
+    }
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "言语猥亵",
@@ -1706,7 +1749,10 @@
       "saveConflict": "服务器上有此锦标赛的更新版本。未保存任何内容，已保留您的本地副本。加载服务器副本将替换本地副本。",
       "saveExists": "此锦标赛已存在于服务器上。未保存任何内容，已保留您的本地副本。",
       "saveUncertain": "无法确认保存已到达服务器。已保留您的本地副本；请重试。",
-      "loadServerCopy": "加载服务器副本"
+      "loadServerCopy": "加载服务器副本",
+      "serverCopyUnknown": "__TODO__",
+      "serverCopyUnchecked": "__TODO__",
+      "goOnlineUnchecked": "__TODO__"
     },
     "inviteUser": {
       "title": "邀请用户",
@@ -2672,7 +2718,9 @@
     "durableChangeNeedsReview": "之前的更改需要审核。请先刷新锦标赛再继续。",
     "durableCommandNotStored": "无法为此会话存储持久命令",
     "durableQueueFailed": "无法将更改持久地加入队列；请保持此页面打开",
-    "overwriteNotConfirmed": "__TODO__"
+    "overwriteNotConfirmed": "__TODO__",
+    "importIdentityCollision": "__TODO__",
+    "importTeamSaveFailed": "__TODO__"
   },
   "loginMenu": {
     "authorization": "授权",
@@ -2916,7 +2964,8 @@
       "statusStripLabel": "__TODO__",
       "eventLabel": "__TODO__",
       "flightLabel": "__TODO__",
-      "showStatusBar": "__TODO__"
+      "showStatusBar": "__TODO__",
+      "incomplete": "__TODO__"
     },
     "schedule": {
       "searchParticipants": "搜索参赛者",
@@ -4934,7 +4983,8 @@
     "noScheduled": "这一天没有需要处理的已安排比赛",
     "noConflicts": "这一天没有需要解决的选手冲突",
     "resolveConflicts": "解决选手冲突？",
-    "nowOccupied": "该球场的「现在」时段已被占用"
+    "nowOccupied": "该球场的「现在」时段已被占用",
+    "courtInPlay": "__TODO__"
   },
   "welcome": {
     "events": "创建赛事、管理签表，从头到尾组织锦标赛。",
@@ -5016,7 +5066,16 @@
     "delivered": "已送达",
     "notDelivered": "未送达",
     "retry": "重试",
-    "clickToRetry": "点击重新发送。"
+    "clickToRetry": "点击重新发送。",
+    "sent": "__TODO__",
+    "readBy": "__TODO__",
+    "delete": "__TODO__",
+    "deleteConfirm": "__TODO__",
+    "deleted": "__TODO__",
+    "deleteFailed": "__TODO__",
+    "readReceipts": "__TODO__",
+    "readReceiptsHint": "__TODO__",
+    "readReceiptsFailed": "__TODO__"
   },
   "drawActions": {
     "pagePlayoff": "Page 附加赛",
@@ -5165,7 +5224,21 @@
       "refusedExplain_other": "__TODO__",
       "refusedExplain_one": "__TODO__",
       "notScorable": "__TODO__",
-      "refusedByFactory": "__TODO__"
+      "refusedByFactory": "__TODO__",
+      "bye": "__TODO__",
+      "hasResult": "__TODO__",
+      "hasScore": "__TODO__"
+    },
+    "moveToToday": {
+      "label": "__TODO__",
+      "confirmTitle_other": "__TODO__",
+      "confirmTitle_one": "__TODO__",
+      "confirmExplain": "__TODO__",
+      "skipped_other": "__TODO__",
+      "skipped_one": "__TODO__",
+      "nothingToMove": "__TODO__",
+      "moved_other": "__TODO__",
+      "moved_one": "__TODO__"
     }
   },
   "groupings": {
@@ -5231,7 +5304,14 @@
     "issuesWithErrors": "排程问题 — 至少有一个错误",
     "issuesWarningsOnly": "排程问题 — 仅有警告，无错误",
     "warningBars": "警告条",
-    "warningBarsHint": "在网格单元格上显示警告级别的问题。错误始终显示。"
+    "warningBarsHint": "在网格单元格上显示警告级别的问题。错误始终显示。",
+    "cellLayout": "__TODO__",
+    "cellLayoutHint": "__TODO__",
+    "cellLayoutAuto": "__TODO__",
+    "cellLayoutTiles": "__TODO__",
+    "cellLayoutCards": "__TODO__",
+    "cellLayoutDraw": "__TODO__",
+    "cellLayoutClassic": "__TODO__"
   },
   "scheduleResults": {
     "title": "排程结果",
@@ -5694,5 +5774,14 @@
     "adminMail": "__TODO__",
     "bug": "__TODO__",
     "suggestion": "__TODO__"
+  },
+  "versionNotice": {
+    "update": "__TODO__",
+    "available": "__TODO__",
+    "cached": "__TODO__",
+    "patch": "__TODO__",
+    "minor": "__TODO__",
+    "major": "__TODO__",
+    "blocked": "__TODO__"
   }
 }
