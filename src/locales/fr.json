@@ -1353,7 +1353,9 @@
       "tbd": "__TODO__",
       "bye": "__TODO__",
       "winner": "__TODO__"
-    }
+    },
+    "previousCourt": "__TODO__",
+    "nextCourt": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Obscénité audible",
@@ -5913,5 +5915,11 @@
     "minor": "__TODO__",
     "major": "__TODO__",
     "blocked": "__TODO__"
+  },
+  "freshness": {
+    "outOfDate": "__TODO__",
+    "lastUpdated": "__TODO__",
+    "retry": "__TODO__",
+    "retrying": "__TODO__"
   }
 }

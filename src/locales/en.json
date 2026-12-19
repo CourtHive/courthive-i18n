@@ -1500,7 +1500,9 @@
       "tbd": "TBD",
       "bye": "BYE",
       "winner": "winner"
-    }
+    },
+    "previousCourt": "Previous court",
+    "nextCourt": "Next court"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Audible Obscenity",
@@ -5829,5 +5831,11 @@
     "minor": "Factory minor version mismatch. TMX uses {{client}} and the server uses {{server}}. You can continue editing.",
     "major": "Factory major version mismatch. TMX uses {{client}} and the server uses {{server}}.",
     "blocked": "Tournament changes are blocked until TMX and the server use the same major factory version."
+  },
+  "freshness": {
+    "outOfDate": "This page may be out of date.",
+    "lastUpdated": "Last updated {{time}}.",
+    "retry": "Retry",
+    "retrying": "Retrying…"
   }
 }
