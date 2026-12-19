@@ -1356,18 +1356,18 @@
     },
     "previousCourt": "Cancha anterior",
     "nextCourt": "Cancha siguiente",
-    "staleDrawSaveSkipped_one": "__TODO__",
-    "staleDrawSaveSkipped_many": "__TODO__",
-    "staleDrawSaveSkipped_other": "__TODO__",
-    "drawRemovedRefreshing": "__TODO__",
-    "unsavedTitle": "__TODO__",
-    "discardBeforeLeaving_one": "__TODO__",
-    "discardBeforeLeaving_many": "__TODO__",
-    "discardBeforeLeaving_other": "__TODO__",
+    "staleDrawSaveSkipped_one": "{{count}} cambio de programación no se pudo guardar: su cuadro fue eliminado por otro usuario. Los demás cambios se guardaron.",
+    "staleDrawSaveSkipped_many": "{{count}} cambios de programación no se pudieron guardar: su cuadro fue eliminado por otro usuario. Los demás cambios se guardaron.",
+    "staleDrawSaveSkipped_other": "{{count}} cambios de programación no se pudieron guardar: su cuadro fue eliminado por otro usuario. Los demás cambios se guardaron.",
+    "drawRemovedRefreshing": "El cuadro de ese partido acaba de ser eliminado por otro cambio; actualizando",
+    "unsavedTitle": "Cambios de programación sin guardar",
+    "discardBeforeLeaving_one": "¿Descartar {{count}} cambio de programación y salir?",
+    "discardBeforeLeaving_many": "¿Descartar {{count}} cambios de programación y salir?",
+    "discardBeforeLeaving_other": "¿Descartar {{count}} cambios de programación y salir?",
     "liveFeed": {
-      "outOfDate": "__TODO__",
-      "lastUpdated": "__TODO__",
-      "retry": "__TODO__"
+      "outOfDate": "Es posible que los resultados en vivo no estén actualizados.",
+      "lastUpdated": "Última actualización {{time}}.",
+      "retry": "Reintentar"
     }
   },
   "penalties": {
@@ -1419,7 +1419,7 @@
     "remove": "Quitar",
     "continueAndUnschedule": "Continuar y desprogramar",
     "noScore": "sin puntaje",
-    "returnToEvent": "__TODO__"
+    "returnToEvent": "Volver al evento"
   },
   "modals": {
     "deleteEvents": {
@@ -1484,7 +1484,7 @@
       "lightPalette": "Tema del modo claro",
       "darkPalette": "Tema del modo oscuro",
       "smartComplements": "Complementos inteligentes (solo Dynamic Sets)",
-      "useProviderDefault": "__TODO__"
+      "useProviderDefault": "Usar el valor predeterminado del proveedor"
     },
     "editTournamentName": {
       "title": "Editar Nombre del Torneo",
@@ -2441,8 +2441,8 @@
     "entriesByCategory": "Inscripciones a eventos por categoría",
     "ageInYear": "Edad en {{year}}",
     "unspecified": "Sin especificar",
-    "burstColorCompetitive": "__TODO__",
-    "burstColorProgression": "__TODO__"
+    "burstColorCompetitive": "Color: competitividad — haga clic para progresión",
+    "burstColorProgression": "Color: progresión — haga clic para competitividad"
   },
   "drawers": {
     "editTournament": {
@@ -2661,9 +2661,9 @@
     "overwriteNotConfirmed": "No guardado — se mantiene el otro puntaje. Envíe de nuevo para sobrescribirlo.",
     "importIdentityCollision": "La importación se detuvo en la fila de datos {{row}} porque más de un jugador podría coincidir con el mismo ID. Revise la columna de identificador y vuelva a intentarlo.",
     "importTeamSaveFailed": "Los individuales se guardaron, pero no se pudieron guardar los equipos. Repita la importación para terminar de crear los equipos.",
-    "scheduleCleared_one": "__TODO__",
-    "scheduleCleared_many": "__TODO__",
-    "scheduleCleared_other": "__TODO__"
+    "scheduleCleared_one": "{{count}} partido quitado",
+    "scheduleCleared_many": "{{count}} partidos quitados",
+    "scheduleCleared_other": "{{count}} partidos quitados"
   },
   "loginMenu": {
     "authorization": "Autorización",
@@ -5126,7 +5126,7 @@
     "resolveConflicts": "¿Resolver los conflictos de jugadores?",
     "nowOccupied": "La franja Ahora de esa cancha está ocupada",
     "courtInPlay": "En vivo en una cancha al mismo tiempo",
-    "discardFailed": "__TODO__"
+    "discardFailed": "No se pudo descartar la programación pendiente. Inténtelo de nuevo."
   },
   "welcome": {
     "events": "Cree eventos, gestione cuadros y dirija torneos de principio a fin.",
@@ -5520,9 +5520,9 @@
     "tournamentReplaced": "Un administrador cambió este torneo en el servidor — recargando",
     "refreshWaiting": "Hay cambios más recientes en el servidor. Se cargarán cuando termine su entrada sin guardar o su cambio pendiente",
     "refreshBlocked": "Los cambios más recientes se pueden cargar cuando termine su entrada sin guardar o su cambio pendiente. Cargarlos ahora podría descartarlo",
-    "outOfDate": "__TODO__",
-    "outOfDateSince": "__TODO__",
-    "outOfDateAction": "__TODO__"
+    "outOfDate": "Desactualizado",
+    "outOfDateSince": "Desactualizado · actualizado {{time}}",
+    "outOfDateAction": "Esta copia va por detrás del servidor. Haga clic para cargar lo más reciente."
   },
   "mutationPrompts": {
     "modify": "¿Modificar?",
@@ -5976,6 +5976,6 @@
     }
   },
   "draw": {
-    "deletedByAnother": "__TODO__"
+    "deletedByAnother": "El cuadro que estaba viendo fue eliminado por otro usuario."
   }
 }
