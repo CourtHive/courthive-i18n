@@ -1443,24 +1443,24 @@
     },
     "previousCourt": "الملعب السابق",
     "nextCourt": "الملعب التالي",
-    "staleDrawSaveSkipped_zero": "__TODO__",
-    "staleDrawSaveSkipped_one": "__TODO__",
-    "staleDrawSaveSkipped_two": "__TODO__",
-    "staleDrawSaveSkipped_few": "__TODO__",
-    "staleDrawSaveSkipped_many": "__TODO__",
-    "staleDrawSaveSkipped_other": "__TODO__",
-    "drawRemovedRefreshing": "__TODO__",
-    "unsavedTitle": "__TODO__",
-    "discardBeforeLeaving_zero": "__TODO__",
-    "discardBeforeLeaving_one": "__TODO__",
-    "discardBeforeLeaving_two": "__TODO__",
-    "discardBeforeLeaving_few": "__TODO__",
-    "discardBeforeLeaving_many": "__TODO__",
-    "discardBeforeLeaving_other": "__TODO__",
+    "staleDrawSaveSkipped_zero": "تعذّر حفظ {{count}} تغييرات في الجدولة — حذف مستخدم آخر قرعتها. تم حفظ التغييرات المتبقية.",
+    "staleDrawSaveSkipped_one": "تعذّر حفظ {{count}} تغيير في الجدولة — حذف مستخدم آخر قرعته. تم حفظ التغييرات المتبقية.",
+    "staleDrawSaveSkipped_two": "تعذّر حفظ تغييرَين ({{count}}) في الجدولة — حذف مستخدم آخر قرعتهما. تم حفظ التغييرات المتبقية.",
+    "staleDrawSaveSkipped_few": "تعذّر حفظ {{count}} تغييرات في الجدولة — حذف مستخدم آخر قرعتها. تم حفظ التغييرات المتبقية.",
+    "staleDrawSaveSkipped_many": "تعذّر حفظ {{count}} تغييرًا في الجدولة — حذف مستخدم آخر قرعتها. تم حفظ التغييرات المتبقية.",
+    "staleDrawSaveSkipped_other": "تعذّر حفظ {{count}} تغيير في الجدولة — حذف مستخدم آخر قرعتها. تم حفظ التغييرات المتبقية.",
+    "drawRemovedRefreshing": "أُزيلت قرعة تلك المباراة للتو بسبب تغيير آخر — جارٍ التحديث",
+    "unsavedTitle": "تغييرات غير محفوظة في الجدولة",
+    "discardBeforeLeaving_zero": "تجاهل {{count}} تغييرات في الجدولة والمغادرة؟",
+    "discardBeforeLeaving_one": "تجاهل {{count}} تغيير في الجدولة والمغادرة؟",
+    "discardBeforeLeaving_two": "تجاهل تغييرَين ({{count}}) في الجدولة والمغادرة؟",
+    "discardBeforeLeaving_few": "تجاهل {{count}} تغييرات في الجدولة والمغادرة؟",
+    "discardBeforeLeaving_many": "تجاهل {{count}} تغييرًا في الجدولة والمغادرة؟",
+    "discardBeforeLeaving_other": "تجاهل {{count}} تغيير في الجدولة والمغادرة؟",
     "liveFeed": {
-      "outOfDate": "__TODO__",
-      "lastUpdated": "__TODO__",
-      "retry": "__TODO__"
+      "outOfDate": "قد تكون النتائج المباشرة قديمة.",
+      "lastUpdated": "آخر تحديث {{time}}.",
+      "retry": "إعادة المحاولة"
     }
   },
   "penalties": {
@@ -1512,7 +1512,7 @@
     "remove": "إزالة",
     "continueAndUnschedule": "المتابعة وإلغاء الجدولة",
     "noScore": "لا توجد نتيجة",
-    "returnToEvent": "__TODO__"
+    "returnToEvent": "العودة إلى الحدث"
   },
   "modals": {
     "deleteEvents": {
@@ -1577,7 +1577,7 @@
       "lightPalette": "سمة الوضع الفاتح",
       "darkPalette": "سمة الوضع الداكن",
       "smartComplements": "مكمّلات ذكية (للأشواط الديناميكية فقط)",
-      "useProviderDefault": "__TODO__"
+      "useProviderDefault": "استخدام الإعداد الافتراضي للمزوّد"
     },
     "editTournamentName": {
       "title": "تعديل اسم البطولة",
@@ -2576,8 +2576,8 @@
     "entriesByCategory": "تسجيلات الأحداث حسب الفئة",
     "ageInYear": "العمر في {{year}}",
     "unspecified": "غير محدد",
-    "burstColorCompetitive": "__TODO__",
-    "burstColorProgression": "__TODO__"
+    "burstColorCompetitive": "التلوين: التنافسية — انقر لعرض التقدّم",
+    "burstColorProgression": "التلوين: التقدّم — انقر لعرض التنافسية"
   },
   "drawers": {
     "editTournament": {
@@ -2808,12 +2808,12 @@
     "overwriteNotConfirmed": "لم يتم الحفظ — تبقى النتيجة الأخرى قائمة. أرسل مرة أخرى للكتابة فوقها.",
     "importIdentityCollision": "توقف الاستيراد عند صف البيانات {{row}} لأن أكثر من لاعب واحد قد يطابق المعرّف نفسه. تحقق من عمود المعرّف وأعد المحاولة.",
     "importTeamSaveFailed": "تم حفظ الأفراد، لكن تعذّر حفظ الفرق. أعد الاستيراد لإكمال إنشاء الفرق.",
-    "scheduleCleared_zero": "__TODO__",
-    "scheduleCleared_one": "__TODO__",
-    "scheduleCleared_two": "__TODO__",
-    "scheduleCleared_few": "__TODO__",
-    "scheduleCleared_many": "__TODO__",
-    "scheduleCleared_other": "__TODO__"
+    "scheduleCleared_zero": "تمت إزالة {{count}} مباريات",
+    "scheduleCleared_one": "تمت إزالة {{count}} مباراة",
+    "scheduleCleared_two": "تمت إزالة مباراتين ({{count}})",
+    "scheduleCleared_few": "تمت إزالة {{count}} مباريات",
+    "scheduleCleared_many": "تمت إزالة {{count}} مباراة",
+    "scheduleCleared_other": "تمت إزالة {{count}} مباراة"
   },
   "loginMenu": {
     "authorization": "التفويض",
@@ -5354,7 +5354,7 @@
     "resolveConflicts": "حل تعارضات اللاعبين؟",
     "nowOccupied": "فترة «الآن» على هذا الملعب مشغولة",
     "courtInPlay": "جارية على ملعب واحد في الوقت نفسه",
-    "discardFailed": "__TODO__"
+    "discardFailed": "تعذّر تجاهل الجدولة المعلّقة. يُرجى المحاولة مرة أخرى."
   },
   "welcome": {
     "events": "أنشئ الأحداث، وأدر القرعات، ونظّم البطولات من البداية إلى النهاية.",
@@ -5772,9 +5772,9 @@
     "tournamentReplaced": "غيّر أحد المسؤولين هذه البطولة على الخادم — جارٍ إعادة التحميل",
     "refreshWaiting": "توجد تغييرات أحدث على الخادم. ستُحمَّل بعد انتهاء إدخالك غير المحفوظ أو تغييرك المعلق",
     "refreshBlocked": "يمكن تحميل التغييرات الأحدث بعد انتهاء إدخالك غير المحفوظ أو تغييرك المعلق. قد يؤدي تحميلها الآن إلى تجاهله",
-    "outOfDate": "__TODO__",
-    "outOfDateSince": "__TODO__",
-    "outOfDateAction": "__TODO__"
+    "outOfDate": "غير محدَّث",
+    "outOfDateSince": "غير محدَّث · آخر تحديث {{time}}",
+    "outOfDateAction": "هذه النسخة متأخرة عن الخادم. انقر لتحميل أحدث نسخة."
   },
   "mutationPrompts": {
     "modify": "تعديل؟",
@@ -6240,6 +6240,6 @@
     }
   },
   "draw": {
-    "deletedByAnother": "__TODO__"
+    "deletedByAnother": "أزال مستخدم آخر القرعة التي كنت تعرضها."
   }
 }

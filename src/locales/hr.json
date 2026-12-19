@@ -1532,18 +1532,18 @@
     },
     "previousCourt": "Prethodni teren",
     "nextCourt": "Sljedeći teren",
-    "staleDrawSaveSkipped_one": "__TODO__",
-    "staleDrawSaveSkipped_few": "__TODO__",
-    "staleDrawSaveSkipped_other": "__TODO__",
-    "drawRemovedRefreshing": "__TODO__",
-    "unsavedTitle": "__TODO__",
-    "discardBeforeLeaving_one": "__TODO__",
-    "discardBeforeLeaving_few": "__TODO__",
-    "discardBeforeLeaving_other": "__TODO__",
+    "staleDrawSaveSkipped_one": "{{count}} promjena rasporeda nije spremljena — njezin ždrijeb izbrisao je drugi korisnik. Ostale promjene su spremljene.",
+    "staleDrawSaveSkipped_few": "{{count}} promjene rasporeda nisu spremljene — njihov ždrijeb izbrisao je drugi korisnik. Ostale promjene su spremljene.",
+    "staleDrawSaveSkipped_other": "{{count}} promjena rasporeda nije spremljeno — njihov ždrijeb izbrisao je drugi korisnik. Ostale promjene su spremljene.",
+    "drawRemovedRefreshing": "Ždrijeb tog meča upravo je uklonjen drugom promjenom — osvježavanje",
+    "unsavedTitle": "Nespremljene promjene rasporeda",
+    "discardBeforeLeaving_one": "Odbaciti {{count}} promjenu rasporeda i izaći?",
+    "discardBeforeLeaving_few": "Odbaciti {{count}} promjene rasporeda i izaći?",
+    "discardBeforeLeaving_other": "Odbaciti {{count}} promjena rasporeda i izaći?",
     "liveFeed": {
-      "outOfDate": "__TODO__",
-      "lastUpdated": "__TODO__",
-      "retry": "__TODO__"
+      "outOfDate": "Rezultati uživo možda nisu ažurni.",
+      "lastUpdated": "Zadnje ažuriranje {{time}}.",
+      "retry": "Pokušaj ponovno"
     }
   },
   "penalties": {
@@ -1595,7 +1595,7 @@
     "remove": "Ukloni",
     "continueAndUnschedule": "Nastavi i ukloni iz rasporeda",
     "noScore": "bez rezultata",
-    "returnToEvent": "__TODO__"
+    "returnToEvent": "Povratak na natjecanje"
   },
   "modals": {
     "deleteEvents": {
@@ -1660,7 +1660,7 @@
       "lightPalette": "Tema svijetlog načina",
       "darkPalette": "Tema tamnog načina",
       "smartComplements": "Pametne dopune (samo Dynamic Sets)",
-      "useProviderDefault": "__TODO__"
+      "useProviderDefault": "Koristi zadanu postavku pružatelja"
     },
     "editTournamentName": {
       "title": "Uredi naziv turnira",
@@ -2617,8 +2617,8 @@
     "entriesByCategory": "Prijave na natjecanja po kategoriji",
     "ageInYear": "Dob u {{year}}.",
     "unspecified": "Nije navedeno",
-    "burstColorCompetitive": "__TODO__",
-    "burstColorProgression": "__TODO__"
+    "burstColorCompetitive": "Boje: izjednačenost — kliknite za napredovanje",
+    "burstColorProgression": "Boje: napredovanje — kliknite za izjednačenost"
   },
   "drawers": {
     "editTournament": {
@@ -2837,9 +2837,9 @@
     "overwriteNotConfirmed": "Nije spremljeno — drugi rezultat ostaje. Pošaljite ponovno da ga prepišete.",
     "importIdentityCollision": "Uvoz zaustavljen kod podatkovnog retka {{row}} jer bi više igrača moglo odgovarati istom ID-u. Provjerite stupac identifikatora i pokušajte ponovno.",
     "importTeamSaveFailed": "Pojedinci su spremljeni, ali ekipe nije bilo moguće spremiti. Ponovite uvoz da dovršite stvaranje ekipa.",
-    "scheduleCleared_one": "__TODO__",
-    "scheduleCleared_few": "__TODO__",
-    "scheduleCleared_other": "__TODO__"
+    "scheduleCleared_one": "Uklonjen {{count}} meč",
+    "scheduleCleared_few": "Uklonjena {{count}} meča",
+    "scheduleCleared_other": "Uklonjeno {{count}} mečeva"
   },
   "loginMenu": {
     "authorization": "Autorizacija",
@@ -5126,7 +5126,7 @@
     "resolveConflicts": "Riješiti sukobe igrača?",
     "nowOccupied": "Termin Sada na tom terenu je zauzet",
     "courtInPlay": "Uživo na jednom terenu u isto vrijeme",
-    "discardFailed": "__TODO__"
+    "discardFailed": "Raspored na čekanju nije moguće odbaciti. Pokušajte ponovno."
   },
   "welcome": {
     "events": "Stvarajte natjecanja, upravljajte ždrijebovima i vodite turnire od početka do kraja.",
@@ -5520,9 +5520,9 @@
     "tournamentReplaced": "Administrator je promijenio ovaj turnir na poslužitelju — ponovno učitavanje",
     "refreshWaiting": "Novije promjene su na poslužitelju. Učitat će se kada završi vaš nespremljeni unos ili promjena na čekanju",
     "refreshBlocked": "Novije promjene mogu se učitati kada završi vaš nespremljeni unos ili promjena na čekanju. Učitavanje sada moglo bi ih odbaciti",
-    "outOfDate": "__TODO__",
-    "outOfDateSince": "__TODO__",
-    "outOfDateAction": "__TODO__"
+    "outOfDate": "Nije ažurno",
+    "outOfDateSince": "Nije ažurno · ažurirano u {{time}}",
+    "outOfDateAction": "Ova kopija zaostaje za poslužiteljem. Kliknite za učitavanje najnovije verzije."
   },
   "mutationPrompts": {
     "modify": "Izmijeniti?",
@@ -5976,6 +5976,6 @@
     }
   },
   "draw": {
-    "deletedByAnother": "__TODO__"
+    "deletedByAnother": "Ždrijeb koji ste pregledavali uklonio je drugi korisnik."
   }
 }

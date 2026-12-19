@@ -1356,18 +1356,18 @@
     },
     "previousCourt": "Court précédent",
     "nextCourt": "Court suivant",
-    "staleDrawSaveSkipped_one": "__TODO__",
-    "staleDrawSaveSkipped_many": "__TODO__",
-    "staleDrawSaveSkipped_other": "__TODO__",
-    "drawRemovedRefreshing": "__TODO__",
-    "unsavedTitle": "__TODO__",
-    "discardBeforeLeaving_one": "__TODO__",
-    "discardBeforeLeaving_many": "__TODO__",
-    "discardBeforeLeaving_other": "__TODO__",
+    "staleDrawSaveSkipped_one": "{{count}} modification de programmation n’a pas pu être enregistrée — son tableau a été supprimé par un autre utilisateur. Les autres modifications ont été enregistrées.",
+    "staleDrawSaveSkipped_many": "{{count}} modifications de programmation n’ont pas pu être enregistrées — leur tableau a été supprimé par un autre utilisateur. Les autres modifications ont été enregistrées.",
+    "staleDrawSaveSkipped_other": "{{count}} modifications de programmation n’ont pas pu être enregistrées — leur tableau a été supprimé par un autre utilisateur. Les autres modifications ont été enregistrées.",
+    "drawRemovedRefreshing": "Le tableau de ce match vient d’être supprimé par une autre modification — actualisation",
+    "unsavedTitle": "Modifications de programmation non enregistrées",
+    "discardBeforeLeaving_one": "Abandonner {{count}} modification de programmation et quitter ?",
+    "discardBeforeLeaving_many": "Abandonner {{count}} modifications de programmation et quitter ?",
+    "discardBeforeLeaving_other": "Abandonner {{count}} modifications de programmation et quitter ?",
     "liveFeed": {
-      "outOfDate": "__TODO__",
-      "lastUpdated": "__TODO__",
-      "retry": "__TODO__"
+      "outOfDate": "Les scores en direct ne sont peut-être pas à jour.",
+      "lastUpdated": "Dernière mise à jour {{time}}.",
+      "retry": "Réessayer"
     }
   },
   "penalties": {
@@ -1419,7 +1419,7 @@
     "remove": "Retirer",
     "continueAndUnschedule": "Continuer et déprogrammer",
     "noScore": "pas de score",
-    "returnToEvent": "__TODO__"
+    "returnToEvent": "Retour à l’épreuve"
   },
   "modals": {
     "deleteEvents": {
@@ -1484,7 +1484,7 @@
       "lightPalette": "Thème du mode clair",
       "darkPalette": "Thème du mode sombre",
       "smartComplements": "Compléments auto (Sets dynamiques uniquement)",
-      "useProviderDefault": "__TODO__"
+      "useProviderDefault": "Utiliser la valeur par défaut du fournisseur"
     },
     "editTournamentName": {
       "title": "Modifier le nom du tournoi",
@@ -2441,8 +2441,8 @@
     "entriesByCategory": "Inscriptions aux épreuves par catégorie",
     "ageInYear": "Âge en {{year}}",
     "unspecified": "Non précisé",
-    "burstColorCompetitive": "__TODO__",
-    "burstColorProgression": "__TODO__"
+    "burstColorCompetitive": "Couleurs : compétitivité — cliquer pour la progression",
+    "burstColorProgression": "Couleurs : progression — cliquer pour la compétitivité"
   },
   "drawers": {
     "editTournament": {
@@ -2661,9 +2661,9 @@
     "overwriteNotConfirmed": "Non enregistré — l’autre score est maintenu. Validez à nouveau pour l’écraser.",
     "importIdentityCollision": "Import arrêté à la ligne de données {{row}} car plusieurs joueurs pourraient correspondre au même identifiant. Vérifiez la colonne d’identifiant et réessayez.",
     "importTeamSaveFailed": "Les individus sont enregistrés, mais les équipes n’ont pas pu l’être. Relancez l’import pour terminer la création des équipes.",
-    "scheduleCleared_one": "__TODO__",
-    "scheduleCleared_many": "__TODO__",
-    "scheduleCleared_other": "__TODO__"
+    "scheduleCleared_one": "{{count}} match retiré",
+    "scheduleCleared_many": "{{count}} matchs retirés",
+    "scheduleCleared_other": "{{count}} matchs retirés"
   },
   "loginMenu": {
     "authorization": "Autorisation",
@@ -5126,7 +5126,7 @@
     "resolveConflicts": "Résoudre les conflits de joueurs ?",
     "nowOccupied": "Le créneau Maintenant de ce court est occupé",
     "courtInPlay": "En jeu sur un court au même moment",
-    "discardFailed": "__TODO__"
+    "discardFailed": "Le programme en attente n’a pas pu être abandonné. Veuillez réessayer."
   },
   "welcome": {
     "events": "Créez des épreuves, gérez les tableaux et menez les tournois du début à la fin.",
@@ -5520,9 +5520,9 @@
     "tournamentReplaced": "Un administrateur a modifié ce tournoi sur le serveur — rechargement",
     "refreshWaiting": "Des modifications plus récentes sont sur le serveur. Elles se chargeront une fois votre saisie non enregistrée ou votre modification en attente terminée",
     "refreshBlocked": "Des modifications plus récentes pourront se charger une fois votre saisie non enregistrée ou votre modification en attente terminée. Les charger maintenant pourrait l’annuler",
-    "outOfDate": "__TODO__",
-    "outOfDateSince": "__TODO__",
-    "outOfDateAction": "__TODO__"
+    "outOfDate": "Pas à jour",
+    "outOfDateSince": "Pas à jour · mis à jour à {{time}}",
+    "outOfDateAction": "Cette copie est en retard sur le serveur. Cliquez pour charger la dernière version."
   },
   "mutationPrompts": {
     "modify": "Modifier ?",
@@ -5976,6 +5976,6 @@
     }
   },
   "draw": {
-    "deletedByAnother": "__TODO__"
+    "deletedByAnother": "Le tableau que vous consultiez a été supprimé par un autre utilisateur."
   }
 }
