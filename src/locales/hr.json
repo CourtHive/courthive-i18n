@@ -331,6 +331,16 @@
         "autoReplaceQualifiers": "Automatski zamijeni kvalifikanta kada se promijeni rezultat kvalifikacija",
         "autoRemoveQualifiers": "Automatski ukloni kvalifikanta kada se ukloni rezultat kvalifikacija"
       }
+    },
+    "versions": {
+      "label": "__TODO__",
+      "serverFactory": "__TODO__",
+      "unavailable": "__TODO__",
+      "mismatch": "__TODO__",
+      "browser": "__TODO__",
+      "copy": "__TODO__",
+      "copied": "__TODO__",
+      "copyFailed": "__TODO__"
     }
   },
   "system": {
@@ -1056,7 +1066,8 @@
       "draw": "Po ždrijebu",
       "round": "Po kolu",
       "structure": "Po strukturi",
-      "time": "Po vremenu"
+      "time": "Po vremenu",
+      "status": "__TODO__"
     },
     "showCompleted": "Prikaži dovršene",
     "callToCourt": "Pozovi na teren",
@@ -1278,7 +1289,8 @@
       "time": {
         "ok": "Ovo vrijeme izgleda ostvarivo.",
         "warn": "Ovo vrijeme je ugroženo:",
-        "alert": "Ovo vrijeme nije moguće ostvariti:"
+        "alert": "Ovo vrijeme nije moguće ostvariti:",
+        "late": "__TODO__"
       }
     },
     "venueFrame": {
@@ -1379,7 +1391,21 @@
       "clearSelected_other": "__TODO__",
       "cleared_one": "__TODO__",
       "cleared_few": "__TODO__",
-      "cleared_other": "__TODO__"
+      "cleared_other": "__TODO__",
+      "tooltipUnfinished_one": "__TODO__",
+      "tooltipUnfinished_few": "__TODO__",
+      "tooltipUnfinished_other": "__TODO__",
+      "explanationUnfinished_one": "__TODO__",
+      "explanationUnfinished_few": "__TODO__",
+      "explanationUnfinished_other": "__TODO__",
+      "unfinishedHeading": "__TODO__",
+      "moveNote": "__TODO__",
+      "moveSelected_one": "__TODO__",
+      "moveSelected_few": "__TODO__",
+      "moveSelected_other": "__TODO__",
+      "moved_one": "__TODO__",
+      "moved_few": "__TODO__",
+      "moved_other": "__TODO__"
     },
     "dateBounds": {
       "notAfter": "__TODO__",
@@ -1425,7 +1451,85 @@
       "saveFailed": "__TODO__",
       "failed": "__TODO__"
     },
-    "markMatchesInProgress": "__TODO__"
+    "markMatchesInProgress": "__TODO__",
+    "pastTimeCount_one": "__TODO__",
+    "pastTimeCount_few": "__TODO__",
+    "pastTimeCount_other": "__TODO__",
+    "lateness": {
+      "title": "__TODO__",
+      "overviewIntro": "__TODO__",
+      "allCourts": "__TODO__",
+      "noPlan": "__TODO__",
+      "nothingYet": "__TODO__",
+      "now": "__TODO__",
+      "onTimeLine": "__TODO__",
+      "lineCaption": "__TODO__",
+      "behind_one": "__TODO__",
+      "behind_few": "__TODO__",
+      "behind_other": "__TODO__",
+      "ahead_one": "__TODO__",
+      "ahead_few": "__TODO__",
+      "ahead_other": "__TODO__",
+      "onTimeNow": "__TODO__",
+      "worst": "__TODO__",
+      "calledCount_one": "__TODO__",
+      "calledCount_few": "__TODO__",
+      "calledCount_other": "__TODO__",
+      "waitingCount_one": "__TODO__",
+      "waitingCount_few": "__TODO__",
+      "waitingCount_other": "__TODO__",
+      "pointLate_one": "__TODO__",
+      "pointLate_few": "__TODO__",
+      "pointLate_other": "__TODO__",
+      "pointEarly_one": "__TODO__",
+      "pointEarly_few": "__TODO__",
+      "pointEarly_other": "__TODO__",
+      "pointOnTime": "__TODO__",
+      "pointWaiting_one": "__TODO__",
+      "pointWaiting_few": "__TODO__",
+      "pointWaiting_other": "__TODO__",
+      "band": {
+        "early": "__TODO__",
+        "onTime": "__TODO__",
+        "late": "__TODO__",
+        "veryLate": "__TODO__",
+        "waiting": "__TODO__"
+      },
+      "table": {
+        "planned": "__TODO__",
+        "match": "__TODO__",
+        "status": "__TODO__"
+      }
+    },
+    "showCourtsWithNew_one": "__TODO__",
+    "showCourtsWithNew_few": "__TODO__",
+    "showCourtsWithNew_other": "__TODO__",
+    "newOnCourt_one": "__TODO__",
+    "newOnCourt_few": "__TODO__",
+    "newOnCourt_other": "__TODO__",
+    "newOnHiddenCourts_one": "__TODO__",
+    "newOnHiddenCourts_few": "__TODO__",
+    "newOnHiddenCourts_other": "__TODO__",
+    "revealHiddenOnNew": "__TODO__",
+    "sendMatchUp": "__TODO__",
+    "courtQueue": "__TODO__",
+    "noSendCourts": "__TODO__",
+    "sendUnavailable": "__TODO__",
+    "cell": {
+      "final": "__TODO__",
+      "retired": "__TODO__",
+      "defaulted": "__TODO__",
+      "walkover": "__TODO__",
+      "doubleWalkover": "__TODO__",
+      "abandoned": "__TODO__",
+      "cancelled": "__TODO__",
+      "live": "__TODO__",
+      "called": "__TODO__",
+      "waiting": "__TODO__",
+      "tbd": "__TODO__",
+      "bye": "__TODO__",
+      "winner": "__TODO__"
+    }
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Čujna opscenost",
@@ -1800,7 +1904,10 @@
       "saveConflict": "Poslužitelj ima noviju verziju ovog turnira. Ništa nije spremljeno, a vaša lokalna kopija je zadržana. Učitavanje kopije s poslužitelja zamjenjuje je.",
       "saveExists": "Ovaj turnir već postoji na poslužitelju. Ništa nije spremljeno, a vaša lokalna kopija je zadržana.",
       "saveUncertain": "Nije moguće potvrditi da je spremanje stiglo na poslužitelj. Vaša lokalna kopija je zadržana; pokušajte ponovno.",
-      "loadServerCopy": "Učitaj kopiju s poslužitelja"
+      "loadServerCopy": "Učitaj kopiju s poslužitelja",
+      "serverCopyUnknown": "__TODO__",
+      "serverCopyUnchecked": "__TODO__",
+      "goOnlineUnchecked": "__TODO__"
     },
     "manageAccess": {
       "title": "Upravljaj pristupom",
@@ -2708,7 +2815,9 @@
     "durableChangeNeedsReview": "Ranija izmjena treba pregled. Osvježite turnir prije nastavka.",
     "durableCommandNotStored": "Trajna naredba nije se mogla pohraniti za ovu sesiju",
     "durableQueueFailed": "Izmjena se nije mogla trajno staviti u red čekanja; ostavite ovu stranicu otvorenom",
-    "overwriteNotConfirmed": "__TODO__"
+    "overwriteNotConfirmed": "__TODO__",
+    "importIdentityCollision": "__TODO__",
+    "importTeamSaveFailed": "__TODO__"
   },
   "loginMenu": {
     "authorization": "Autorizacija",
@@ -2952,7 +3061,8 @@
       "statusStripLabel": "__TODO__",
       "eventLabel": "__TODO__",
       "flightLabel": "__TODO__",
-      "showStatusBar": "__TODO__"
+      "showStatusBar": "__TODO__",
+      "incomplete": "__TODO__"
     },
     "schedule": {
       "searchParticipants": "Pretraži sudionike",
@@ -4992,7 +5102,8 @@
     "noScheduled": "Na ovaj dan nema zakazanih mečeva za rješavanje",
     "noConflicts": "Na ovaj dan nema sukoba igrača za rješavanje",
     "resolveConflicts": "Riješiti sukobe igrača?",
-    "nowOccupied": "Termin Sada na tom terenu je zauzet"
+    "nowOccupied": "Termin Sada na tom terenu je zauzet",
+    "courtInPlay": "__TODO__"
   },
   "welcome": {
     "events": "Stvarajte natjecanja, upravljajte ždrijebovima i vodite turnire od početka do kraja.",
@@ -5074,7 +5185,16 @@
     "delivered": "Dostavljeno",
     "notDelivered": "Nije dostavljeno",
     "retry": "Pokušaj ponovno",
-    "clickToRetry": "Kliknite za ponovno slanje."
+    "clickToRetry": "Kliknite za ponovno slanje.",
+    "sent": "__TODO__",
+    "readBy": "__TODO__",
+    "delete": "__TODO__",
+    "deleteConfirm": "__TODO__",
+    "deleted": "__TODO__",
+    "deleteFailed": "__TODO__",
+    "readReceipts": "__TODO__",
+    "readReceiptsHint": "__TODO__",
+    "readReceiptsFailed": "__TODO__"
   },
   "drawActions": {
     "pagePlayoff": "Page doigravanje",
@@ -5227,7 +5347,24 @@
       "refusedExplain_few": "__TODO__",
       "refusedExplain_other": "__TODO__",
       "notScorable": "__TODO__",
-      "refusedByFactory": "__TODO__"
+      "refusedByFactory": "__TODO__",
+      "bye": "__TODO__",
+      "hasResult": "__TODO__",
+      "hasScore": "__TODO__"
+    },
+    "moveToToday": {
+      "label": "__TODO__",
+      "confirmTitle_one": "__TODO__",
+      "confirmTitle_few": "__TODO__",
+      "confirmTitle_other": "__TODO__",
+      "confirmExplain": "__TODO__",
+      "skipped_one": "__TODO__",
+      "skipped_few": "__TODO__",
+      "skipped_other": "__TODO__",
+      "nothingToMove": "__TODO__",
+      "moved_one": "__TODO__",
+      "moved_few": "__TODO__",
+      "moved_other": "__TODO__"
     }
   },
   "groupings": {
@@ -5294,7 +5431,14 @@
     "issuesWithErrors": "Problemi rasporeda — barem jedan je pogreška",
     "issuesWarningsOnly": "Problemi rasporeda — samo upozorenja, bez pogrešaka",
     "warningBars": "Trake upozorenja",
-    "warningBarsHint": "Prikaži probleme razine upozorenja na ćelijama mreže. Pogreške se uvijek prikazuju."
+    "warningBarsHint": "Prikaži probleme razine upozorenja na ćelijama mreže. Pogreške se uvijek prikazuju.",
+    "cellLayout": "__TODO__",
+    "cellLayoutHint": "__TODO__",
+    "cellLayoutAuto": "__TODO__",
+    "cellLayoutTiles": "__TODO__",
+    "cellLayoutCards": "__TODO__",
+    "cellLayoutDraw": "__TODO__",
+    "cellLayoutClassic": "__TODO__"
   },
   "scheduleResults": {
     "title": "Rezultati rasporeda",
@@ -5760,5 +5904,14 @@
     "adminMail": "__TODO__",
     "bug": "__TODO__",
     "suggestion": "__TODO__"
+  },
+  "versionNotice": {
+    "update": "__TODO__",
+    "available": "__TODO__",
+    "cached": "__TODO__",
+    "patch": "__TODO__",
+    "minor": "__TODO__",
+    "major": "__TODO__",
+    "blocked": "__TODO__"
   }
 }

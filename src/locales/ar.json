@@ -327,6 +327,16 @@
         "autoReplaceQualifiers": "استبدال المؤهل تلقائياً عند تغيّر نتيجة في التصفيات",
         "autoRemoveQualifiers": "إزالة المؤهل تلقائياً عند إزالة نتيجة في التصفيات"
       }
+    },
+    "versions": {
+      "label": "__TODO__",
+      "serverFactory": "__TODO__",
+      "unavailable": "__TODO__",
+      "mismatch": "__TODO__",
+      "browser": "__TODO__",
+      "copy": "__TODO__",
+      "copied": "__TODO__",
+      "copyFailed": "__TODO__"
     }
   },
   "round_names": {
@@ -883,7 +893,8 @@
       "draw": "حسب القرعة",
       "round": "حسب الجولة",
       "structure": "حسب البنية",
-      "time": "حسب الوقت"
+      "time": "حسب الوقت",
+      "status": "__TODO__"
     },
     "showCompleted": "عرض المكتملة",
     "callToCourt": "النداء إلى الملعب",
@@ -1120,7 +1131,8 @@
       "time": {
         "ok": "يبدو هذا الوقت قابلاً للتحقيق.",
         "warn": "هذا الوقت معرّض للخطر:",
-        "alert": "لا يمكن الالتزام بهذا الوقت:"
+        "alert": "لا يمكن الالتزام بهذا الوقت:",
+        "late": "__TODO__"
       }
     },
     "venueFrame": {
@@ -1236,7 +1248,33 @@
       "cleared_two": "__TODO__",
       "cleared_few": "__TODO__",
       "cleared_many": "__TODO__",
-      "cleared_other": "__TODO__"
+      "cleared_other": "__TODO__",
+      "tooltipUnfinished_zero": "__TODO__",
+      "tooltipUnfinished_one": "__TODO__",
+      "tooltipUnfinished_two": "__TODO__",
+      "tooltipUnfinished_few": "__TODO__",
+      "tooltipUnfinished_many": "__TODO__",
+      "tooltipUnfinished_other": "__TODO__",
+      "explanationUnfinished_zero": "__TODO__",
+      "explanationUnfinished_one": "__TODO__",
+      "explanationUnfinished_two": "__TODO__",
+      "explanationUnfinished_few": "__TODO__",
+      "explanationUnfinished_many": "__TODO__",
+      "explanationUnfinished_other": "__TODO__",
+      "unfinishedHeading": "__TODO__",
+      "moveNote": "__TODO__",
+      "moveSelected_zero": "__TODO__",
+      "moveSelected_one": "__TODO__",
+      "moveSelected_two": "__TODO__",
+      "moveSelected_few": "__TODO__",
+      "moveSelected_many": "__TODO__",
+      "moveSelected_other": "__TODO__",
+      "moved_zero": "__TODO__",
+      "moved_one": "__TODO__",
+      "moved_two": "__TODO__",
+      "moved_few": "__TODO__",
+      "moved_many": "__TODO__",
+      "moved_other": "__TODO__"
     },
     "dateBounds": {
       "notAfter": "__TODO__",
@@ -1291,7 +1329,118 @@
       "saveFailed": "__TODO__",
       "failed": "__TODO__"
     },
-    "markMatchesInProgress": "__TODO__"
+    "markMatchesInProgress": "__TODO__",
+    "pastTimeCount_zero": "__TODO__",
+    "pastTimeCount_one": "__TODO__",
+    "pastTimeCount_two": "__TODO__",
+    "pastTimeCount_few": "__TODO__",
+    "pastTimeCount_many": "__TODO__",
+    "pastTimeCount_other": "__TODO__",
+    "lateness": {
+      "title": "__TODO__",
+      "overviewIntro": "__TODO__",
+      "allCourts": "__TODO__",
+      "noPlan": "__TODO__",
+      "nothingYet": "__TODO__",
+      "now": "__TODO__",
+      "onTimeLine": "__TODO__",
+      "lineCaption": "__TODO__",
+      "behind_zero": "__TODO__",
+      "behind_one": "__TODO__",
+      "behind_two": "__TODO__",
+      "behind_few": "__TODO__",
+      "behind_many": "__TODO__",
+      "behind_other": "__TODO__",
+      "ahead_zero": "__TODO__",
+      "ahead_one": "__TODO__",
+      "ahead_two": "__TODO__",
+      "ahead_few": "__TODO__",
+      "ahead_many": "__TODO__",
+      "ahead_other": "__TODO__",
+      "onTimeNow": "__TODO__",
+      "worst": "__TODO__",
+      "calledCount_zero": "__TODO__",
+      "calledCount_one": "__TODO__",
+      "calledCount_two": "__TODO__",
+      "calledCount_few": "__TODO__",
+      "calledCount_many": "__TODO__",
+      "calledCount_other": "__TODO__",
+      "waitingCount_zero": "__TODO__",
+      "waitingCount_one": "__TODO__",
+      "waitingCount_two": "__TODO__",
+      "waitingCount_few": "__TODO__",
+      "waitingCount_many": "__TODO__",
+      "waitingCount_other": "__TODO__",
+      "pointLate_zero": "__TODO__",
+      "pointLate_one": "__TODO__",
+      "pointLate_two": "__TODO__",
+      "pointLate_few": "__TODO__",
+      "pointLate_many": "__TODO__",
+      "pointLate_other": "__TODO__",
+      "pointEarly_zero": "__TODO__",
+      "pointEarly_one": "__TODO__",
+      "pointEarly_two": "__TODO__",
+      "pointEarly_few": "__TODO__",
+      "pointEarly_many": "__TODO__",
+      "pointEarly_other": "__TODO__",
+      "pointOnTime": "__TODO__",
+      "pointWaiting_zero": "__TODO__",
+      "pointWaiting_one": "__TODO__",
+      "pointWaiting_two": "__TODO__",
+      "pointWaiting_few": "__TODO__",
+      "pointWaiting_many": "__TODO__",
+      "pointWaiting_other": "__TODO__",
+      "band": {
+        "early": "__TODO__",
+        "onTime": "__TODO__",
+        "late": "__TODO__",
+        "veryLate": "__TODO__",
+        "waiting": "__TODO__"
+      },
+      "table": {
+        "planned": "__TODO__",
+        "match": "__TODO__",
+        "status": "__TODO__"
+      }
+    },
+    "showCourtsWithNew_zero": "__TODO__",
+    "showCourtsWithNew_one": "__TODO__",
+    "showCourtsWithNew_two": "__TODO__",
+    "showCourtsWithNew_few": "__TODO__",
+    "showCourtsWithNew_many": "__TODO__",
+    "showCourtsWithNew_other": "__TODO__",
+    "newOnCourt_zero": "__TODO__",
+    "newOnCourt_one": "__TODO__",
+    "newOnCourt_two": "__TODO__",
+    "newOnCourt_few": "__TODO__",
+    "newOnCourt_many": "__TODO__",
+    "newOnCourt_other": "__TODO__",
+    "newOnHiddenCourts_zero": "__TODO__",
+    "newOnHiddenCourts_one": "__TODO__",
+    "newOnHiddenCourts_two": "__TODO__",
+    "newOnHiddenCourts_few": "__TODO__",
+    "newOnHiddenCourts_many": "__TODO__",
+    "newOnHiddenCourts_other": "__TODO__",
+    "revealHiddenOnNew": "__TODO__",
+    "sendMatchUp": "__TODO__",
+    "courtQueue": "__TODO__",
+    "noSendCourts": "__TODO__",
+    "sendUnavailable": "__TODO__",
+    "cell": {
+      "final": "__TODO__",
+      "retired": "__TODO__",
+      "defaulted": "__TODO__",
+      "walkover": "__TODO__",
+      "doubleWalkover": "__TODO__",
+      "abandoned": "__TODO__",
+      "cancelled": "__TODO__",
+      "live": "__TODO__",
+      "called": "__TODO__",
+      "waiting": "__TODO__",
+      "tbd": "__TODO__",
+      "bye": "__TODO__",
+      "winner": "__TODO__"
+    }
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "سباب مسموع",
@@ -1590,7 +1739,10 @@
       "saveConflict": "لدى الخادم إصدار أحدث من هذه البطولة. لم يُحفظ أي شيء وتم الإبقاء على نسختك المحلية. تحميل نسخة الخادم يستبدلها.",
       "saveExists": "هذه البطولة موجودة بالفعل على الخادم. لم يُحفظ أي شيء وتم الإبقاء على نسختك المحلية.",
       "saveUncertain": "تعذّر التأكد من وصول الحفظ إلى الخادم. تم الإبقاء على نسختك المحلية؛ حاول مرة أخرى.",
-      "loadServerCopy": "تحميل نسخة الخادم"
+      "loadServerCopy": "تحميل نسخة الخادم",
+      "serverCopyUnknown": "__TODO__",
+      "serverCopyUnchecked": "__TODO__",
+      "goOnlineUnchecked": "__TODO__"
     },
     "inviteUser": {
       "title": "دعوة مستخدم",
@@ -2628,7 +2780,9 @@
     "durableChangeNeedsReview": "تغيير سابق يحتاج إلى مراجعة. حدّث البطولة قبل المتابعة.",
     "durableCommandNotStored": "تعذّر تخزين الأمر الدائم لهذه الجلسة",
     "durableQueueFailed": "تعذّر وضع التغيير في قائمة الانتظار بشكل دائم؛ أبقِ هذه الصفحة مفتوحة",
-    "overwriteNotConfirmed": "__TODO__"
+    "overwriteNotConfirmed": "__TODO__",
+    "importIdentityCollision": "__TODO__",
+    "importTeamSaveFailed": "__TODO__"
   },
   "loginMenu": {
     "authorization": "التفويض",
@@ -2872,7 +3026,8 @@
       "statusStripLabel": "__TODO__",
       "eventLabel": "__TODO__",
       "flightLabel": "__TODO__",
-      "showStatusBar": "__TODO__"
+      "showStatusBar": "__TODO__",
+      "incomplete": "__TODO__"
     },
     "schedule": {
       "searchParticipants": "البحث عن مشاركين",
@@ -5166,7 +5321,8 @@
     "noScheduled": "لا توجد مباريات مجدولة لمعالجتها في هذا اليوم",
     "noConflicts": "لا توجد تعارضات لاعبين لحلّها في هذا اليوم",
     "resolveConflicts": "حل تعارضات اللاعبين؟",
-    "nowOccupied": "فترة «الآن» على هذا الملعب مشغولة"
+    "nowOccupied": "فترة «الآن» على هذا الملعب مشغولة",
+    "courtInPlay": "__TODO__"
   },
   "welcome": {
     "events": "أنشئ الأحداث، وأدر القرعات، ونظّم البطولات من البداية إلى النهاية.",
@@ -5248,7 +5404,16 @@
     "delivered": "تم التسليم",
     "notDelivered": "لم يتم التسليم",
     "retry": "إعادة المحاولة",
-    "clickToRetry": "انقر لإرسالها مرة أخرى."
+    "clickToRetry": "انقر لإرسالها مرة أخرى.",
+    "sent": "__TODO__",
+    "readBy": "__TODO__",
+    "delete": "__TODO__",
+    "deleteConfirm": "__TODO__",
+    "deleted": "__TODO__",
+    "deleteFailed": "__TODO__",
+    "readReceipts": "__TODO__",
+    "readReceiptsHint": "__TODO__",
+    "readReceiptsFailed": "__TODO__"
   },
   "drawActions": {
     "pagePlayoff": "ملحق Page",
@@ -5413,7 +5578,33 @@
       "refusedExplain_many": "__TODO__",
       "refusedExplain_other": "__TODO__",
       "notScorable": "__TODO__",
-      "refusedByFactory": "__TODO__"
+      "refusedByFactory": "__TODO__",
+      "bye": "__TODO__",
+      "hasResult": "__TODO__",
+      "hasScore": "__TODO__"
+    },
+    "moveToToday": {
+      "label": "__TODO__",
+      "confirmTitle_zero": "__TODO__",
+      "confirmTitle_one": "__TODO__",
+      "confirmTitle_two": "__TODO__",
+      "confirmTitle_few": "__TODO__",
+      "confirmTitle_many": "__TODO__",
+      "confirmTitle_other": "__TODO__",
+      "confirmExplain": "__TODO__",
+      "skipped_zero": "__TODO__",
+      "skipped_one": "__TODO__",
+      "skipped_two": "__TODO__",
+      "skipped_few": "__TODO__",
+      "skipped_many": "__TODO__",
+      "skipped_other": "__TODO__",
+      "nothingToMove": "__TODO__",
+      "moved_zero": "__TODO__",
+      "moved_one": "__TODO__",
+      "moved_two": "__TODO__",
+      "moved_few": "__TODO__",
+      "moved_many": "__TODO__",
+      "moved_other": "__TODO__"
     }
   },
   "groupings": {
@@ -5483,7 +5674,14 @@
     "issuesWithErrors": "مشكلات الجدولة — واحدة منها على الأقل خطأ",
     "issuesWarningsOnly": "مشكلات الجدولة — تحذيرات فقط، بلا أخطاء",
     "warningBars": "أشرطة التحذير",
-    "warningBarsHint": "إظهار المشكلات بمستوى التحذير على خلايا الشبكة. الأخطاء تظهر دائماً."
+    "warningBarsHint": "إظهار المشكلات بمستوى التحذير على خلايا الشبكة. الأخطاء تظهر دائماً.",
+    "cellLayout": "__TODO__",
+    "cellLayoutHint": "__TODO__",
+    "cellLayoutAuto": "__TODO__",
+    "cellLayoutTiles": "__TODO__",
+    "cellLayoutCards": "__TODO__",
+    "cellLayoutDraw": "__TODO__",
+    "cellLayoutClassic": "__TODO__"
   },
   "scheduleResults": {
     "title": "نتائج الجدولة",
@@ -5958,5 +6156,14 @@
     "adminMail": "__TODO__",
     "bug": "__TODO__",
     "suggestion": "__TODO__"
+  },
+  "versionNotice": {
+    "update": "__TODO__",
+    "available": "__TODO__",
+    "cached": "__TODO__",
+    "patch": "__TODO__",
+    "minor": "__TODO__",
+    "major": "__TODO__",
+    "blocked": "__TODO__"
   }
 }
