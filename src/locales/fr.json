@@ -1355,7 +1355,20 @@
       "winner": "vainqueur"
     },
     "previousCourt": "Court précédent",
-    "nextCourt": "Court suivant"
+    "nextCourt": "Court suivant",
+    "staleDrawSaveSkipped_one": "__TODO__",
+    "staleDrawSaveSkipped_many": "__TODO__",
+    "staleDrawSaveSkipped_other": "__TODO__",
+    "drawRemovedRefreshing": "__TODO__",
+    "unsavedTitle": "__TODO__",
+    "discardBeforeLeaving_one": "__TODO__",
+    "discardBeforeLeaving_many": "__TODO__",
+    "discardBeforeLeaving_other": "__TODO__",
+    "liveFeed": {
+      "outOfDate": "__TODO__",
+      "lastUpdated": "__TODO__",
+      "retry": "__TODO__"
+    }
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Obscénité audible",
@@ -1405,7 +1418,8 @@
     "iSavedIt": "Je l'ai enregistré",
     "remove": "Retirer",
     "continueAndUnschedule": "Continuer et déprogrammer",
-    "noScore": "pas de score"
+    "noScore": "pas de score",
+    "returnToEvent": "__TODO__"
   },
   "modals": {
     "deleteEvents": {
@@ -1469,7 +1483,8 @@
       "themeMode": "Mode",
       "lightPalette": "Thème du mode clair",
       "darkPalette": "Thème du mode sombre",
-      "smartComplements": "Compléments auto (Sets dynamiques uniquement)"
+      "smartComplements": "Compléments auto (Sets dynamiques uniquement)",
+      "useProviderDefault": "__TODO__"
     },
     "editTournamentName": {
       "title": "Modifier le nom du tournoi",
@@ -2425,7 +2440,9 @@
     "playersBySex": "Joueurs par sexe",
     "entriesByCategory": "Inscriptions aux épreuves par catégorie",
     "ageInYear": "Âge en {{year}}",
-    "unspecified": "Non précisé"
+    "unspecified": "Non précisé",
+    "burstColorCompetitive": "__TODO__",
+    "burstColorProgression": "__TODO__"
   },
   "drawers": {
     "editTournament": {
@@ -2643,7 +2660,10 @@
     "durableQueueFailed": "La modification n’a pas pu être mise en file d’attente de façon durable ; gardez cette page ouverte",
     "overwriteNotConfirmed": "Non enregistré — l’autre score est maintenu. Validez à nouveau pour l’écraser.",
     "importIdentityCollision": "Import arrêté à la ligne de données {{row}} car plusieurs joueurs pourraient correspondre au même identifiant. Vérifiez la colonne d’identifiant et réessayez.",
-    "importTeamSaveFailed": "Les individus sont enregistrés, mais les équipes n’ont pas pu l’être. Relancez l’import pour terminer la création des équipes."
+    "importTeamSaveFailed": "Les individus sont enregistrés, mais les équipes n’ont pas pu l’être. Relancez l’import pour terminer la création des équipes.",
+    "scheduleCleared_one": "__TODO__",
+    "scheduleCleared_many": "__TODO__",
+    "scheduleCleared_other": "__TODO__"
   },
   "loginMenu": {
     "authorization": "Autorisation",
@@ -5105,7 +5125,8 @@
     "noConflicts": "Aucun conflit de joueur à résoudre ce jour-là",
     "resolveConflicts": "Résoudre les conflits de joueurs ?",
     "nowOccupied": "Le créneau Maintenant de ce court est occupé",
-    "courtInPlay": "En jeu sur un court au même moment"
+    "courtInPlay": "En jeu sur un court au même moment",
+    "discardFailed": "__TODO__"
   },
   "welcome": {
     "events": "Créez des épreuves, gérez les tableaux et menez les tournois du début à la fin.",
@@ -5498,7 +5519,10 @@
     "updateFailed": "Échec de la mise à jour distante — veuillez recharger",
     "tournamentReplaced": "Un administrateur a modifié ce tournoi sur le serveur — rechargement",
     "refreshWaiting": "Des modifications plus récentes sont sur le serveur. Elles se chargeront une fois votre saisie non enregistrée ou votre modification en attente terminée",
-    "refreshBlocked": "Des modifications plus récentes pourront se charger une fois votre saisie non enregistrée ou votre modification en attente terminée. Les charger maintenant pourrait l’annuler"
+    "refreshBlocked": "Des modifications plus récentes pourront se charger une fois votre saisie non enregistrée ou votre modification en attente terminée. Les charger maintenant pourrait l’annuler",
+    "outOfDate": "__TODO__",
+    "outOfDateSince": "__TODO__",
+    "outOfDateAction": "__TODO__"
   },
   "mutationPrompts": {
     "modify": "Modifier ?",
@@ -5950,5 +5974,8 @@
       "version": "La version doit ressembler à 1.0.0",
       "pointsAuthority": "Une politique de points de classement a besoin de sa propre autorité des points"
     }
+  },
+  "draw": {
+    "deletedByAnother": "__TODO__"
   }
 }

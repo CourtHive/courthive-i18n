@@ -1355,7 +1355,20 @@
       "winner": "ganador"
     },
     "previousCourt": "Cancha anterior",
-    "nextCourt": "Cancha siguiente"
+    "nextCourt": "Cancha siguiente",
+    "staleDrawSaveSkipped_one": "__TODO__",
+    "staleDrawSaveSkipped_many": "__TODO__",
+    "staleDrawSaveSkipped_other": "__TODO__",
+    "drawRemovedRefreshing": "__TODO__",
+    "unsavedTitle": "__TODO__",
+    "discardBeforeLeaving_one": "__TODO__",
+    "discardBeforeLeaving_many": "__TODO__",
+    "discardBeforeLeaving_other": "__TODO__",
+    "liveFeed": {
+      "outOfDate": "__TODO__",
+      "lastUpdated": "__TODO__",
+      "retry": "__TODO__"
+    }
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Obscenidad Audible",
@@ -1405,7 +1418,8 @@
     "iSavedIt": "Lo guardé",
     "remove": "Quitar",
     "continueAndUnschedule": "Continuar y desprogramar",
-    "noScore": "sin puntaje"
+    "noScore": "sin puntaje",
+    "returnToEvent": "__TODO__"
   },
   "modals": {
     "deleteEvents": {
@@ -1469,7 +1483,8 @@
       "themeMode": "Modo",
       "lightPalette": "Tema del modo claro",
       "darkPalette": "Tema del modo oscuro",
-      "smartComplements": "Complementos inteligentes (solo Dynamic Sets)"
+      "smartComplements": "Complementos inteligentes (solo Dynamic Sets)",
+      "useProviderDefault": "__TODO__"
     },
     "editTournamentName": {
       "title": "Editar Nombre del Torneo",
@@ -2425,7 +2440,9 @@
     "playersBySex": "Jugadores por sexo",
     "entriesByCategory": "Inscripciones a eventos por categoría",
     "ageInYear": "Edad en {{year}}",
-    "unspecified": "Sin especificar"
+    "unspecified": "Sin especificar",
+    "burstColorCompetitive": "__TODO__",
+    "burstColorProgression": "__TODO__"
   },
   "drawers": {
     "editTournament": {
@@ -2643,7 +2660,10 @@
     "durableQueueFailed": "No se pudo poner el cambio en cola de forma persistente; mantenga esta página abierta",
     "overwriteNotConfirmed": "No guardado — se mantiene el otro puntaje. Envíe de nuevo para sobrescribirlo.",
     "importIdentityCollision": "La importación se detuvo en la fila de datos {{row}} porque más de un jugador podría coincidir con el mismo ID. Revise la columna de identificador y vuelva a intentarlo.",
-    "importTeamSaveFailed": "Los individuales se guardaron, pero no se pudieron guardar los equipos. Repita la importación para terminar de crear los equipos."
+    "importTeamSaveFailed": "Los individuales se guardaron, pero no se pudieron guardar los equipos. Repita la importación para terminar de crear los equipos.",
+    "scheduleCleared_one": "__TODO__",
+    "scheduleCleared_many": "__TODO__",
+    "scheduleCleared_other": "__TODO__"
   },
   "loginMenu": {
     "authorization": "Autorización",
@@ -5105,7 +5125,8 @@
     "noConflicts": "No hay conflictos de jugadores que resolver en este día",
     "resolveConflicts": "¿Resolver los conflictos de jugadores?",
     "nowOccupied": "La franja Ahora de esa cancha está ocupada",
-    "courtInPlay": "En vivo en una cancha al mismo tiempo"
+    "courtInPlay": "En vivo en una cancha al mismo tiempo",
+    "discardFailed": "__TODO__"
   },
   "welcome": {
     "events": "Cree eventos, gestione cuadros y dirija torneos de principio a fin.",
@@ -5498,7 +5519,10 @@
     "updateFailed": "Error en la actualización remota: vuelva a cargar",
     "tournamentReplaced": "Un administrador cambió este torneo en el servidor — recargando",
     "refreshWaiting": "Hay cambios más recientes en el servidor. Se cargarán cuando termine su entrada sin guardar o su cambio pendiente",
-    "refreshBlocked": "Los cambios más recientes se pueden cargar cuando termine su entrada sin guardar o su cambio pendiente. Cargarlos ahora podría descartarlo"
+    "refreshBlocked": "Los cambios más recientes se pueden cargar cuando termine su entrada sin guardar o su cambio pendiente. Cargarlos ahora podría descartarlo",
+    "outOfDate": "__TODO__",
+    "outOfDateSince": "__TODO__",
+    "outOfDateAction": "__TODO__"
   },
   "mutationPrompts": {
     "modify": "¿Modificar?",
@@ -5950,5 +5974,8 @@
       "version": "La versión debe tener la forma 1.0.0",
       "pointsAuthority": "Una política de puntos de ranking necesita su propia autoridad de puntos"
     }
+  },
+  "draw": {
+    "deletedByAnother": "__TODO__"
   }
 }
