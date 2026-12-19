@@ -1560,7 +1560,22 @@
       "winner": "vítěz"
     },
     "previousCourt": "Předchozí kurt",
-    "nextCourt": "Další kurt"
+    "nextCourt": "Další kurt",
+    "staleDrawSaveSkipped_one": "__TODO__",
+    "staleDrawSaveSkipped_few": "__TODO__",
+    "staleDrawSaveSkipped_many": "__TODO__",
+    "staleDrawSaveSkipped_other": "__TODO__",
+    "drawRemovedRefreshing": "__TODO__",
+    "unsavedTitle": "__TODO__",
+    "discardBeforeLeaving_one": "__TODO__",
+    "discardBeforeLeaving_few": "__TODO__",
+    "discardBeforeLeaving_many": "__TODO__",
+    "discardBeforeLeaving_other": "__TODO__",
+    "liveFeed": {
+      "outOfDate": "__TODO__",
+      "lastUpdated": "__TODO__",
+      "retry": "__TODO__"
+    }
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Slyšitelná obscenita",
@@ -1610,7 +1625,8 @@
     "iSavedIt": "Uložil jsem to",
     "remove": "Odebrat",
     "continueAndUnschedule": "Pokračovat a zrušit naplánování",
-    "noScore": "bez skóre"
+    "noScore": "bez skóre",
+    "returnToEvent": "__TODO__"
   },
   "modals": {
     "deleteEvents": {
@@ -1674,7 +1690,8 @@
       "themeMode": "Režim",
       "lightPalette": "Motiv světlého režimu",
       "darkPalette": "Motiv tmavého režimu",
-      "smartComplements": "Chytré doplňky (pouze Dynamic Sets)"
+      "smartComplements": "Chytré doplňky (pouze Dynamic Sets)",
+      "useProviderDefault": "__TODO__"
     },
     "editTournamentName": {
       "title": "Upravit název turnaje",
@@ -2644,7 +2661,9 @@
     "playersBySex": "Hráči podle pohlaví",
     "entriesByCategory": "Přihlášky do soutěží podle kategorie",
     "ageInYear": "Věk v roce {{year}}",
-    "unspecified": "Neuvedeno"
+    "unspecified": "Neuvedeno",
+    "burstColorCompetitive": "__TODO__",
+    "burstColorProgression": "__TODO__"
   },
   "drawers": {
     "editTournament": {
@@ -2866,7 +2885,11 @@
     "durableQueueFailed": "Změnu nelze trvale zařadit do fronty; nechte tuto stránku otevřenou",
     "overwriteNotConfirmed": "Neuloženo — platí druhé skóre. Odešlete znovu, chcete-li ho přepsat.",
     "importIdentityCollision": "Import se zastavil na datovém řádku {{row}}, protože stejnému ID by mohl odpovídat více než jeden hráč. Zkontrolujte sloupec identifikátoru a zkuste to znovu.",
-    "importTeamSaveFailed": "Jednotlivci jsou uloženi, ale týmy se nepodařilo uložit. Zopakujte import a dokončete vytvoření týmů."
+    "importTeamSaveFailed": "Jednotlivci jsou uloženi, ale týmy se nepodařilo uložit. Zopakujte import a dokončete vytvoření týmů.",
+    "scheduleCleared_one": "__TODO__",
+    "scheduleCleared_few": "__TODO__",
+    "scheduleCleared_many": "__TODO__",
+    "scheduleCleared_other": "__TODO__"
   },
   "loginMenu": {
     "authorization": "Autorizace",
@@ -5178,7 +5201,8 @@
     "noConflicts": "V tento den nejsou žádné konflikty hráčů k vyřešení",
     "resolveConflicts": "Vyřešit konflikty hráčů?",
     "nowOccupied": "Slot Nyní na tomto kurtu je obsazený",
-    "courtInPlay": "Živě na jednom kurtu ve stejnou dobu"
+    "courtInPlay": "Živě na jednom kurtu ve stejnou dobu",
+    "discardFailed": "__TODO__"
   },
   "welcome": {
     "events": "Vytvářejte soutěže, spravujte pavouky a veďte turnaje od začátku do konce.",
@@ -5579,7 +5603,10 @@
     "updateFailed": "Vzdálená aktualizace selhala — načtěte prosím stránku znovu",
     "tournamentReplaced": "Správce změnil tento turnaj na serveru — načítá se znovu",
     "refreshWaiting": "Na serveru jsou novější změny. Načtou se, jakmile se dokončí vaše neuložené zadání nebo čekající změna",
-    "refreshBlocked": "Novější změny lze načíst, jakmile se dokončí vaše neuložené zadání nebo čekající změna. Jejich načtením nyní byste ho mohli ztratit"
+    "refreshBlocked": "Novější změny lze načíst, jakmile se dokončí vaše neuložené zadání nebo čekající změna. Jejich načtením nyní byste ho mohli ztratit",
+    "outOfDate": "__TODO__",
+    "outOfDateSince": "__TODO__",
+    "outOfDateAction": "__TODO__"
   },
   "mutationPrompts": {
     "modify": "Upravit?",
@@ -6035,5 +6062,8 @@
       "version": "Verze musí mít tvar 1.0.0",
       "pointsAuthority": "Zásady bodů do žebříčku potřebují vlastní autoritu bodů"
     }
+  },
+  "draw": {
+    "deletedByAnother": "__TODO__"
   }
 }

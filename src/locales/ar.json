@@ -1442,7 +1442,26 @@
       "winner": "الفائز"
     },
     "previousCourt": "الملعب السابق",
-    "nextCourt": "الملعب التالي"
+    "nextCourt": "الملعب التالي",
+    "staleDrawSaveSkipped_zero": "__TODO__",
+    "staleDrawSaveSkipped_one": "__TODO__",
+    "staleDrawSaveSkipped_two": "__TODO__",
+    "staleDrawSaveSkipped_few": "__TODO__",
+    "staleDrawSaveSkipped_many": "__TODO__",
+    "staleDrawSaveSkipped_other": "__TODO__",
+    "drawRemovedRefreshing": "__TODO__",
+    "unsavedTitle": "__TODO__",
+    "discardBeforeLeaving_zero": "__TODO__",
+    "discardBeforeLeaving_one": "__TODO__",
+    "discardBeforeLeaving_two": "__TODO__",
+    "discardBeforeLeaving_few": "__TODO__",
+    "discardBeforeLeaving_many": "__TODO__",
+    "discardBeforeLeaving_other": "__TODO__",
+    "liveFeed": {
+      "outOfDate": "__TODO__",
+      "lastUpdated": "__TODO__",
+      "retry": "__TODO__"
+    }
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "سباب مسموع",
@@ -1492,7 +1511,8 @@
     "iSavedIt": "لقد حفظته",
     "remove": "إزالة",
     "continueAndUnschedule": "المتابعة وإلغاء الجدولة",
-    "noScore": "لا توجد نتيجة"
+    "noScore": "لا توجد نتيجة",
+    "returnToEvent": "__TODO__"
   },
   "modals": {
     "deleteEvents": {
@@ -1556,7 +1576,8 @@
       "themeMode": "الوضع",
       "lightPalette": "سمة الوضع الفاتح",
       "darkPalette": "سمة الوضع الداكن",
-      "smartComplements": "مكمّلات ذكية (للأشواط الديناميكية فقط)"
+      "smartComplements": "مكمّلات ذكية (للأشواط الديناميكية فقط)",
+      "useProviderDefault": "__TODO__"
     },
     "editTournamentName": {
       "title": "تعديل اسم البطولة",
@@ -2554,7 +2575,9 @@
     "playersBySex": "اللاعبون حسب الجنس",
     "entriesByCategory": "تسجيلات الأحداث حسب الفئة",
     "ageInYear": "العمر في {{year}}",
-    "unspecified": "غير محدد"
+    "unspecified": "غير محدد",
+    "burstColorCompetitive": "__TODO__",
+    "burstColorProgression": "__TODO__"
   },
   "drawers": {
     "editTournament": {
@@ -2784,7 +2807,13 @@
     "durableQueueFailed": "تعذّر وضع التغيير في قائمة الانتظار بشكل دائم؛ أبقِ هذه الصفحة مفتوحة",
     "overwriteNotConfirmed": "لم يتم الحفظ — تبقى النتيجة الأخرى قائمة. أرسل مرة أخرى للكتابة فوقها.",
     "importIdentityCollision": "توقف الاستيراد عند صف البيانات {{row}} لأن أكثر من لاعب واحد قد يطابق المعرّف نفسه. تحقق من عمود المعرّف وأعد المحاولة.",
-    "importTeamSaveFailed": "تم حفظ الأفراد، لكن تعذّر حفظ الفرق. أعد الاستيراد لإكمال إنشاء الفرق."
+    "importTeamSaveFailed": "تم حفظ الأفراد، لكن تعذّر حفظ الفرق. أعد الاستيراد لإكمال إنشاء الفرق.",
+    "scheduleCleared_zero": "__TODO__",
+    "scheduleCleared_one": "__TODO__",
+    "scheduleCleared_two": "__TODO__",
+    "scheduleCleared_few": "__TODO__",
+    "scheduleCleared_many": "__TODO__",
+    "scheduleCleared_other": "__TODO__"
   },
   "loginMenu": {
     "authorization": "التفويض",
@@ -5324,7 +5353,8 @@
     "noConflicts": "لا توجد تعارضات لاعبين لحلّها في هذا اليوم",
     "resolveConflicts": "حل تعارضات اللاعبين؟",
     "nowOccupied": "فترة «الآن» على هذا الملعب مشغولة",
-    "courtInPlay": "جارية على ملعب واحد في الوقت نفسه"
+    "courtInPlay": "جارية على ملعب واحد في الوقت نفسه",
+    "discardFailed": "__TODO__"
   },
   "welcome": {
     "events": "أنشئ الأحداث، وأدر القرعات، ونظّم البطولات من البداية إلى النهاية.",
@@ -5741,7 +5771,10 @@
     "updateFailed": "فشل التحديث عن بُعد — يرجى إعادة التحميل",
     "tournamentReplaced": "غيّر أحد المسؤولين هذه البطولة على الخادم — جارٍ إعادة التحميل",
     "refreshWaiting": "توجد تغييرات أحدث على الخادم. ستُحمَّل بعد انتهاء إدخالك غير المحفوظ أو تغييرك المعلق",
-    "refreshBlocked": "يمكن تحميل التغييرات الأحدث بعد انتهاء إدخالك غير المحفوظ أو تغييرك المعلق. قد يؤدي تحميلها الآن إلى تجاهله"
+    "refreshBlocked": "يمكن تحميل التغييرات الأحدث بعد انتهاء إدخالك غير المحفوظ أو تغييرك المعلق. قد يؤدي تحميلها الآن إلى تجاهله",
+    "outOfDate": "__TODO__",
+    "outOfDateSince": "__TODO__",
+    "outOfDateAction": "__TODO__"
   },
   "mutationPrompts": {
     "modify": "تعديل؟",
@@ -6205,5 +6238,8 @@
       "version": "يجب أن يكون الإصدار بصيغة 1.0.0",
       "pointsAuthority": "تحتاج سياسة نقاط التصنيف إلى جهة نقاط خاصة بها"
     }
+  },
+  "draw": {
+    "deletedByAnother": "__TODO__"
   }
 }

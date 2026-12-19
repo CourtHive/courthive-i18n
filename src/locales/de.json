@@ -1326,7 +1326,18 @@
       "winner": "Sieger"
     },
     "previousCourt": "Vorheriger Platz",
-    "nextCourt": "Nächster Platz"
+    "nextCourt": "Nächster Platz",
+    "staleDrawSaveSkipped_one": "__TODO__",
+    "staleDrawSaveSkipped_other": "__TODO__",
+    "drawRemovedRefreshing": "__TODO__",
+    "unsavedTitle": "__TODO__",
+    "discardBeforeLeaving_one": "__TODO__",
+    "discardBeforeLeaving_other": "__TODO__",
+    "liveFeed": {
+      "outOfDate": "__TODO__",
+      "lastUpdated": "__TODO__",
+      "retry": "__TODO__"
+    }
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Hörbare Obszönität",
@@ -1376,7 +1387,8 @@
     "iSavedIt": "Ich habe es gespeichert",
     "remove": "Entfernen",
     "continueAndUnschedule": "Fortfahren & Planung aufheben",
-    "noScore": "kein Ergebnis"
+    "noScore": "kein Ergebnis",
+    "returnToEvent": "__TODO__"
   },
   "modals": {
     "deleteEvents": {
@@ -1440,7 +1452,8 @@
       "themeMode": "Modus",
       "lightPalette": "Theme für den Hellmodus",
       "darkPalette": "Theme für den Dunkelmodus",
-      "smartComplements": "Intelligente Ergänzungen (nur Dynamische Sätze)"
+      "smartComplements": "Intelligente Ergänzungen (nur Dynamische Sätze)",
+      "useProviderDefault": "__TODO__"
     },
     "editTournamentName": {
       "title": "Turniername bearbeiten",
@@ -2382,7 +2395,9 @@
     "playersBySex": "Spieler nach Geschlecht",
     "entriesByCategory": "Bewerbsmeldungen nach Kategorie",
     "ageInYear": "Alter in {{year}}",
-    "unspecified": "Nicht angegeben"
+    "unspecified": "Nicht angegeben",
+    "burstColorCompetitive": "__TODO__",
+    "burstColorProgression": "__TODO__"
   },
   "drawers": {
     "editTournament": {
@@ -2596,7 +2611,9 @@
     "durableQueueFailed": "Die Änderung konnte nicht dauerhaft in die Warteschlange gestellt werden; lassen Sie diese Seite geöffnet",
     "overwriteNotConfirmed": "Nicht gespeichert — das andere Ergebnis bleibt bestehen. Senden Sie erneut, um es zu überschreiben.",
     "importIdentityCollision": "Import bei Datenzeile {{row}} angehalten, da mehr als ein Spieler zur selben ID passen könnte. Prüfen Sie die Kennungsspalte und versuchen Sie es erneut.",
-    "importTeamSaveFailed": "Die Einzelspieler sind gespeichert, aber die Teams konnten nicht gespeichert werden. Wiederholen Sie den Import, um die Teams fertig anzulegen."
+    "importTeamSaveFailed": "Die Einzelspieler sind gespeichert, aber die Teams konnten nicht gespeichert werden. Wiederholen Sie den Import, um die Teams fertig anzulegen.",
+    "scheduleCleared_one": "__TODO__",
+    "scheduleCleared_other": "__TODO__"
   },
   "loginMenu": {
     "authorization": "Autorisierung",
@@ -5032,7 +5049,8 @@
     "noConflicts": "An diesem Tag sind keine Spielerkonflikte zu lösen",
     "resolveConflicts": "Spielerkonflikte lösen?",
     "nowOccupied": "Der Jetzt-Slot dieses Platzes ist belegt",
-    "courtInPlay": "Gleichzeitig live auf einem Platz"
+    "courtInPlay": "Gleichzeitig live auf einem Platz",
+    "discardFailed": "__TODO__"
   },
   "welcome": {
     "events": "Bewerbe anlegen, Auslosungen verwalten und Turniere von Anfang bis Ende durchführen.",
@@ -5417,7 +5435,10 @@
     "updateFailed": "Fernaktualisierung fehlgeschlagen — bitte neu laden",
     "tournamentReplaced": "Ein Administrator hat dieses Turnier auf dem Server geändert — wird neu geladen",
     "refreshWaiting": "Auf dem Server liegen neuere Änderungen vor. Sie werden geladen, sobald Ihre ungespeicherte Eingabe oder ausstehende Änderung abgeschlossen ist",
-    "refreshBlocked": "Neuere Änderungen können geladen werden, sobald Ihre ungespeicherte Eingabe oder ausstehende Änderung abgeschlossen ist. Ein Laden jetzt könnte sie verwerfen"
+    "refreshBlocked": "Neuere Änderungen können geladen werden, sobald Ihre ungespeicherte Eingabe oder ausstehende Änderung abgeschlossen ist. Ein Laden jetzt könnte sie verwerfen",
+    "outOfDate": "__TODO__",
+    "outOfDateSince": "__TODO__",
+    "outOfDateAction": "__TODO__"
   },
   "mutationPrompts": {
     "modify": "Ändern?",
@@ -5865,5 +5886,8 @@
       "version": "Die Version muss wie 1.0.0 aussehen",
       "pointsAuthority": "Eine Ranglistenpunkte-Richtlinie benötigt eine eigene Punktevergabestelle"
     }
+  },
+  "draw": {
+    "deletedByAnother": "__TODO__"
   }
 }

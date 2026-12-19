@@ -1502,7 +1502,18 @@
       "winner": "winner"
     },
     "previousCourt": "Previous court",
-    "nextCourt": "Next court"
+    "nextCourt": "Next court",
+    "staleDrawSaveSkipped_one": "{{count}} scheduling change could not be saved — its draw was deleted by another user. Any remaining changes were saved.",
+    "staleDrawSaveSkipped_other": "{{count}} scheduling changes could not be saved — their draw was deleted by another user. Any remaining changes were saved.",
+    "drawRemovedRefreshing": "That match's draw was just removed by another change — refreshing",
+    "unsavedTitle": "Unsaved scheduling changes",
+    "discardBeforeLeaving_one": "Discard {{count}} scheduling change and leave?",
+    "discardBeforeLeaving_other": "Discard {{count}} scheduling changes and leave?",
+    "liveFeed": {
+      "outOfDate": "Live scores may be out of date.",
+      "lastUpdated": "Last updated {{time}}.",
+      "retry": "Retry"
+    }
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Audible Obscenity",
@@ -1552,7 +1563,8 @@
     "iSavedIt": "I saved it",
     "remove": "Remove",
     "continueAndUnschedule": "Continue & unschedule",
-    "noScore": "no score"
+    "noScore": "no score",
+    "returnToEvent": "Return to event"
   },
   "modals": {
     "deleteEvents": {
@@ -1616,7 +1628,8 @@
       "themeMode": "Mode",
       "lightPalette": "Light mode theme",
       "darkPalette": "Dark mode theme",
-      "smartComplements": "Smart complements (Dynamic Sets only)"
+      "smartComplements": "Smart complements (Dynamic Sets only)",
+      "useProviderDefault": "Use provider default"
     },
     "editTournamentName": {
       "title": "Edit Tournament Name",
@@ -2558,7 +2571,9 @@
     "playersBySex": "Players by sex",
     "entriesByCategory": "Event entries by category",
     "ageInYear": "Age in {{year}}",
-    "unspecified": "Unspecified"
+    "unspecified": "Unspecified",
+    "burstColorCompetitive": "Coloring: competitiveness — click for progression",
+    "burstColorProgression": "Coloring: progression — click for competitiveness"
   },
   "drawers": {
     "editTournament": {
@@ -2772,7 +2787,9 @@
     "durableQueueFailed": "The change could not be queued durably; keep this page open",
     "overwriteNotConfirmed": "Not saved — the other score stands. Submit again to overwrite it.",
     "importIdentityCollision": "Import stopped at data row {{row}} because more than one player could match the same ID. Check the identifier column and retry.",
-    "importTeamSaveFailed": "The individuals are saved, but the teams could not be saved. Retry the import to finish creating the teams."
+    "importTeamSaveFailed": "The individuals are saved, but the teams could not be saved. Retry the import to finish creating the teams.",
+    "scheduleCleared_one": "Cleared {{count}} matchUp",
+    "scheduleCleared_other": "Cleared {{count}} matchUps"
   },
   "loginMenu": {
     "authorization": "Authorization",
@@ -5032,7 +5049,8 @@
     "noConflicts": "No player conflicts to resolve on this day",
     "resolveConflicts": "Resolve player conflicts?",
     "nowOccupied": "That court's Now slot is occupied",
-    "courtInPlay": "Live on one court at the same time"
+    "courtInPlay": "Live on one court at the same time",
+    "discardFailed": "The pending schedule could not be discarded. Please try again."
   },
   "welcome": {
     "events": "Create events, manage draws, and run tournaments from start to finish.",
@@ -5417,7 +5435,10 @@
     "updateFailed": "Remote update failed — please reload",
     "tournamentReplaced": "An administrator changed this tournament on the server — reloading",
     "refreshWaiting": "Newer changes are on the server. They load once your unsaved entry or pending change finishes",
-    "refreshBlocked": "Newer changes can load once your unsaved entry or pending change finishes. Loading them now could discard it"
+    "refreshBlocked": "Newer changes can load once your unsaved entry or pending change finishes. Loading them now could discard it",
+    "outOfDate": "Out of date",
+    "outOfDateSince": "Out of date · updated {{time}}",
+    "outOfDateAction": "This copy is behind the server. Click to load the latest."
   },
   "mutationPrompts": {
     "modify": "Modify?",
@@ -5865,5 +5886,8 @@
       "version": "The version must look like 1.0.0",
       "pointsAuthority": "A ranking-points policy needs a points authority of its own"
     }
+  },
+  "draw": {
+    "deletedByAnother": "The draw you were viewing was removed by another user."
   }
 }

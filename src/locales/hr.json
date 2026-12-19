@@ -1531,7 +1531,20 @@
       "winner": "pobjednik"
     },
     "previousCourt": "Prethodni teren",
-    "nextCourt": "Sljedeći teren"
+    "nextCourt": "Sljedeći teren",
+    "staleDrawSaveSkipped_one": "__TODO__",
+    "staleDrawSaveSkipped_few": "__TODO__",
+    "staleDrawSaveSkipped_other": "__TODO__",
+    "drawRemovedRefreshing": "__TODO__",
+    "unsavedTitle": "__TODO__",
+    "discardBeforeLeaving_one": "__TODO__",
+    "discardBeforeLeaving_few": "__TODO__",
+    "discardBeforeLeaving_other": "__TODO__",
+    "liveFeed": {
+      "outOfDate": "__TODO__",
+      "lastUpdated": "__TODO__",
+      "retry": "__TODO__"
+    }
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Čujna opscenost",
@@ -1581,7 +1594,8 @@
     "iSavedIt": "Spremio sam",
     "remove": "Ukloni",
     "continueAndUnschedule": "Nastavi i ukloni iz rasporeda",
-    "noScore": "bez rezultata"
+    "noScore": "bez rezultata",
+    "returnToEvent": "__TODO__"
   },
   "modals": {
     "deleteEvents": {
@@ -1645,7 +1659,8 @@
       "themeMode": "Način",
       "lightPalette": "Tema svijetlog načina",
       "darkPalette": "Tema tamnog načina",
-      "smartComplements": "Pametne dopune (samo Dynamic Sets)"
+      "smartComplements": "Pametne dopune (samo Dynamic Sets)",
+      "useProviderDefault": "__TODO__"
     },
     "editTournamentName": {
       "title": "Uredi naziv turnira",
@@ -2601,7 +2616,9 @@
     "playersBySex": "Igrači po spolu",
     "entriesByCategory": "Prijave na natjecanja po kategoriji",
     "ageInYear": "Dob u {{year}}.",
-    "unspecified": "Nije navedeno"
+    "unspecified": "Nije navedeno",
+    "burstColorCompetitive": "__TODO__",
+    "burstColorProgression": "__TODO__"
   },
   "drawers": {
     "editTournament": {
@@ -2819,7 +2836,10 @@
     "durableQueueFailed": "Izmjena se nije mogla trajno staviti u red čekanja; ostavite ovu stranicu otvorenom",
     "overwriteNotConfirmed": "Nije spremljeno — drugi rezultat ostaje. Pošaljite ponovno da ga prepišete.",
     "importIdentityCollision": "Uvoz zaustavljen kod podatkovnog retka {{row}} jer bi više igrača moglo odgovarati istom ID-u. Provjerite stupac identifikatora i pokušajte ponovno.",
-    "importTeamSaveFailed": "Pojedinci su spremljeni, ali ekipe nije bilo moguće spremiti. Ponovite uvoz da dovršite stvaranje ekipa."
+    "importTeamSaveFailed": "Pojedinci su spremljeni, ali ekipe nije bilo moguće spremiti. Ponovite uvoz da dovršite stvaranje ekipa.",
+    "scheduleCleared_one": "__TODO__",
+    "scheduleCleared_few": "__TODO__",
+    "scheduleCleared_other": "__TODO__"
   },
   "loginMenu": {
     "authorization": "Autorizacija",
@@ -5105,7 +5125,8 @@
     "noConflicts": "Na ovaj dan nema sukoba igrača za rješavanje",
     "resolveConflicts": "Riješiti sukobe igrača?",
     "nowOccupied": "Termin Sada na tom terenu je zauzet",
-    "courtInPlay": "Uživo na jednom terenu u isto vrijeme"
+    "courtInPlay": "Uživo na jednom terenu u isto vrijeme",
+    "discardFailed": "__TODO__"
   },
   "welcome": {
     "events": "Stvarajte natjecanja, upravljajte ždrijebovima i vodite turnire od početka do kraja.",
@@ -5498,7 +5519,10 @@
     "updateFailed": "Udaljeno ažuriranje nije uspjelo — ponovno učitajte stranicu",
     "tournamentReplaced": "Administrator je promijenio ovaj turnir na poslužitelju — ponovno učitavanje",
     "refreshWaiting": "Novije promjene su na poslužitelju. Učitat će se kada završi vaš nespremljeni unos ili promjena na čekanju",
-    "refreshBlocked": "Novije promjene mogu se učitati kada završi vaš nespremljeni unos ili promjena na čekanju. Učitavanje sada moglo bi ih odbaciti"
+    "refreshBlocked": "Novije promjene mogu se učitati kada završi vaš nespremljeni unos ili promjena na čekanju. Učitavanje sada moglo bi ih odbaciti",
+    "outOfDate": "__TODO__",
+    "outOfDateSince": "__TODO__",
+    "outOfDateAction": "__TODO__"
   },
   "mutationPrompts": {
     "modify": "Izmijeniti?",
@@ -5950,5 +5974,8 @@
       "version": "Verzija mora izgledati kao 1.0.0",
       "pointsAuthority": "Pravilo bodova rangiranja treba vlastito tijelo za bodove"
     }
+  },
+  "draw": {
+    "deletedByAnother": "__TODO__"
   }
 }
