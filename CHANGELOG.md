@@ -1,5 +1,29 @@
 # Changelog
 
+## [0.13.4](https://github.com/CourtHive/courthive-i18n/compare/v0.13.3...v0.13.4) (2026-12-19)
+
+
+### Bug Fixes
+
+* **i18n:** sync en.json from courthive-console ([#201](https://github.com/CourtHive/courthive-i18n/issues/201)) ([dc01009](https://github.com/CourtHive/courthive-i18n/commit/dc0100960c83eb582194995b7c354a22ee46f47c))
+* **i18n:** sync en.json from courthive-public ([#199](https://github.com/CourtHive/courthive-i18n/issues/199)) ([cd7ae15](https://github.com/CourtHive/courthive-i18n/commit/cd7ae1583c4cfd8a250e51b6c895e9a8cf6e6556))
+* **i18n:** sync en.json from TMX ([27df95a](https://github.com/CourtHive/courthive-i18n/commit/27df95aef5e632c5be792b0fde030278a2fc2e72))
+* **i18n:** sync en.json from TMX ([#190](https://github.com/CourtHive/courthive-i18n/issues/190)) ([27df95a](https://github.com/CourtHive/courthive-i18n/commit/27df95aef5e632c5be792b0fde030278a2fc2e72))
+* **i18n:** sync en.json from TMX ([#195](https://github.com/CourtHive/courthive-i18n/issues/195)) ([9136c21](https://github.com/CourtHive/courthive-i18n/commit/9136c2191c9566371116e59b504089766f76b4cd))
+* **i18n:** translate every open ar string ([#209](https://github.com/CourtHive/courthive-i18n/issues/209)) ([ddd3c27](https://github.com/CourtHive/courthive-i18n/commit/ddd3c27e94c474aab2f7a22d58369428dc4f0674))
+* **i18n:** translate every open cs string ([#208](https://github.com/CourtHive/courthive-i18n/issues/208)) ([22baa8b](https://github.com/CourtHive/courthive-i18n/commit/22baa8bb127c4638e49531da0fb1288ea85047c3))
+* **i18n:** translate every open de string ([#207](https://github.com/CourtHive/courthive-i18n/issues/207)) ([e878f67](https://github.com/CourtHive/courthive-i18n/commit/e878f6743655c5c825a64bd40245a64645c13c13))
+* **i18n:** translate every open es string ([#206](https://github.com/CourtHive/courthive-i18n/issues/206)) ([4a57720](https://github.com/CourtHive/courthive-i18n/commit/4a57720e5bac8c12baf084122840f4035a4b0239))
+* **i18n:** translate every open fr string ([#205](https://github.com/CourtHive/courthive-i18n/issues/205)) ([a6ac291](https://github.com/CourtHive/courthive-i18n/commit/a6ac291ecbf87946132814045a2b0205b6fe3aa2))
+* **i18n:** translate every open hr string ([#203](https://github.com/CourtHive/courthive-i18n/issues/203)) ([b9bc7a9](https://github.com/CourtHive/courthive-i18n/commit/b9bc7a9c1b7169e660b552a3ba49a70caa242a3d))
+* **i18n:** translate every open pt-BR string ([#204](https://github.com/CourtHive/courthive-i18n/issues/204)) ([1f397d9](https://github.com/CourtHive/courthive-i18n/commit/1f397d9b907bd8a1133c99fdfab4882d8d8e2e2b))
+* **i18n:** translate every open zh-CN string ([#202](https://github.com/CourtHive/courthive-i18n/issues/202)) ([ea1241d](https://github.com/CourtHive/courthive-i18n/commit/ea1241dcced8655a966d28e50d83138814dc10e3))
+
+
+### Documentation
+
+* **readme:** point agents and integrators to the factory skills ([#198](https://github.com/CourtHive/courthive-i18n/issues/198)) ([ff69563](https://github.com/CourtHive/courthive-i18n/commit/ff69563c656e9984a4a2b86d2d06cec77cabf87d))
+
 ## [0.13.3](https://github.com/CourtHive/courthive-i18n/compare/v0.13.2...v0.13.3) (2026-11-23)
 
 
