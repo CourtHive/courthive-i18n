@@ -327,6 +327,16 @@
         "autoReplaceQualifiers": "Einen Qualifikanten automatisch ersetzen, wenn sich ein Qualifikationsergebnis ändert",
         "autoRemoveQualifiers": "Einen Qualifikanten automatisch entfernen, wenn ein Qualifikationsergebnis entfernt wird"
       }
+    },
+    "versions": {
+      "label": "__TODO__",
+      "serverFactory": "__TODO__",
+      "unavailable": "__TODO__",
+      "mismatch": "__TODO__",
+      "browser": "__TODO__",
+      "copy": "__TODO__",
+      "copied": "__TODO__",
+      "copyFailed": "__TODO__"
     }
   },
   "round_names": {
@@ -879,7 +889,8 @@
       "draw": "Nach Auslosung",
       "round": "Nach Runde",
       "structure": "Nach Struktur",
-      "time": "Nach Zeit"
+      "time": "Nach Zeit",
+      "status": "__TODO__"
     },
     "showCompleted": "Abgeschlossene anzeigen",
     "callToCourt": "Auf den Platz rufen",
@@ -1096,7 +1107,8 @@
       "time": {
         "ok": "Diese Zeit scheint erreichbar.",
         "warn": "Diese Zeit ist gefährdet:",
-        "alert": "Diese Zeit ist nicht einzuhalten:"
+        "alert": "Diese Zeit ist nicht einzuhalten:",
+        "late": "__TODO__"
       }
     },
     "venueFrame": {
@@ -1192,7 +1204,17 @@
       "clearSelected_one": "__TODO__",
       "clearSelected_other": "__TODO__",
       "cleared_one": "__TODO__",
-      "cleared_other": "__TODO__"
+      "cleared_other": "__TODO__",
+      "tooltipUnfinished_one": "__TODO__",
+      "tooltipUnfinished_other": "__TODO__",
+      "explanationUnfinished_one": "__TODO__",
+      "explanationUnfinished_other": "__TODO__",
+      "unfinishedHeading": "__TODO__",
+      "moveNote": "__TODO__",
+      "moveSelected_one": "__TODO__",
+      "moveSelected_other": "__TODO__",
+      "moved_one": "__TODO__",
+      "moved_other": "__TODO__"
     },
     "dateBounds": {
       "notAfter": "__TODO__",
@@ -1235,7 +1257,74 @@
       "saveFailed": "__TODO__",
       "failed": "__TODO__"
     },
-    "markMatchesInProgress": "__TODO__"
+    "markMatchesInProgress": "__TODO__",
+    "pastTimeCount_one": "__TODO__",
+    "pastTimeCount_other": "__TODO__",
+    "lateness": {
+      "title": "__TODO__",
+      "overviewIntro": "__TODO__",
+      "allCourts": "__TODO__",
+      "noPlan": "__TODO__",
+      "nothingYet": "__TODO__",
+      "now": "__TODO__",
+      "onTimeLine": "__TODO__",
+      "lineCaption": "__TODO__",
+      "behind_one": "__TODO__",
+      "behind_other": "__TODO__",
+      "ahead_one": "__TODO__",
+      "ahead_other": "__TODO__",
+      "onTimeNow": "__TODO__",
+      "worst": "__TODO__",
+      "calledCount_one": "__TODO__",
+      "calledCount_other": "__TODO__",
+      "waitingCount_one": "__TODO__",
+      "waitingCount_other": "__TODO__",
+      "pointLate_one": "__TODO__",
+      "pointLate_other": "__TODO__",
+      "pointEarly_one": "__TODO__",
+      "pointEarly_other": "__TODO__",
+      "pointOnTime": "__TODO__",
+      "pointWaiting_one": "__TODO__",
+      "pointWaiting_other": "__TODO__",
+      "band": {
+        "early": "__TODO__",
+        "onTime": "__TODO__",
+        "late": "__TODO__",
+        "veryLate": "__TODO__",
+        "waiting": "__TODO__"
+      },
+      "table": {
+        "planned": "__TODO__",
+        "match": "__TODO__",
+        "status": "__TODO__"
+      }
+    },
+    "showCourtsWithNew_one": "__TODO__",
+    "showCourtsWithNew_other": "__TODO__",
+    "newOnCourt_one": "__TODO__",
+    "newOnCourt_other": "__TODO__",
+    "newOnHiddenCourts_one": "__TODO__",
+    "newOnHiddenCourts_other": "__TODO__",
+    "revealHiddenOnNew": "__TODO__",
+    "sendMatchUp": "__TODO__",
+    "courtQueue": "__TODO__",
+    "noSendCourts": "__TODO__",
+    "sendUnavailable": "__TODO__",
+    "cell": {
+      "final": "__TODO__",
+      "retired": "__TODO__",
+      "defaulted": "__TODO__",
+      "walkover": "__TODO__",
+      "doubleWalkover": "__TODO__",
+      "abandoned": "__TODO__",
+      "cancelled": "__TODO__",
+      "live": "__TODO__",
+      "called": "__TODO__",
+      "waiting": "__TODO__",
+      "tbd": "__TODO__",
+      "bye": "__TODO__",
+      "winner": "__TODO__"
+    }
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Hörbare Obszönität",
@@ -1534,7 +1623,10 @@
       "saveConflict": "Der Server hat eine neuere Version dieses Turniers. Es wurde nichts gespeichert und Ihre lokale Kopie wurde behalten. Das Laden der Serverkopie ersetzt sie.",
       "saveExists": "Dieses Turnier existiert bereits auf dem Server. Es wurde nichts gespeichert und Ihre lokale Kopie wurde behalten.",
       "saveUncertain": "Es konnte nicht bestätigt werden, dass die Speicherung den Server erreicht hat. Ihre lokale Kopie wurde behalten; versuchen Sie es erneut.",
-      "loadServerCopy": "Serverkopie laden"
+      "loadServerCopy": "Serverkopie laden",
+      "serverCopyUnknown": "__TODO__",
+      "serverCopyUnchecked": "__TODO__",
+      "goOnlineUnchecked": "__TODO__"
     },
     "inviteUser": {
       "title": "Benutzer einladen",
@@ -2500,7 +2592,9 @@
     "durableChangeNeedsReview": "Eine frühere Änderung muss geprüft werden. Aktualisieren Sie das Turnier, bevor Sie fortfahren.",
     "durableCommandNotStored": "Der dauerhafte Befehl konnte für diese Sitzung nicht gespeichert werden",
     "durableQueueFailed": "Die Änderung konnte nicht dauerhaft in die Warteschlange gestellt werden; lassen Sie diese Seite geöffnet",
-    "overwriteNotConfirmed": "__TODO__"
+    "overwriteNotConfirmed": "__TODO__",
+    "importIdentityCollision": "__TODO__",
+    "importTeamSaveFailed": "__TODO__"
   },
   "loginMenu": {
     "authorization": "Autorisierung",
@@ -2744,7 +2838,8 @@
       "statusStripLabel": "__TODO__",
       "eventLabel": "__TODO__",
       "flightLabel": "__TODO__",
-      "showStatusBar": "__TODO__"
+      "showStatusBar": "__TODO__",
+      "incomplete": "__TODO__"
     },
     "schedule": {
       "searchParticipants": "Teilnehmer suchen",
@@ -4934,7 +5029,8 @@
     "noScheduled": "An diesem Tag sind keine angesetzten Matches zu lösen",
     "noConflicts": "An diesem Tag sind keine Spielerkonflikte zu lösen",
     "resolveConflicts": "Spielerkonflikte lösen?",
-    "nowOccupied": "Der Jetzt-Slot dieses Platzes ist belegt"
+    "nowOccupied": "Der Jetzt-Slot dieses Platzes ist belegt",
+    "courtInPlay": "__TODO__"
   },
   "welcome": {
     "events": "Bewerbe anlegen, Auslosungen verwalten und Turniere von Anfang bis Ende durchführen.",
@@ -5016,7 +5112,16 @@
     "delivered": "Zugestellt",
     "notDelivered": "Nicht zugestellt",
     "retry": "Erneut versuchen",
-    "clickToRetry": "Klicken, um sie erneut zu senden."
+    "clickToRetry": "Klicken, um sie erneut zu senden.",
+    "sent": "__TODO__",
+    "readBy": "__TODO__",
+    "delete": "__TODO__",
+    "deleteConfirm": "__TODO__",
+    "deleted": "__TODO__",
+    "deleteFailed": "__TODO__",
+    "readReceipts": "__TODO__",
+    "readReceiptsHint": "__TODO__",
+    "readReceiptsFailed": "__TODO__"
   },
   "drawActions": {
     "pagePlayoff": "Page-Playoff",
@@ -5165,7 +5270,21 @@
       "refusedExplain_one": "__TODO__",
       "refusedExplain_other": "__TODO__",
       "notScorable": "__TODO__",
-      "refusedByFactory": "__TODO__"
+      "refusedByFactory": "__TODO__",
+      "bye": "__TODO__",
+      "hasResult": "__TODO__",
+      "hasScore": "__TODO__"
+    },
+    "moveToToday": {
+      "label": "__TODO__",
+      "confirmTitle_one": "__TODO__",
+      "confirmTitle_other": "__TODO__",
+      "confirmExplain": "__TODO__",
+      "skipped_one": "__TODO__",
+      "skipped_other": "__TODO__",
+      "nothingToMove": "__TODO__",
+      "moved_one": "__TODO__",
+      "moved_other": "__TODO__"
     }
   },
   "groupings": {
@@ -5231,7 +5350,14 @@
     "issuesWithErrors": "Spielplanungsprobleme — mindestens eines ist ein Fehler",
     "issuesWarningsOnly": "Spielplanungsprobleme — nur Warnungen, keine Fehler",
     "warningBars": "Warnbalken",
-    "warningBarsHint": "Probleme mit Schweregrad „Warnung“ in Rasterzellen anzeigen. Fehler werden immer angezeigt."
+    "warningBarsHint": "Probleme mit Schweregrad „Warnung“ in Rasterzellen anzeigen. Fehler werden immer angezeigt.",
+    "cellLayout": "__TODO__",
+    "cellLayoutHint": "__TODO__",
+    "cellLayoutAuto": "__TODO__",
+    "cellLayoutTiles": "__TODO__",
+    "cellLayoutCards": "__TODO__",
+    "cellLayoutDraw": "__TODO__",
+    "cellLayoutClassic": "__TODO__"
   },
   "scheduleResults": {
     "title": "Ergebnisse der Spielplanung",
@@ -5694,5 +5820,14 @@
     "adminMail": "__TODO__",
     "bug": "__TODO__",
     "suggestion": "__TODO__"
+  },
+  "versionNotice": {
+    "update": "__TODO__",
+    "available": "__TODO__",
+    "cached": "__TODO__",
+    "patch": "__TODO__",
+    "minor": "__TODO__",
+    "major": "__TODO__",
+    "blocked": "__TODO__"
   }
 }
