@@ -1557,7 +1557,8 @@
       "waiting": "Čeká",
       "tbd": "Upřesní se",
       "bye": "BYE",
-      "winner": "vítěz"
+      "winner": "vítěz",
+      "byeReserved": "__TODO__"
     },
     "previousCourt": "Předchozí kurt",
     "nextCourt": "Další kurt",
