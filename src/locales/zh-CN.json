@@ -1498,7 +1498,18 @@
       "winner": "胜者"
     },
     "previousCourt": "上一个球场",
-    "nextCourt": "下一个球场"
+    "nextCourt": "下一个球场",
+    "staleDrawSaveSkipped_other": "{{count}} 项排程更改未能保存——其签表已被其他用户删除。其余更改已保存。",
+    "staleDrawSaveSkipped_one": "{{count}} 项排程更改未能保存——其签表已被其他用户删除。其余更改已保存。",
+    "drawRemovedRefreshing": "该比赛的签表刚被另一项更改移除——正在刷新",
+    "unsavedTitle": "未保存的排程更改",
+    "discardBeforeLeaving_other": "放弃 {{count}} 项排程更改并离开？",
+    "discardBeforeLeaving_one": "放弃 {{count}} 项排程更改并离开？",
+    "liveFeed": {
+      "outOfDate": "实时比分可能已过时。",
+      "lastUpdated": "最后更新于 {{time}}。",
+      "retry": "重试"
+    }
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "言语猥亵",
@@ -1548,7 +1559,8 @@
     "iSavedIt": "我已保存",
     "remove": "移除",
     "continueAndUnschedule": "继续并取消排期",
-    "noScore": "无比分"
+    "noScore": "无比分",
+    "returnToEvent": "返回赛事"
   },
   "modals": {
     "deleteEvents": {
@@ -1612,7 +1624,8 @@
       "themeMode": "模式",
       "lightPalette": "浅色模式主题",
       "darkPalette": "深色模式主题",
-      "smartComplements": "智能补全（仅限动态盘）"
+      "smartComplements": "智能补全（仅限动态盘）",
+      "useProviderDefault": "使用提供方默认设置"
     },
     "editTournamentName": {
       "title": "编辑锦标赛名称",
@@ -2554,7 +2567,9 @@
     "playersBySex": "按性别统计选手",
     "entriesByCategory": "按类别统计赛事报名",
     "ageInYear": "{{year}} 年年龄",
-    "unspecified": "未指定"
+    "unspecified": "未指定",
+    "burstColorCompetitive": "着色：竞争激烈程度——点击切换为晋级进程",
+    "burstColorProgression": "着色：晋级进程——点击切换为竞争激烈程度"
   },
   "drawers": {
     "editTournament": {
@@ -2768,7 +2783,9 @@
     "durableQueueFailed": "无法将更改持久地加入队列；请保持此页面打开",
     "overwriteNotConfirmed": "未保存 — 另一个比分仍然有效。再次提交以覆盖它。",
     "importIdentityCollision": "导入在第 {{row}} 行数据处停止，因为有多名选手可能匹配同一 ID。请检查标识列后重试。",
-    "importTeamSaveFailed": "个人已保存，但队伍无法保存。请重新导入以完成队伍创建。"
+    "importTeamSaveFailed": "个人已保存，但队伍无法保存。请重新导入以完成队伍创建。",
+    "scheduleCleared_other": "已清除 {{count}} 场比赛",
+    "scheduleCleared_one": "已清除 {{count}} 场比赛"
   },
   "loginMenu": {
     "authorization": "授权",
@@ -5032,7 +5049,8 @@
     "noConflicts": "这一天没有需要解决的选手冲突",
     "resolveConflicts": "解决选手冲突？",
     "nowOccupied": "该球场的「现在」时段已被占用",
-    "courtInPlay": "在同一球场同时进行"
+    "courtInPlay": "在同一球场同时进行",
+    "discardFailed": "无法放弃待定排程。请重试。"
   },
   "welcome": {
     "events": "创建赛事、管理签表，从头到尾组织锦标赛。",
@@ -5417,7 +5435,10 @@
     "updateFailed": "远程更新失败——请重新加载",
     "tournamentReplaced": "管理员已在服务器上更改了此锦标赛 — 正在重新加载",
     "refreshWaiting": "服务器上有更新的更改。它们将在你未保存的输入或待处理的更改完成后加载",
-    "refreshBlocked": "更新的更改可在你未保存的输入或待处理的更改完成后加载。现在加载可能会丢弃它"
+    "refreshBlocked": "更新的更改可在你未保存的输入或待处理的更改完成后加载。现在加载可能会丢弃它",
+    "outOfDate": "已过时",
+    "outOfDateSince": "已过时 · 更新于 {{time}}",
+    "outOfDateAction": "此副本落后于服务器。点击加载最新版本。"
   },
   "mutationPrompts": {
     "modify": "要修改吗？",
@@ -5865,5 +5886,8 @@
       "version": "版本格式必须类似 1.0.0",
       "pointsAuthority": "排名积分策略需要有其自己的积分机构"
     }
+  },
+  "draw": {
+    "deletedByAnother": "您正在查看的签表已被其他用户移除。"
   }
 }

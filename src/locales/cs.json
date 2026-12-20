@@ -1560,7 +1560,22 @@
       "winner": "vítěz"
     },
     "previousCourt": "Předchozí kurt",
-    "nextCourt": "Další kurt"
+    "nextCourt": "Další kurt",
+    "staleDrawSaveSkipped_one": "{{count}} změnu rozpisu nebylo možné uložit — jejího pavouka smazal jiný uživatel. Ostatní změny byly uloženy.",
+    "staleDrawSaveSkipped_few": "{{count}} změny rozpisu nebylo možné uložit — jejich pavouka smazal jiný uživatel. Ostatní změny byly uloženy.",
+    "staleDrawSaveSkipped_many": "{{count}} změny rozpisu nebylo možné uložit — jejich pavouka smazal jiný uživatel. Ostatní změny byly uloženy.",
+    "staleDrawSaveSkipped_other": "{{count}} změn rozpisu nebylo možné uložit — jejich pavouka smazal jiný uživatel. Ostatní změny byly uloženy.",
+    "drawRemovedRefreshing": "Pavouk tohoto zápasu byl právě odstraněn jinou změnou — obnovuje se",
+    "unsavedTitle": "Neuložené změny rozpisu",
+    "discardBeforeLeaving_one": "Zahodit {{count}} změnu rozpisu a odejít?",
+    "discardBeforeLeaving_few": "Zahodit {{count}} změny rozpisu a odejít?",
+    "discardBeforeLeaving_many": "Zahodit {{count}} změny rozpisu a odejít?",
+    "discardBeforeLeaving_other": "Zahodit {{count}} změn rozpisu a odejít?",
+    "liveFeed": {
+      "outOfDate": "Živé výsledky nemusí být aktuální.",
+      "lastUpdated": "Naposledy aktualizováno {{time}}.",
+      "retry": "Zkusit znovu"
+    }
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Slyšitelná obscenita",
@@ -1610,7 +1625,8 @@
     "iSavedIt": "Uložil jsem to",
     "remove": "Odebrat",
     "continueAndUnschedule": "Pokračovat a zrušit naplánování",
-    "noScore": "bez skóre"
+    "noScore": "bez skóre",
+    "returnToEvent": "Zpět na soutěž"
   },
   "modals": {
     "deleteEvents": {
@@ -1674,7 +1690,8 @@
       "themeMode": "Režim",
       "lightPalette": "Motiv světlého režimu",
       "darkPalette": "Motiv tmavého režimu",
-      "smartComplements": "Chytré doplňky (pouze Dynamic Sets)"
+      "smartComplements": "Chytré doplňky (pouze Dynamic Sets)",
+      "useProviderDefault": "Použít výchozí nastavení poskytovatele"
     },
     "editTournamentName": {
       "title": "Upravit název turnaje",
@@ -2644,7 +2661,9 @@
     "playersBySex": "Hráči podle pohlaví",
     "entriesByCategory": "Přihlášky do soutěží podle kategorie",
     "ageInYear": "Věk v roce {{year}}",
-    "unspecified": "Neuvedeno"
+    "unspecified": "Neuvedeno",
+    "burstColorCompetitive": "Barvy: vyrovnanost — klikněte pro postup",
+    "burstColorProgression": "Barvy: postup — klikněte pro vyrovnanost"
   },
   "drawers": {
     "editTournament": {
@@ -2866,7 +2885,11 @@
     "durableQueueFailed": "Změnu nelze trvale zařadit do fronty; nechte tuto stránku otevřenou",
     "overwriteNotConfirmed": "Neuloženo — platí druhé skóre. Odešlete znovu, chcete-li ho přepsat.",
     "importIdentityCollision": "Import se zastavil na datovém řádku {{row}}, protože stejnému ID by mohl odpovídat více než jeden hráč. Zkontrolujte sloupec identifikátoru a zkuste to znovu.",
-    "importTeamSaveFailed": "Jednotlivci jsou uloženi, ale týmy se nepodařilo uložit. Zopakujte import a dokončete vytvoření týmů."
+    "importTeamSaveFailed": "Jednotlivci jsou uloženi, ale týmy se nepodařilo uložit. Zopakujte import a dokončete vytvoření týmů.",
+    "scheduleCleared_one": "Odebrán {{count}} zápas",
+    "scheduleCleared_few": "Odebrány {{count}} zápasy",
+    "scheduleCleared_many": "Odebráno {{count}} zápasu",
+    "scheduleCleared_other": "Odebráno {{count}} zápasů"
   },
   "loginMenu": {
     "authorization": "Autorizace",
@@ -5178,7 +5201,8 @@
     "noConflicts": "V tento den nejsou žádné konflikty hráčů k vyřešení",
     "resolveConflicts": "Vyřešit konflikty hráčů?",
     "nowOccupied": "Slot Nyní na tomto kurtu je obsazený",
-    "courtInPlay": "Živě na jednom kurtu ve stejnou dobu"
+    "courtInPlay": "Živě na jednom kurtu ve stejnou dobu",
+    "discardFailed": "Čekající rozpis se nepodařilo zahodit. Zkuste to prosím znovu."
   },
   "welcome": {
     "events": "Vytvářejte soutěže, spravujte pavouky a veďte turnaje od začátku do konce.",
@@ -5579,7 +5603,10 @@
     "updateFailed": "Vzdálená aktualizace selhala — načtěte prosím stránku znovu",
     "tournamentReplaced": "Správce změnil tento turnaj na serveru — načítá se znovu",
     "refreshWaiting": "Na serveru jsou novější změny. Načtou se, jakmile se dokončí vaše neuložené zadání nebo čekající změna",
-    "refreshBlocked": "Novější změny lze načíst, jakmile se dokončí vaše neuložené zadání nebo čekající změna. Jejich načtením nyní byste ho mohli ztratit"
+    "refreshBlocked": "Novější změny lze načíst, jakmile se dokončí vaše neuložené zadání nebo čekající změna. Jejich načtením nyní byste ho mohli ztratit",
+    "outOfDate": "Neaktuální",
+    "outOfDateSince": "Neaktuální · aktualizováno {{time}}",
+    "outOfDateAction": "Tato kopie zaostává za serverem. Klikněte pro načtení nejnovější verze."
   },
   "mutationPrompts": {
     "modify": "Upravit?",
@@ -6035,5 +6062,8 @@
       "version": "Verze musí mít tvar 1.0.0",
       "pointsAuthority": "Zásady bodů do žebříčku potřebují vlastní autoritu bodů"
     }
+  },
+  "draw": {
+    "deletedByAnother": "Pavouka, kterého jste prohlíželi, odstranil jiný uživatel."
   }
 }
