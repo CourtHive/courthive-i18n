@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.13.5](https://github.com/CourtHive/courthive-i18n/compare/v0.13.4...v0.13.5) (2026-12-19)
+
+
+### Bug Fixes
+
+* **i18n:** sync en.json from TMX ([#210](https://github.com/CourtHive/courthive-i18n/issues/210)) ([1c4b4b4](https://github.com/CourtHive/courthive-i18n/commit/1c4b4b47456640ea0a1e0e6040d85bee2123bc03))
+* **i18n:** translate the twenty TMX out-of-date and schedule strings ([#215](https://github.com/CourtHive/courthive-i18n/issues/215)) ([c1b1ed4](https://github.com/CourtHive/courthive-i18n/commit/c1b1ed44f0146489d80df887262816247d61a9fc))
+
 ## [0.13.4](https://github.com/CourtHive/courthive-i18n/compare/v0.13.3...v0.13.4) (2026-12-19)
 
 
