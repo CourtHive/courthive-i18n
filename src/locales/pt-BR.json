@@ -1352,7 +1352,8 @@
       "waiting": "Aguardando",
       "tbd": "A definir",
       "bye": "BYE",
-      "winner": "vencedor"
+      "winner": "vencedor",
+      "byeReserved": "__TODO__"
     },
     "previousCourt": "Quadra anterior",
     "nextCourt": "Próxima quadra",

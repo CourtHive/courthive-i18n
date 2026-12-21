@@ -1499,7 +1499,8 @@
       "waiting": "Waiting",
       "tbd": "TBD",
       "bye": "BYE",
-      "winner": "winner"
+      "winner": "winner",
+      "byeReserved": "BYE — Court reserved"
     },
     "previousCourt": "Previous court",
     "nextCourt": "Next court",

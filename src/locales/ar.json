@@ -1439,7 +1439,8 @@
       "waiting": "في الانتظار",
       "tbd": "يُحدد لاحقًا",
       "bye": "BYE",
-      "winner": "الفائز"
+      "winner": "الفائز",
+      "byeReserved": "__TODO__"
     },
     "previousCourt": "الملعب السابق",
     "nextCourt": "الملعب التالي",

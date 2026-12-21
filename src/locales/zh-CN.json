@@ -1495,7 +1495,8 @@
       "waiting": "等待中",
       "tbd": "待定",
       "bye": "轮空",
-      "winner": "胜者"
+      "winner": "胜者",
+      "byeReserved": "__TODO__"
     },
     "previousCourt": "上一个球场",
     "nextCourt": "下一个球场",
