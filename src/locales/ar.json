@@ -1421,7 +1421,7 @@
     "newOnHiddenCourts_few": "أُضيفت {{count}} مباريات على ملاعب مخفية",
     "newOnHiddenCourts_many": "أُضيفت {{count}} مباراة على ملاعب مخفية",
     "newOnHiddenCourts_other": "أُضيفت {{count}} مباراة على ملاعب مخفية",
-    "revealHiddenOnNew": "إظهار الملعب المخفي عند إضافة مباراة إليه",
+    "revealHiddenOnNew": "__STALE__إظهار الملعب المخفي عند إضافة مباراة إليه",
     "sendMatchUp": "إرسال {{matchUp}} إلى ملعب",
     "courtQueue": "قائمة الانتظار",
     "noSendCourts": "لا توجد ملاعب متاحة",
@@ -1462,7 +1462,8 @@
       "outOfDate": "قد تكون النتائج المباشرة قديمة.",
       "lastUpdated": "آخر تحديث {{time}}.",
       "retry": "إعادة المحاولة"
-    }
+    },
+    "revealHiddenOnNewHint": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "سباب مسموع",
@@ -1513,7 +1514,10 @@
     "remove": "إزالة",
     "continueAndUnschedule": "المتابعة وإلغاء الجدولة",
     "noScore": "لا توجد نتيجة",
-    "returnToEvent": "العودة إلى الحدث"
+    "returnToEvent": "العودة إلى الحدث",
+    "decreaseValue": "__TODO__",
+    "increaseValue": "__TODO__",
+    "clearSearch": "__TODO__"
   },
   "modals": {
     "deleteEvents": {
@@ -3650,7 +3654,10 @@
     "embargoUnreadable": "تعذّرت قراءة وقت الحظر بتوقيت ساعة المكان، لذا لم يُعيَّن. تحقق من التاريخ والوقت، ومن المنطقة الزمنية للبطولة.",
     "dateEmbargoButton": "تعيين وقت النشر لـ {{date}}",
     "dateEmbargoTitle": "وقت النشر لـ {{date}}",
-    "dateEmbargoPending": "محجوب حتى {{when}}"
+    "dateEmbargoPending": "محجوب حتى {{when}}",
+    "togglePublished": "__TODO__",
+    "toggleUnpublished": "__TODO__",
+    "openPublicPage": "__TODO__"
   },
   "cal": "التقويم",
   "tpl": "القوالب",
@@ -4584,7 +4591,8 @@
       "anon": "مجهول",
       "verified": "مُوثَّق",
       "nominated": "مُرشَّح",
-      "scorekeeper": "مسجّل النتائج"
+      "scorekeeper": "مسجّل النتائج",
+      "provider": "__TODO__"
     },
     "reason": {
       "signInRequired": "تسجيل الدخول مطلوب للترشيح",
@@ -4613,14 +4621,23 @@
       "crowdTrusted_zero": "مسجّلو نتائج من الجمهور: {{count}}، تمت ترقية أحدهم — تُعرض نتيجته مباشرة. انقر للمراجعة",
       "crowdTrusted_two": "مسجّلو نتائج من الجمهور: {{count}}، تمت ترقية أحدهم — تُعرض نتيجته مباشرة. انقر للمراجعة",
       "crowdTrusted_few": "مسجّلو نتائج من الجمهور: {{count}}، تمت ترقية أحدهم — تُعرض نتيجته مباشرة. انقر للمراجعة",
-      "crowdTrusted_many": "مسجّلو نتائج من الجمهور: {{count}}، تمت ترقية أحدهم — تُعرض نتيجته مباشرة. انقر للمراجعة"
+      "crowdTrusted_many": "مسجّلو نتائج من الجمهور: {{count}}، تمت ترقية أحدهم — تُعرض نتيجته مباشرة. انقر للمراجعة",
+      "lastReported": "__TODO__"
     },
     "accept": "قبول",
     "nominateScorekeeper": "ترشيح مسجّل للنتائج",
     "removeScorekeeper": "إزالة مسجّل النتائج المرشّح",
     "approveScorekeeper": "اعتماده مسجّلاً للنتائج",
     "removeScorekeeperApproval": "سحب اعتماد مسجّل النتائج",
-    "live": "مباشر"
+    "live": "مباشر",
+    "autoPromote": "__TODO__",
+    "autoPromoteHint": "__TODO__",
+    "savingPolicy": "__TODO__",
+    "policySaved": "__TODO__",
+    "policyUnavailable": "__TODO__",
+    "retryPolicy": "__TODO__",
+    "earlier": "__TODO__",
+    "lastReported": "__TODO__"
   },
   "providerSetup": {
     "wizardTitle": "أعدّ مزوّدك",
@@ -5696,7 +5713,36 @@
     "dayIncludingCompleted": "مسح هذا اليوم (بما في ذلك المكتملة)",
     "allData": "مسح جميع بيانات الجدول",
     "nothingInScope": "لا توجد مباريات لمسحها ضمن هذا النطاق.",
-    "nothingVisible": "لا شيء مجدول على الملاعب الظاهرة."
+    "nothingVisible": "لا شيء مجدول على الملاعب الظاهرة.",
+    "dayUnplaced": "__TODO__",
+    "dayUnplayed": "__TODO__",
+    "dayUnplacedSummary_zero": "__TODO__",
+    "dayUnplacedSummary_one": "__TODO__",
+    "dayUnplacedSummary_two": "__TODO__",
+    "dayUnplacedSummary_few": "__TODO__",
+    "dayUnplacedSummary_many": "__TODO__",
+    "dayUnplacedSummary_other": "__TODO__",
+    "dayUnplayedSummary_zero": "__TODO__",
+    "dayUnplayedSummary_one": "__TODO__",
+    "dayUnplayedSummary_two": "__TODO__",
+    "dayUnplayedSummary_few": "__TODO__",
+    "dayUnplayedSummary_many": "__TODO__",
+    "dayUnplayedSummary_other": "__TODO__",
+    "exitBulkMode": "__TODO__",
+    "listedTitle": "__TODO__",
+    "listedTip": "__TODO__",
+    "listedSummary_zero": "__TODO__",
+    "listedSummary_one": "__TODO__",
+    "listedSummary_two": "__TODO__",
+    "listedSummary_few": "__TODO__",
+    "listedSummary_many": "__TODO__",
+    "listedSummary_other": "__TODO__",
+    "listedKept_zero": "__TODO__",
+    "listedKept_one": "__TODO__",
+    "listedKept_two": "__TODO__",
+    "listedKept_few": "__TODO__",
+    "listedKept_many": "__TODO__",
+    "listedKept_other": "__TODO__"
   },
   "gridActions": {
     "minWidth": "أقل عرض",
@@ -5775,7 +5821,8 @@
     "refreshBlocked": "يمكن تحميل التغييرات الأحدث بعد انتهاء إدخالك غير المحفوظ أو تغييرك المعلق. قد يؤدي تحميلها الآن إلى تجاهله",
     "outOfDate": "غير محدَّث",
     "outOfDateSince": "غير محدَّث · آخر تحديث {{time}}",
-    "outOfDateAction": "هذه النسخة متأخرة عن الخادم. انقر لتحميل أحدث نسخة."
+    "outOfDateAction": "هذه النسخة متأخرة عن الخادم. انقر لتحميل أحدث نسخة.",
+    "loadLatest": "__TODO__"
   },
   "mutationPrompts": {
     "modify": "تعديل؟",

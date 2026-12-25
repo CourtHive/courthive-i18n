@@ -1305,7 +1305,7 @@
     "newOnCourt_other": "+{{count}} neu",
     "newOnHiddenCourts_one": "{{count}} Match auf einem ausgeblendeten Platz hinzugefügt",
     "newOnHiddenCourts_other": "{{count}} Matches auf ausgeblendeten Plätzen hinzugefügt",
-    "revealHiddenOnNew": "Ausgeblendeten Platz anzeigen, wenn ihm ein Match hinzugefügt wird",
+    "revealHiddenOnNew": "__STALE__Ausgeblendeten Platz anzeigen, wenn ihm ein Match hinzugefügt wird",
     "sendMatchUp": "{{matchUp}} auf einen Platz schicken",
     "courtQueue": "Warteschlange",
     "noSendCourts": "Keine Plätze verfügbar",
@@ -1338,7 +1338,8 @@
       "outOfDate": "Live-Ergebnisse sind möglicherweise nicht aktuell.",
       "lastUpdated": "Zuletzt aktualisiert {{time}}.",
       "retry": "Erneut versuchen"
-    }
+    },
+    "revealHiddenOnNewHint": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Hörbare Obszönität",
@@ -1389,7 +1390,10 @@
     "remove": "Entfernen",
     "continueAndUnschedule": "Fortfahren & Planung aufheben",
     "noScore": "kein Ergebnis",
-    "returnToEvent": "Zurück zum Bewerb"
+    "returnToEvent": "Zurück zum Bewerb",
+    "decreaseValue": "__TODO__",
+    "increaseValue": "__TODO__",
+    "clearSearch": "__TODO__"
   },
   "modals": {
     "deleteEvents": {
@@ -3414,7 +3418,10 @@
     "embargoUnreadable": "Die Embargo-Zeit konnte nicht nach der Uhr der Anlage gelesen werden und wurde daher nicht gesetzt. Prüfen Sie Datum und Uhrzeit sowie die Zeitzone des Turniers.",
     "dateEmbargoButton": "Freigabezeit für {{date}} festlegen",
     "dateEmbargoTitle": "Freigabezeit für {{date}}",
-    "dateEmbargoPending": "Zurückgehalten bis {{when}}"
+    "dateEmbargoPending": "Zurückgehalten bis {{when}}",
+    "togglePublished": "__TODO__",
+    "toggleUnpublished": "__TODO__",
+    "openPublicPage": "__TODO__"
   },
   "cal": "Kalender",
   "tpl": "Vorlagen",
@@ -4332,7 +4339,8 @@
       "anon": "ANONYM",
       "verified": "VERIFIZIERT",
       "nominated": "NOMINIERT",
-      "scorekeeper": "SCHREIBER"
+      "scorekeeper": "SCHREIBER",
+      "provider": "__TODO__"
     },
     "reason": {
       "signInRequired": "Anmeldung erforderlich, um nominiert zu werden",
@@ -4353,14 +4361,23 @@
       "crowdSessions_one": "{{count}} Crowd-Schreiber bei diesem Match — zum Prüfen klicken",
       "crowdSessions_other": "{{count}} Crowd-Schreiber bei diesem Match — zum Prüfen klicken",
       "crowdTrusted_one": "{{count}} Crowd-Schreiber, hochgestuft — sein Ergebnis wird live angezeigt. Zum Prüfen klicken",
-      "crowdTrusted_other": "{{count}} Crowd-Schreiber, einer hochgestuft — sein Ergebnis wird live angezeigt. Zum Prüfen klicken"
+      "crowdTrusted_other": "{{count}} Crowd-Schreiber, einer hochgestuft — sein Ergebnis wird live angezeigt. Zum Prüfen klicken",
+      "lastReported": "__TODO__"
     },
     "accept": "Annehmen",
     "nominateScorekeeper": "Schreiber benennen",
     "removeScorekeeper": "Benannten Schreiber entfernen",
     "approveScorekeeper": "Als Schreiber bestätigen",
     "removeScorekeeperApproval": "Bestätigung des Schreibers zurückziehen",
-    "live": "LIVE"
+    "live": "LIVE",
+    "autoPromote": "__TODO__",
+    "autoPromoteHint": "__TODO__",
+    "savingPolicy": "__TODO__",
+    "policySaved": "__TODO__",
+    "policyUnavailable": "__TODO__",
+    "retryPolicy": "__TODO__",
+    "earlier": "__TODO__",
+    "lastReported": "__TODO__"
   },
   "providerSetup": {
     "wizardTitle": "Ihren Anbieter einrichten",
@@ -5360,7 +5377,20 @@
     "dayIncludingCompleted": "Diesen Tag leeren (einschließlich abgeschlossener)",
     "allData": "Alle Spielplandaten löschen",
     "nothingInScope": "In diesem Bereich gibt es keine Matches zum Leeren.",
-    "nothingVisible": "Auf den sichtbaren Plätzen ist nichts angesetzt."
+    "nothingVisible": "Auf den sichtbaren Plätzen ist nichts angesetzt.",
+    "dayUnplaced": "__TODO__",
+    "dayUnplayed": "__TODO__",
+    "dayUnplacedSummary_one": "__TODO__",
+    "dayUnplacedSummary_other": "__TODO__",
+    "dayUnplayedSummary_one": "__TODO__",
+    "dayUnplayedSummary_other": "__TODO__",
+    "exitBulkMode": "__TODO__",
+    "listedTitle": "__TODO__",
+    "listedTip": "__TODO__",
+    "listedSummary_one": "__TODO__",
+    "listedSummary_other": "__TODO__",
+    "listedKept_one": "__TODO__",
+    "listedKept_other": "__TODO__"
   },
   "gridActions": {
     "minWidth": "Min. Breite",
@@ -5439,7 +5469,8 @@
     "refreshBlocked": "Neuere Änderungen können geladen werden, sobald Ihre ungespeicherte Eingabe oder ausstehende Änderung abgeschlossen ist. Ein Laden jetzt könnte sie verwerfen",
     "outOfDate": "Nicht aktuell",
     "outOfDateSince": "Nicht aktuell · aktualisiert {{time}}",
-    "outOfDateAction": "Diese Kopie ist hinter dem Server zurück. Klicken Sie, um den neuesten Stand zu laden."
+    "outOfDateAction": "Diese Kopie ist hinter dem Server zurück. Klicken Sie, um den neuesten Stand zu laden.",
+    "loadLatest": "__TODO__"
   },
   "mutationPrompts": {
     "modify": "Ändern?",
