@@ -1323,7 +1323,8 @@
       "waiting": "Wartet",
       "tbd": "Offen",
       "bye": "BYE",
-      "winner": "Sieger"
+      "winner": "Sieger",
+      "byeReserved": "__TODO__"
     },
     "previousCourt": "Vorheriger Platz",
     "nextCourt": "Nächster Platz",

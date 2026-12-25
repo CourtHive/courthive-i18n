@@ -1528,7 +1528,8 @@
       "waiting": "Čeka",
       "tbd": "Neodređeno",
       "bye": "BYE",
-      "winner": "pobjednik"
+      "winner": "pobjednik",
+      "byeReserved": "__TODO__"
     },
     "previousCourt": "Prethodni teren",
     "nextCourt": "Sljedeći teren",
