@@ -1477,7 +1477,7 @@
     "newOnCourt_one": "+{{count}} 新",
     "newOnHiddenCourts_other": "{{count}} 场比赛被添加到隐藏的球场",
     "newOnHiddenCourts_one": "{{count}} 场比赛被添加到隐藏的球场",
-    "revealHiddenOnNew": "当有比赛添加到隐藏的球场时显示该球场",
+    "revealHiddenOnNew": "__STALE__当有比赛添加到隐藏的球场时显示该球场",
     "sendMatchUp": "将 {{matchUp}} 发送到球场",
     "courtQueue": "队列",
     "noSendCourts": "没有可用的球场",
@@ -1510,7 +1510,8 @@
       "outOfDate": "实时比分可能已过时。",
       "lastUpdated": "最后更新于 {{time}}。",
       "retry": "重试"
-    }
+    },
+    "revealHiddenOnNewHint": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "言语猥亵",
@@ -1561,7 +1562,10 @@
     "remove": "移除",
     "continueAndUnschedule": "继续并取消排期",
     "noScore": "无比分",
-    "returnToEvent": "返回赛事"
+    "returnToEvent": "返回赛事",
+    "decreaseValue": "__TODO__",
+    "increaseValue": "__TODO__",
+    "clearSearch": "__TODO__"
   },
   "modals": {
     "deleteEvents": {
@@ -3586,7 +3590,10 @@
     "embargoUnreadable": "无法按场馆时钟读取禁令时间，因此未设置。请检查日期和时间，以及锦标赛的时区。",
     "dateEmbargoButton": "为 {{date}} 设置发布时间",
     "dateEmbargoTitle": "{{date}} 的发布时间",
-    "dateEmbargoPending": "暂不发布，直至 {{when}}"
+    "dateEmbargoPending": "暂不发布，直至 {{when}}",
+    "togglePublished": "__TODO__",
+    "toggleUnpublished": "__TODO__",
+    "openPublicPage": "__TODO__"
   },
   "cal": "日历",
   "tpl": "模板",
@@ -4332,7 +4339,8 @@
       "anon": "匿名",
       "verified": "已验证",
       "nominated": "已提名",
-      "scorekeeper": "记分员"
+      "scorekeeper": "记分员",
+      "provider": "__TODO__"
     },
     "reason": {
       "signInRequired": "需要登录才能被提名",
@@ -4353,14 +4361,23 @@
       "crowdSessions_one": "本场比赛有 {{count}} 名众包记分员 — 点击查看",
       "crowdSessions_other": "本场比赛有 {{count}} 名众包记分员 — 点击查看",
       "crowdTrusted_one": "{{count}} 名众包记分员，已提升 — 其比分正在实时显示。点击查看",
-      "crowdTrusted_other": "{{count}} 名众包记分员，其中一名已提升 — 其比分正在实时显示。点击查看"
+      "crowdTrusted_other": "{{count}} 名众包记分员，其中一名已提升 — 其比分正在实时显示。点击查看",
+      "lastReported": "__TODO__"
     },
     "accept": "接受",
     "nominateScorekeeper": "提名记分员",
     "removeScorekeeper": "移除已提名的记分员",
     "approveScorekeeper": "批准为记分员",
     "removeScorekeeperApproval": "撤销记分员批准",
-    "live": "实时"
+    "live": "实时",
+    "autoPromote": "__TODO__",
+    "autoPromoteHint": "__TODO__",
+    "savingPolicy": "__TODO__",
+    "policySaved": "__TODO__",
+    "policyUnavailable": "__TODO__",
+    "retryPolicy": "__TODO__",
+    "earlier": "__TODO__",
+    "lastReported": "__TODO__"
   },
   "providerSetup": {
     "wizardTitle": "设置您的服务商",
@@ -5360,7 +5377,20 @@
     "dayIncludingCompleted": "清除这一天（含已完成）",
     "allData": "清除所有赛程数据",
     "nothingInScope": "此范围内没有可清除的比赛。",
-    "nothingVisible": "可见球场上没有任何安排。"
+    "nothingVisible": "可见球场上没有任何安排。",
+    "dayUnplaced": "__TODO__",
+    "dayUnplayed": "__TODO__",
+    "dayUnplacedSummary_other": "__TODO__",
+    "dayUnplacedSummary_one": "__TODO__",
+    "dayUnplayedSummary_other": "__TODO__",
+    "dayUnplayedSummary_one": "__TODO__",
+    "exitBulkMode": "__TODO__",
+    "listedTitle": "__TODO__",
+    "listedTip": "__TODO__",
+    "listedSummary_other": "__TODO__",
+    "listedSummary_one": "__TODO__",
+    "listedKept_other": "__TODO__",
+    "listedKept_one": "__TODO__"
   },
   "gridActions": {
     "minWidth": "最小宽度",
@@ -5439,7 +5469,8 @@
     "refreshBlocked": "更新的更改可在你未保存的输入或待处理的更改完成后加载。现在加载可能会丢弃它",
     "outOfDate": "已过时",
     "outOfDateSince": "已过时 · 更新于 {{time}}",
-    "outOfDateAction": "此副本落后于服务器。点击加载最新版本。"
+    "outOfDateAction": "此副本落后于服务器。点击加载最新版本。",
+    "loadLatest": "__TODO__"
   },
   "mutationPrompts": {
     "modify": "要修改吗？",

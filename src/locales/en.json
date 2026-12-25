@@ -1481,7 +1481,7 @@
     "newOnCourt_other": "+{{count}} new",
     "newOnHiddenCourts_one": "{{count}} match added on a hidden court",
     "newOnHiddenCourts_other": "{{count}} matches added on hidden courts",
-    "revealHiddenOnNew": "Show a hidden court when a match is added to it",
+    "revealHiddenOnNew": "Show court on new match",
     "sendMatchUp": "Send {{matchUp}} to court",
     "courtQueue": "Queue",
     "noSendCourts": "No courts available",
@@ -1514,7 +1514,8 @@
       "outOfDate": "Live scores may be out of date.",
       "lastUpdated": "Last updated {{time}}.",
       "retry": "Retry"
-    }
+    },
+    "revealHiddenOnNewHint": "Show a hidden court when a match is added to it"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Audible Obscenity",
@@ -1565,7 +1566,10 @@
     "remove": "Remove",
     "continueAndUnschedule": "Continue & unschedule",
     "noScore": "no score",
-    "returnToEvent": "Return to event"
+    "returnToEvent": "Return to event",
+    "decreaseValue": "Decrease {{label}}",
+    "increaseValue": "Increase {{label}}",
+    "clearSearch": "Clear search"
   },
   "modals": {
     "deleteEvents": {
@@ -3590,7 +3594,10 @@
     "embargoUnreadable": "The embargo time could not be read on the venue’s clock, so it was not set. Check the date and time, and the tournament’s time zone.",
     "dateEmbargoButton": "Set a release time for {{date}}",
     "dateEmbargoTitle": "Release time for {{date}}",
-    "dateEmbargoPending": "Withheld until {{when}}"
+    "dateEmbargoPending": "Withheld until {{when}}",
+    "togglePublished": "{{name}}: published. Unpublish",
+    "toggleUnpublished": "{{name}}: not published. Publish",
+    "openPublicPage": "Open the public page for {{name}}"
   },
   "formatWizard": {
     "title": "Format Wizard",
@@ -4332,7 +4339,8 @@
       "anon": "ANON",
       "verified": "VERIFIED",
       "nominated": "NOMINATED",
-      "scorekeeper": "SCOREKEEPER"
+      "scorekeeper": "SCOREKEEPER",
+      "provider": "PROVIDER FEED"
     },
     "reason": {
       "signInRequired": "Sign-in required to be nominated",
@@ -4353,14 +4361,23 @@
       "crowdSessions_one": "{{count}} crowd scorer on this match — click to review",
       "crowdSessions_other": "{{count}} crowd scorers on this match — click to review",
       "crowdTrusted_one": "{{count}} crowd scorer, promoted — their score is shown live. Click to review",
-      "crowdTrusted_other": "{{count}} crowd scorers, one promoted — its score is shown live. Click to review"
+      "crowdTrusted_other": "{{count}} crowd scorers, one promoted — its score is shown live. Click to review",
+      "lastReported": "Last reported at {{time}} (venue time). Unofficial score."
     },
     "accept": "Accept",
     "nominateScorekeeper": "Nominate scorekeeper",
     "removeScorekeeper": "Remove nominated scorekeeper",
     "approveScorekeeper": "Approve as scorekeeper",
     "removeScorekeeperApproval": "Remove scorekeeper approval",
-    "live": "LIVE"
+    "live": "LIVE",
+    "autoPromote": "Auto-promote provider feeds",
+    "autoPromoteHint": "Share current and new scores from this tournament’s provider with live displays. Manual choices stay in effect. Official results are unchanged.",
+    "savingPolicy": "Saving…",
+    "policySaved": "Saved for this tournament.",
+    "policyUnavailable": "Couldn’t confirm this setting. Reload it to check.",
+    "retryPolicy": "Reload setting",
+    "earlier": "Earlier",
+    "lastReported": "Last reported"
   },
   "providerSetup": {
     "wizardTitle": "Set up your provider",
@@ -5360,7 +5377,20 @@
     "dayIncludingCompleted": "Clear this day (including completed)",
     "allData": "Clear all schedule data",
     "nothingInScope": "No matchUps to clear in this scope.",
-    "nothingVisible": "Nothing scheduled on visible courts."
+    "nothingVisible": "Nothing scheduled on visible courts.",
+    "dayUnplaced": "Clear this day's unplaced",
+    "dayUnplayed": "Clear this day's unplayed",
+    "dayUnplacedSummary_one": "Will return {{count}} matchUp dated {{date}} but not placed on a court to Unscheduled. MatchUps on courts, under way or completed are not changed.",
+    "dayUnplacedSummary_other": "Will return {{count}} matchUps dated {{date}} but not placed on a court to Unscheduled. MatchUps on courts, under way or completed are not changed.",
+    "dayUnplayedSummary_one": "Will clear {{count}} matchUp on {{date}} that has not started, placed on a court or not. MatchUps under way or completed are preserved.",
+    "dayUnplayedSummary_other": "Will clear {{count}} matchUps on {{date}} that have not started, placed on a court or not. MatchUps under way or completed are preserved.",
+    "exitBulkMode": "Exit bulk mode to use Clear actions",
+    "listedTitle": "Clear the listed matchUps",
+    "listedTip": "Return the listed matchUps that have not started to Unscheduled",
+    "listedSummary_one": "Will return {{count}} listed matchUp dated {{date}} to Unscheduled.",
+    "listedSummary_other": "Will return {{count}} listed matchUps dated {{date}} to Unscheduled.",
+    "listedKept_one": "{{count}} listed matchUp is under way or completed and keeps its schedule.",
+    "listedKept_other": "{{count}} listed matchUps are under way or completed and keep their schedule."
   },
   "gridActions": {
     "minWidth": "Min Width",
@@ -5439,7 +5469,8 @@
     "refreshBlocked": "Newer changes can load once your unsaved entry or pending change finishes. Loading them now could discard it",
     "outOfDate": "Out of date",
     "outOfDateSince": "Out of date · updated {{time}}",
-    "outOfDateAction": "This copy is behind the server. Click to load the latest."
+    "outOfDateAction": "This copy is behind the server. Click to load the latest.",
+    "loadLatest": "Load the latest changes from the server"
   },
   "mutationPrompts": {
     "modify": "Modify?",

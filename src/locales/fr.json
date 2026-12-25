@@ -1334,7 +1334,7 @@
     "newOnHiddenCourts_one": "{{count}} match ajouté sur un court masqué",
     "newOnHiddenCourts_many": "{{count}} matchs ajoutés sur des courts masqués",
     "newOnHiddenCourts_other": "{{count}} matchs ajoutés sur des courts masqués",
-    "revealHiddenOnNew": "Afficher un court masqué lorsqu’un match y est ajouté",
+    "revealHiddenOnNew": "__STALE__Afficher un court masqué lorsqu’un match y est ajouté",
     "sendMatchUp": "Envoyer {{matchUp}} sur le court",
     "courtQueue": "File d’attente",
     "noSendCourts": "Aucun court disponible",
@@ -1369,7 +1369,8 @@
       "outOfDate": "Les scores en direct ne sont peut-être pas à jour.",
       "lastUpdated": "Dernière mise à jour {{time}}.",
       "retry": "Réessayer"
-    }
+    },
+    "revealHiddenOnNewHint": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Obscénité audible",
@@ -1420,7 +1421,10 @@
     "remove": "Retirer",
     "continueAndUnschedule": "Continuer et déprogrammer",
     "noScore": "pas de score",
-    "returnToEvent": "Retour à l’épreuve"
+    "returnToEvent": "Retour à l’épreuve",
+    "decreaseValue": "__TODO__",
+    "increaseValue": "__TODO__",
+    "clearSearch": "__TODO__"
   },
   "modals": {
     "deleteEvents": {
@@ -3473,7 +3477,10 @@
     "embargoUnreadable": "L’heure d’embargo n’a pas pu être lue sur l’horloge du site, elle n’a donc pas été définie. Vérifiez la date et l’heure, ainsi que le fuseau horaire du tournoi.",
     "dateEmbargoButton": "Définir une heure de publication pour le {{date}}",
     "dateEmbargoTitle": "Heure de publication pour le {{date}}",
-    "dateEmbargoPending": "Retenu jusqu’à {{when}}"
+    "dateEmbargoPending": "Retenu jusqu’à {{when}}",
+    "togglePublished": "__TODO__",
+    "toggleUnpublished": "__TODO__",
+    "openPublicPage": "__TODO__"
   },
   "cal": "Calendrier",
   "tpl": "Modèles",
@@ -4395,7 +4402,8 @@
       "anon": "ANON",
       "verified": "VÉRIFIÉ",
       "nominated": "NOMMÉ",
-      "scorekeeper": "MARQUEUR"
+      "scorekeeper": "MARQUEUR",
+      "provider": "__TODO__"
     },
     "reason": {
       "signInRequired": "Connexion requise pour être nommé",
@@ -4418,14 +4426,23 @@
       "crowdSessions_many": "{{count}} marqueurs du public sur ce match — cliquez pour examiner",
       "crowdTrusted_one": "{{count}} marqueur du public, promu — son score est affiché en direct. Cliquez pour examiner",
       "crowdTrusted_other": "{{count}} marqueurs du public, dont un promu — son score est affiché en direct. Cliquez pour examiner",
-      "crowdTrusted_many": "{{count}} marqueurs du public, dont un promu — son score est affiché en direct. Cliquez pour examiner"
+      "crowdTrusted_many": "{{count}} marqueurs du public, dont un promu — son score est affiché en direct. Cliquez pour examiner",
+      "lastReported": "__TODO__"
     },
     "accept": "Accepter",
     "nominateScorekeeper": "Désigner un marqueur",
     "removeScorekeeper": "Retirer le marqueur désigné",
     "approveScorekeeper": "Approuver comme marqueur",
     "removeScorekeeperApproval": "Retirer l’approbation du marqueur",
-    "live": "EN DIRECT"
+    "live": "EN DIRECT",
+    "autoPromote": "__TODO__",
+    "autoPromoteHint": "__TODO__",
+    "savingPolicy": "__TODO__",
+    "policySaved": "__TODO__",
+    "policyUnavailable": "__TODO__",
+    "retryPolicy": "__TODO__",
+    "earlier": "__TODO__",
+    "lastReported": "__TODO__"
   },
   "providerSetup": {
     "wizardTitle": "Configurer votre fournisseur",
@@ -5444,7 +5461,24 @@
     "dayIncludingCompleted": "Effacer cette journée (y compris les matchs terminés)",
     "allData": "Effacer toutes les données de programmation",
     "nothingInScope": "Aucun match à effacer dans ce périmètre.",
-    "nothingVisible": "Rien de programmé sur les courts visibles."
+    "nothingVisible": "Rien de programmé sur les courts visibles.",
+    "dayUnplaced": "__TODO__",
+    "dayUnplayed": "__TODO__",
+    "dayUnplacedSummary_one": "__TODO__",
+    "dayUnplacedSummary_many": "__TODO__",
+    "dayUnplacedSummary_other": "__TODO__",
+    "dayUnplayedSummary_one": "__TODO__",
+    "dayUnplayedSummary_many": "__TODO__",
+    "dayUnplayedSummary_other": "__TODO__",
+    "exitBulkMode": "__TODO__",
+    "listedTitle": "__TODO__",
+    "listedTip": "__TODO__",
+    "listedSummary_one": "__TODO__",
+    "listedSummary_many": "__TODO__",
+    "listedSummary_other": "__TODO__",
+    "listedKept_one": "__TODO__",
+    "listedKept_many": "__TODO__",
+    "listedKept_other": "__TODO__"
   },
   "gridActions": {
     "minWidth": "Largeur min.",
@@ -5523,7 +5557,8 @@
     "refreshBlocked": "Des modifications plus récentes pourront se charger une fois votre saisie non enregistrée ou votre modification en attente terminée. Les charger maintenant pourrait l’annuler",
     "outOfDate": "Pas à jour",
     "outOfDateSince": "Pas à jour · mis à jour à {{time}}",
-    "outOfDateAction": "Cette copie est en retard sur le serveur. Cliquez pour charger la dernière version."
+    "outOfDateAction": "Cette copie est en retard sur le serveur. Cliquez pour charger la dernière version.",
+    "loadLatest": "__TODO__"
   },
   "mutationPrompts": {
     "modify": "Modifier ?",

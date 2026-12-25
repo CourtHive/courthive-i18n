@@ -1334,7 +1334,7 @@
     "newOnHiddenCourts_one": "{{count}} partida adicionada em uma quadra oculta",
     "newOnHiddenCourts_many": "{{count}} partidas adicionadas em quadras ocultas",
     "newOnHiddenCourts_other": "{{count}} partidas adicionadas em quadras ocultas",
-    "revealHiddenOnNew": "Mostrar uma quadra oculta quando uma partida for adicionada a ela",
+    "revealHiddenOnNew": "__STALE__Mostrar uma quadra oculta quando uma partida for adicionada a ela",
     "sendMatchUp": "Enviar {{matchUp}} para a quadra",
     "courtQueue": "Fila",
     "noSendCourts": "Nenhuma quadra disponível",
@@ -1369,7 +1369,8 @@
       "outOfDate": "Os placares ao vivo podem estar desatualizados.",
       "lastUpdated": "Última atualização {{time}}.",
       "retry": "Tentar novamente"
-    }
+    },
+    "revealHiddenOnNewHint": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Obscenidade Audível",
@@ -1420,7 +1421,10 @@
     "remove": "Remover",
     "continueAndUnschedule": "Continuar e desagendar",
     "noScore": "sem placar",
-    "returnToEvent": "Voltar ao evento"
+    "returnToEvent": "Voltar ao evento",
+    "decreaseValue": "__TODO__",
+    "increaseValue": "__TODO__",
+    "clearSearch": "__TODO__"
   },
   "modals": {
     "deleteEvents": {
@@ -3473,7 +3477,10 @@
     "embargoUnreadable": "O horário do embargo não pôde ser lido no relógio do local, então não foi definido. Verifique a data e a hora, e o fuso horário do torneio.",
     "dateEmbargoButton": "Definir um horário de liberação para {{date}}",
     "dateEmbargoTitle": "Horário de liberação para {{date}}",
-    "dateEmbargoPending": "Retido até {{when}}"
+    "dateEmbargoPending": "Retido até {{when}}",
+    "togglePublished": "__TODO__",
+    "toggleUnpublished": "__TODO__",
+    "openPublicPage": "__TODO__"
   },
   "cal": "Calendário",
   "tpl": "Modelos",
@@ -4395,7 +4402,8 @@
       "anon": "ANÔNIMO",
       "verified": "VERIFICADO",
       "nominated": "NOMEADO",
-      "scorekeeper": "MARCADOR"
+      "scorekeeper": "MARCADOR",
+      "provider": "__TODO__"
     },
     "reason": {
       "signInRequired": "Login necessário para ser nomeado",
@@ -4418,14 +4426,23 @@
       "crowdSessions_many": "{{count}} marcadores do público nesta partida — clique para revisar",
       "crowdTrusted_one": "{{count}} marcador do público, promovido — o placar dele é exibido ao vivo. Clique para revisar",
       "crowdTrusted_other": "{{count}} marcadores do público, um promovido — o placar dele é exibido ao vivo. Clique para revisar",
-      "crowdTrusted_many": "{{count}} marcadores do público, um promovido — o placar dele é exibido ao vivo. Clique para revisar"
+      "crowdTrusted_many": "{{count}} marcadores do público, um promovido — o placar dele é exibido ao vivo. Clique para revisar",
+      "lastReported": "__TODO__"
     },
     "accept": "Aceitar",
     "nominateScorekeeper": "Indicar marcador",
     "removeScorekeeper": "Remover o marcador indicado",
     "approveScorekeeper": "Aprovar como marcador",
     "removeScorekeeperApproval": "Remover a aprovação do marcador",
-    "live": "AO VIVO"
+    "live": "AO VIVO",
+    "autoPromote": "__TODO__",
+    "autoPromoteHint": "__TODO__",
+    "savingPolicy": "__TODO__",
+    "policySaved": "__TODO__",
+    "policyUnavailable": "__TODO__",
+    "retryPolicy": "__TODO__",
+    "earlier": "__TODO__",
+    "lastReported": "__TODO__"
   },
   "providerSetup": {
     "wizardTitle": "Configure seu provedor",
@@ -5444,7 +5461,24 @@
     "dayIncludingCompleted": "Limpar este dia (incluindo as concluídas)",
     "allData": "Limpar todos os dados de programação",
     "nothingInScope": "Nenhuma partida a limpar neste escopo.",
-    "nothingVisible": "Nada programado nas quadras visíveis."
+    "nothingVisible": "Nada programado nas quadras visíveis.",
+    "dayUnplaced": "__TODO__",
+    "dayUnplayed": "__TODO__",
+    "dayUnplacedSummary_one": "__TODO__",
+    "dayUnplacedSummary_many": "__TODO__",
+    "dayUnplacedSummary_other": "__TODO__",
+    "dayUnplayedSummary_one": "__TODO__",
+    "dayUnplayedSummary_many": "__TODO__",
+    "dayUnplayedSummary_other": "__TODO__",
+    "exitBulkMode": "__TODO__",
+    "listedTitle": "__TODO__",
+    "listedTip": "__TODO__",
+    "listedSummary_one": "__TODO__",
+    "listedSummary_many": "__TODO__",
+    "listedSummary_other": "__TODO__",
+    "listedKept_one": "__TODO__",
+    "listedKept_many": "__TODO__",
+    "listedKept_other": "__TODO__"
   },
   "gridActions": {
     "minWidth": "Largura mín.",
@@ -5523,7 +5557,8 @@
     "refreshBlocked": "Alterações mais recentes podem ser carregadas quando sua entrada não salva ou alteração pendente terminar. Carregá-las agora poderia descartá-la",
     "outOfDate": "Desatualizado",
     "outOfDateSince": "Desatualizado · atualizado às {{time}}",
-    "outOfDateAction": "Esta cópia está atrás do servidor. Clique para carregar a versão mais recente."
+    "outOfDateAction": "Esta cópia está atrás do servidor. Clique para carregar a versão mais recente.",
+    "loadLatest": "__TODO__"
   },
   "mutationPrompts": {
     "modify": "Modificar?",

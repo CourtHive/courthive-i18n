@@ -1510,7 +1510,7 @@
     "newOnHiddenCourts_one": "{{count}} meč dodan na skriveni teren",
     "newOnHiddenCourts_few": "{{count}} meča dodana na skrivene terene",
     "newOnHiddenCourts_other": "{{count}} mečeva dodano na skrivene terene",
-    "revealHiddenOnNew": "Prikaži skriveni teren kada mu se doda meč",
+    "revealHiddenOnNew": "__STALE__Prikaži skriveni teren kada mu se doda meč",
     "sendMatchUp": "Pošalji {{matchUp}} na teren",
     "courtQueue": "Red čekanja",
     "noSendCourts": "Nema dostupnih terena",
@@ -1545,7 +1545,8 @@
       "outOfDate": "Rezultati uživo možda nisu ažurni.",
       "lastUpdated": "Zadnje ažuriranje {{time}}.",
       "retry": "Pokušaj ponovno"
-    }
+    },
+    "revealHiddenOnNewHint": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Čujna opscenost",
@@ -1596,7 +1597,10 @@
     "remove": "Ukloni",
     "continueAndUnschedule": "Nastavi i ukloni iz rasporeda",
     "noScore": "bez rezultata",
-    "returnToEvent": "Povratak na natjecanje"
+    "returnToEvent": "Povratak na natjecanje",
+    "decreaseValue": "__TODO__",
+    "increaseValue": "__TODO__",
+    "clearSearch": "__TODO__"
   },
   "modals": {
     "deleteEvents": {
@@ -3649,7 +3653,10 @@
     "embargoUnreadable": "Vrijeme embarga nije bilo moguće pročitati po satu lokacije, pa nije postavljeno. Provjerite datum i vrijeme te vremensku zonu turnira.",
     "dateEmbargoButton": "Postavi vrijeme objave za {{date}}",
     "dateEmbargoTitle": "Vrijeme objave za {{date}}",
-    "dateEmbargoPending": "Zadržano do {{when}}"
+    "dateEmbargoPending": "Zadržano do {{when}}",
+    "togglePublished": "__TODO__",
+    "toggleUnpublished": "__TODO__",
+    "openPublicPage": "__TODO__"
   },
   "formatWizard": {
     "title": "Čarobnjak formata",
@@ -4395,7 +4402,8 @@
       "anon": "ANONIMNO",
       "verified": "POTVRĐENO",
       "nominated": "NOMINIRAN",
-      "scorekeeper": "ZAPISNIČAR"
+      "scorekeeper": "ZAPISNIČAR",
+      "provider": "__TODO__"
     },
     "reason": {
       "signInRequired": "Za nominaciju je potrebna prijava",
@@ -4418,14 +4426,23 @@
       "crowdSessions_few": "Zapisničari iz publike na ovom meču: {{count}} — kliknite za pregled",
       "crowdTrusted_one": "{{count}} zapisničar iz publike, promoviran — njegov rezultat prikazuje se uživo. Kliknite za pregled",
       "crowdTrusted_other": "Zapisničari iz publike: {{count}}, jedan promoviran — njegov rezultat prikazuje se uživo. Kliknite za pregled",
-      "crowdTrusted_few": "Zapisničari iz publike: {{count}}, jedan promoviran — njegov rezultat prikazuje se uživo. Kliknite za pregled"
+      "crowdTrusted_few": "Zapisničari iz publike: {{count}}, jedan promoviran — njegov rezultat prikazuje se uživo. Kliknite za pregled",
+      "lastReported": "__TODO__"
     },
     "accept": "Prihvati",
     "nominateScorekeeper": "Imenuj zapisničara",
     "removeScorekeeper": "Ukloni imenovanog zapisničara",
     "approveScorekeeper": "Odobri kao zapisničara",
     "removeScorekeeperApproval": "Povuci odobrenje zapisničara",
-    "live": "UŽIVO"
+    "live": "UŽIVO",
+    "autoPromote": "__TODO__",
+    "autoPromoteHint": "__TODO__",
+    "savingPolicy": "__TODO__",
+    "policySaved": "__TODO__",
+    "policyUnavailable": "__TODO__",
+    "retryPolicy": "__TODO__",
+    "earlier": "__TODO__",
+    "lastReported": "__TODO__"
   },
   "providerSetup": {
     "wizardTitle": "Postavite svog pružatelja",
@@ -5444,7 +5461,24 @@
     "dayIncludingCompleted": "Obriši ovaj dan (uključujući dovršene)",
     "allData": "Obriši sve podatke rasporeda",
     "nothingInScope": "U ovom opsegu nema mečeva za brisanje.",
-    "nothingVisible": "Na vidljivim terenima nije ništa zakazano."
+    "nothingVisible": "Na vidljivim terenima nije ništa zakazano.",
+    "dayUnplaced": "__TODO__",
+    "dayUnplayed": "__TODO__",
+    "dayUnplacedSummary_one": "__TODO__",
+    "dayUnplacedSummary_few": "__TODO__",
+    "dayUnplacedSummary_other": "__TODO__",
+    "dayUnplayedSummary_one": "__TODO__",
+    "dayUnplayedSummary_few": "__TODO__",
+    "dayUnplayedSummary_other": "__TODO__",
+    "exitBulkMode": "__TODO__",
+    "listedTitle": "__TODO__",
+    "listedTip": "__TODO__",
+    "listedSummary_one": "__TODO__",
+    "listedSummary_few": "__TODO__",
+    "listedSummary_other": "__TODO__",
+    "listedKept_one": "__TODO__",
+    "listedKept_few": "__TODO__",
+    "listedKept_other": "__TODO__"
   },
   "gridActions": {
     "minWidth": "Min. širina",
@@ -5523,7 +5557,8 @@
     "refreshBlocked": "Novije promjene mogu se učitati kada završi vaš nespremljeni unos ili promjena na čekanju. Učitavanje sada moglo bi ih odbaciti",
     "outOfDate": "Nije ažurno",
     "outOfDateSince": "Nije ažurno · ažurirano u {{time}}",
-    "outOfDateAction": "Ova kopija zaostaje za poslužiteljem. Kliknite za učitavanje najnovije verzije."
+    "outOfDateAction": "Ova kopija zaostaje za poslužiteljem. Kliknite za učitavanje najnovije verzije.",
+    "loadLatest": "__TODO__"
   },
   "mutationPrompts": {
     "modify": "Izmijeniti?",

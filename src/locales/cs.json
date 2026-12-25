@@ -1539,7 +1539,7 @@
     "newOnHiddenCourts_few": "{{count}} zápasy přidány na skryté kurty",
     "newOnHiddenCourts_many": "{{count}} zápasu přidáno na skryté kurty",
     "newOnHiddenCourts_other": "{{count}} zápasů přidáno na skryté kurty",
-    "revealHiddenOnNew": "Zobrazit skrytý kurt, když na něj přibude zápas",
+    "revealHiddenOnNew": "__STALE__Zobrazit skrytý kurt, když na něj přibude zápas",
     "sendMatchUp": "Poslat {{matchUp}} na kurt",
     "courtQueue": "Fronta",
     "noSendCourts": "Žádné dostupné kurty",
@@ -1576,7 +1576,8 @@
       "outOfDate": "Živé výsledky nemusí být aktuální.",
       "lastUpdated": "Naposledy aktualizováno {{time}}.",
       "retry": "Zkusit znovu"
-    }
+    },
+    "revealHiddenOnNewHint": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Slyšitelná obscenita",
@@ -1627,7 +1628,10 @@
     "remove": "Odebrat",
     "continueAndUnschedule": "Pokračovat a zrušit naplánování",
     "noScore": "bez skóre",
-    "returnToEvent": "Zpět na soutěž"
+    "returnToEvent": "Zpět na soutěž",
+    "decreaseValue": "__TODO__",
+    "increaseValue": "__TODO__",
+    "clearSearch": "__TODO__"
   },
   "modals": {
     "deleteEvents": {
@@ -3708,7 +3712,10 @@
     "embargoUnreadable": "Čas embarga nešlo přečíst podle hodin místa konání, a proto nebyl nastaven. Zkontrolujte datum a čas a časové pásmo turnaje.",
     "dateEmbargoButton": "Nastavit čas zveřejnění pro {{date}}",
     "dateEmbargoTitle": "Čas zveřejnění pro {{date}}",
-    "dateEmbargoPending": "Zadrženo do {{when}}"
+    "dateEmbargoPending": "Zadrženo do {{when}}",
+    "togglePublished": "__TODO__",
+    "toggleUnpublished": "__TODO__",
+    "openPublicPage": "__TODO__"
   },
   "formatWizard": {
     "title": "Průvodce formátem",
@@ -4458,7 +4465,8 @@
       "anon": "ANON",
       "verified": "OVĚŘENO",
       "nominated": "NOMINOVÁN",
-      "scorekeeper": "ZAPISOVATEL"
+      "scorekeeper": "ZAPISOVATEL",
+      "provider": "__TODO__"
     },
     "reason": {
       "signInRequired": "Pro nominaci je nutné přihlášení",
@@ -4483,14 +4491,23 @@
       "crowdTrusted_one": "{{count}} zapisovatel z davu, povýšený — jeho skóre se zobrazuje živě. Kliknutím zkontrolujte",
       "crowdTrusted_other": "Zapisovatelé z davu: {{count}}, jeden povýšený — jeho skóre se zobrazuje živě. Kliknutím zkontrolujte",
       "crowdTrusted_few": "Zapisovatelé z davu: {{count}}, jeden povýšený — jeho skóre se zobrazuje živě. Kliknutím zkontrolujte",
-      "crowdTrusted_many": "Zapisovatelé z davu: {{count}}, jeden povýšený — jeho skóre se zobrazuje živě. Kliknutím zkontrolujte"
+      "crowdTrusted_many": "Zapisovatelé z davu: {{count}}, jeden povýšený — jeho skóre se zobrazuje živě. Kliknutím zkontrolujte",
+      "lastReported": "__TODO__"
     },
     "accept": "Přijmout",
     "nominateScorekeeper": "Určit zapisovatele",
     "removeScorekeeper": "Odebrat určeného zapisovatele",
     "approveScorekeeper": "Schválit jako zapisovatele",
     "removeScorekeeperApproval": "Odebrat schválení zapisovatele",
-    "live": "ŽIVĚ"
+    "live": "ŽIVĚ",
+    "autoPromote": "__TODO__",
+    "autoPromoteHint": "__TODO__",
+    "savingPolicy": "__TODO__",
+    "policySaved": "__TODO__",
+    "policyUnavailable": "__TODO__",
+    "retryPolicy": "__TODO__",
+    "earlier": "__TODO__",
+    "lastReported": "__TODO__"
   },
   "providerSetup": {
     "wizardTitle": "Nastavte svého poskytovatele",
@@ -5528,7 +5545,28 @@
     "dayIncludingCompleted": "Vymazat tento den (včetně dokončených)",
     "allData": "Vymazat všechna data rozpisu",
     "nothingInScope": "V tomto rozsahu není co vymazat.",
-    "nothingVisible": "Na viditelných kurtech není nic naplánováno."
+    "nothingVisible": "Na viditelných kurtech není nic naplánováno.",
+    "dayUnplaced": "__TODO__",
+    "dayUnplayed": "__TODO__",
+    "dayUnplacedSummary_one": "__TODO__",
+    "dayUnplacedSummary_few": "__TODO__",
+    "dayUnplacedSummary_many": "__TODO__",
+    "dayUnplacedSummary_other": "__TODO__",
+    "dayUnplayedSummary_one": "__TODO__",
+    "dayUnplayedSummary_few": "__TODO__",
+    "dayUnplayedSummary_many": "__TODO__",
+    "dayUnplayedSummary_other": "__TODO__",
+    "exitBulkMode": "__TODO__",
+    "listedTitle": "__TODO__",
+    "listedTip": "__TODO__",
+    "listedSummary_one": "__TODO__",
+    "listedSummary_few": "__TODO__",
+    "listedSummary_many": "__TODO__",
+    "listedSummary_other": "__TODO__",
+    "listedKept_one": "__TODO__",
+    "listedKept_few": "__TODO__",
+    "listedKept_many": "__TODO__",
+    "listedKept_other": "__TODO__"
   },
   "gridActions": {
     "minWidth": "Min. šířka",
@@ -5607,7 +5645,8 @@
     "refreshBlocked": "Novější změny lze načíst, jakmile se dokončí vaše neuložené zadání nebo čekající změna. Jejich načtením nyní byste ho mohli ztratit",
     "outOfDate": "Neaktuální",
     "outOfDateSince": "Neaktuální · aktualizováno {{time}}",
-    "outOfDateAction": "Tato kopie zaostává za serverem. Klikněte pro načtení nejnovější verze."
+    "outOfDateAction": "Tato kopie zaostává za serverem. Klikněte pro načtení nejnovější verze.",
+    "loadLatest": "__TODO__"
   },
   "mutationPrompts": {
     "modify": "Upravit?",
