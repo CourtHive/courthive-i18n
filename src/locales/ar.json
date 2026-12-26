@@ -4728,7 +4728,8 @@
     "policies": "السياسات",
     "tournamentAccess": "صلاحية البطولة",
     "verifyEmail": "تأكيد البريد الإلكتروني",
-    "resetPassword": "إعادة تعيين كلمة المرور"
+    "resetPassword": "إعادة تعيين كلمة المرور",
+    "publicTournaments": "__TODO__"
   },
   "hero": {
     "events_one": "{{count}} حدث",
@@ -6242,5 +6243,17 @@
   },
   "draw": {
     "deletedByAnother": "أزال مستخدم آخر القرعة التي كنت تعرضها."
+  },
+  "publicTournaments": {
+    "heading": "__TODO__",
+    "openPublic": "__TODO__",
+    "opensInNewTab": "__TODO__",
+    "loading": "__TODO__",
+    "inProgress": "__TODO__",
+    "upcoming": "__TODO__",
+    "noneInProgress": "__TODO__",
+    "noneUpcoming": "__TODO__",
+    "failed": "__TODO__",
+    "retry": "__TODO__"
   }
 }
