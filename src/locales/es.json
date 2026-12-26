@@ -1369,7 +1369,10 @@
       "outOfDate": "Es posible que los resultados en vivo no estén actualizados.",
       "lastUpdated": "Última actualización {{time}}.",
       "retry": "Reintentar"
-    }
+    },
+    "layout": "__TODO__",
+    "layoutCards": "__TODO__",
+    "layoutTiles": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Obscenidad Audible",
@@ -4544,7 +4547,12 @@
     "entries_many": "{{count}} inscripciones",
     "venues_one": "{{count}} sede",
     "venues_other": "{{count}} sedes",
-    "venues_many": "{{count}} sedes"
+    "venues_many": "{{count}} sedes",
+    "status": {
+      "upcoming": "__TODO__",
+      "live": "__TODO__",
+      "finished": "__TODO__"
+    }
   },
   "venuePanel": {
     "title": "Sede y canchas",

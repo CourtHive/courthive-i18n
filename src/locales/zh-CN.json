@@ -1510,7 +1510,10 @@
       "outOfDate": "实时比分可能已过时。",
       "lastUpdated": "最后更新于 {{time}}。",
       "retry": "重试"
-    }
+    },
+    "layout": "__TODO__",
+    "layoutCards": "__TODO__",
+    "layoutTiles": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "言语猥亵",
@@ -4476,7 +4479,12 @@
     "entries_one": "{{count}} 项报名",
     "entries_other": "{{count}} 项报名",
     "venues_one": "{{count}} 个场馆",
-    "venues_other": "{{count}} 个场馆"
+    "venues_other": "{{count}} 个场馆",
+    "status": {
+      "upcoming": "__TODO__",
+      "live": "__TODO__",
+      "finished": "__TODO__"
+    }
   },
   "venuePanel": {
     "title": "场馆与球场",

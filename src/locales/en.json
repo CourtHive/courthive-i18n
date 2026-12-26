@@ -1514,7 +1514,10 @@
       "outOfDate": "Live scores may be out of date.",
       "lastUpdated": "Last updated {{time}}.",
       "retry": "Retry"
-    }
+    },
+    "layout": "Layout",
+    "layoutCards": "Cards",
+    "layoutTiles": "Tiles"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Audible Obscenity",
@@ -4476,7 +4479,12 @@
     "entries_one": "{{count}} entry",
     "entries_other": "{{count}} entries",
     "venues_one": "{{count}} venue",
-    "venues_other": "{{count}} venues"
+    "venues_other": "{{count}} venues",
+    "status": {
+      "upcoming": "Upcoming",
+      "live": "In progress",
+      "finished": "Finished"
+    }
   },
   "venuePanel": {
     "title": "Venue & Courts",
