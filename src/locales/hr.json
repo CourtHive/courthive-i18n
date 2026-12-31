@@ -1499,7 +1499,13 @@
         "planned": "Planirano",
         "match": "Meč",
         "status": "Poziv"
-      }
+      },
+      "noCallTimes_one": "__TODO__",
+      "noCallTimes_few": "__TODO__",
+      "noCallTimes_other": "__TODO__",
+      "uncalledCount_one": "__TODO__",
+      "uncalledCount_few": "__TODO__",
+      "uncalledCount_other": "__TODO__"
     },
     "showCourtsWithNew_one": "Prikaži teren s novim mečem",
     "showCourtsWithNew_few": "Prikaži {{count}} terena s novim mečevima",
@@ -1510,7 +1516,7 @@
     "newOnHiddenCourts_one": "{{count}} meč dodan na skriveni teren",
     "newOnHiddenCourts_few": "{{count}} meča dodana na skrivene terene",
     "newOnHiddenCourts_other": "{{count}} mečeva dodano na skrivene terene",
-    "revealHiddenOnNew": "Prikaži skriveni teren kada mu se doda meč",
+    "revealHiddenOnNew": "__STALE__Prikaži skriveni teren kada mu se doda meč",
     "sendMatchUp": "Pošalji {{matchUp}} na teren",
     "courtQueue": "Red čekanja",
     "noSendCourts": "Nema dostupnih terena",
@@ -1545,7 +1551,9 @@
       "outOfDate": "Rezultati uživo možda nisu ažurni.",
       "lastUpdated": "Zadnje ažuriranje {{time}}.",
       "retry": "Pokušaj ponovno"
-    }
+    },
+    "callBlockedNowOccupied": "__TODO__",
+    "revealHiddenOnNewHint": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Čujna opscenost",
@@ -1596,7 +1604,10 @@
     "remove": "Ukloni",
     "continueAndUnschedule": "Nastavi i ukloni iz rasporeda",
     "noScore": "bez rezultata",
-    "returnToEvent": "Povratak na natjecanje"
+    "returnToEvent": "Povratak na natjecanje",
+    "decreaseValue": "__TODO__",
+    "increaseValue": "__TODO__",
+    "clearSearch": "__TODO__"
   },
   "modals": {
     "deleteEvents": {
@@ -2840,7 +2851,15 @@
     "importTeamSaveFailed": "Pojedinci su spremljeni, ali ekipe nije bilo moguće spremiti. Ponovite uvoz da dovršite stvaranje ekipa.",
     "scheduleCleared_one": "Uklonjen {{count}} meč",
     "scheduleCleared_few": "Uklonjena {{count}} meča",
-    "scheduleCleared_other": "Uklonjeno {{count}} mečeva"
+    "scheduleCleared_other": "Uklonjeno {{count}} mečeva",
+    "blocking": {
+      "clear": "__TODO__",
+      "correction": "__TODO__",
+      "feedEligibility": "__TODO__",
+      "other": "__TODO__",
+      "laterMatch": "__TODO__",
+      "show": "__TODO__"
+    }
   },
   "loginMenu": {
     "authorization": "Autorizacija",
@@ -3649,7 +3668,10 @@
     "embargoUnreadable": "Vrijeme embarga nije bilo moguće pročitati po satu lokacije, pa nije postavljeno. Provjerite datum i vrijeme te vremensku zonu turnira.",
     "dateEmbargoButton": "Postavi vrijeme objave za {{date}}",
     "dateEmbargoTitle": "Vrijeme objave za {{date}}",
-    "dateEmbargoPending": "Zadržano do {{when}}"
+    "dateEmbargoPending": "Zadržano do {{when}}",
+    "togglePublished": "__TODO__",
+    "toggleUnpublished": "__TODO__",
+    "openPublicPage": "__TODO__"
   },
   "formatWizard": {
     "title": "Čarobnjak formata",
@@ -4395,7 +4417,8 @@
       "anon": "ANONIMNO",
       "verified": "POTVRĐENO",
       "nominated": "NOMINIRAN",
-      "scorekeeper": "ZAPISNIČAR"
+      "scorekeeper": "ZAPISNIČAR",
+      "provider": "__TODO__"
     },
     "reason": {
       "signInRequired": "Za nominaciju je potrebna prijava",
@@ -4418,14 +4441,23 @@
       "crowdSessions_few": "Zapisničari iz publike na ovom meču: {{count}} — kliknite za pregled",
       "crowdTrusted_one": "{{count}} zapisničar iz publike, promoviran — njegov rezultat prikazuje se uživo. Kliknite za pregled",
       "crowdTrusted_other": "Zapisničari iz publike: {{count}}, jedan promoviran — njegov rezultat prikazuje se uživo. Kliknite za pregled",
-      "crowdTrusted_few": "Zapisničari iz publike: {{count}}, jedan promoviran — njegov rezultat prikazuje se uživo. Kliknite za pregled"
+      "crowdTrusted_few": "Zapisničari iz publike: {{count}}, jedan promoviran — njegov rezultat prikazuje se uživo. Kliknite za pregled",
+      "lastReported": "__TODO__"
     },
     "accept": "Prihvati",
     "nominateScorekeeper": "Imenuj zapisničara",
     "removeScorekeeper": "Ukloni imenovanog zapisničara",
     "approveScorekeeper": "Odobri kao zapisničara",
     "removeScorekeeperApproval": "Povuci odobrenje zapisničara",
-    "live": "UŽIVO"
+    "live": "UŽIVO",
+    "autoPromote": "__TODO__",
+    "autoPromoteHint": "__TODO__",
+    "savingPolicy": "__TODO__",
+    "policySaved": "__TODO__",
+    "policyUnavailable": "__TODO__",
+    "retryPolicy": "__TODO__",
+    "earlier": "__TODO__",
+    "lastReported": "__TODO__"
   },
   "providerSetup": {
     "wizardTitle": "Postavite svog pružatelja",
@@ -4705,7 +4737,7 @@
       "courtUnassigned": "Teren nije dodijeljen",
       "present": "Prijavljen",
       "noParticipants": "Nema sudionika dostupnih za prijavu.",
-      "checkOutLocked": "Odjava nije dostupna nakon što je igra započela ili je rezultat zabilježen.",
+      "checkOutLocked": "__STALE__Odjava nije dostupna nakon što je igra započela ili je rezultat zabilježen.",
       "readOnly": "Promjene prijave nisu dostupne za ovaj meč."
     }
   },
@@ -5444,7 +5476,24 @@
     "dayIncludingCompleted": "Obriši ovaj dan (uključujući dovršene)",
     "allData": "Obriši sve podatke rasporeda",
     "nothingInScope": "U ovom opsegu nema mečeva za brisanje.",
-    "nothingVisible": "Na vidljivim terenima nije ništa zakazano."
+    "nothingVisible": "Na vidljivim terenima nije ništa zakazano.",
+    "dayUnplaced": "__TODO__",
+    "dayUnplayed": "__TODO__",
+    "dayUnplacedSummary_one": "__TODO__",
+    "dayUnplacedSummary_few": "__TODO__",
+    "dayUnplacedSummary_other": "__TODO__",
+    "dayUnplayedSummary_one": "__TODO__",
+    "dayUnplayedSummary_few": "__TODO__",
+    "dayUnplayedSummary_other": "__TODO__",
+    "exitBulkMode": "__TODO__",
+    "listedTitle": "__TODO__",
+    "listedTip": "__TODO__",
+    "listedSummary_one": "__TODO__",
+    "listedSummary_few": "__TODO__",
+    "listedSummary_other": "__TODO__",
+    "listedKept_one": "__TODO__",
+    "listedKept_few": "__TODO__",
+    "listedKept_other": "__TODO__"
   },
   "gridActions": {
     "minWidth": "Min. širina",
@@ -5480,7 +5529,9 @@
     "availability": "Dostupnost",
     "plan": "Plan",
     "discardChanges": "Odbaciti nespremljene promjene?",
-    "discard": "Odbaci"
+    "discard": "Odbaci",
+    "queue": "__TODO__",
+    "queueTodayOnly": "__TODO__"
   },
   "linkedTournaments": {
     "intro": "Turniri koji dijele ovaj objekt. Povezivanje omogućuje da njihovi rasporedi uzimaju u obzir jedan drugoga na zajedničkim terenima.",
@@ -5493,7 +5544,8 @@
     "schedulePlan": "Plan rasporeda",
     "desktopNotifications": " Obavijesti na radnoj površini",
     "serverUrl": "URL poslužitelja",
-    "workOffline": " Rad izvan mreže"
+    "workOffline": " Rad izvan mreže",
+    "scheduleQueue": "__TODO__"
   },
   "venueDetail": {
     "noCourts": "Na ovoj lokaciji još nema terena.",
@@ -5523,7 +5575,8 @@
     "refreshBlocked": "Novije promjene mogu se učitati kada završi vaš nespremljeni unos ili promjena na čekanju. Učitavanje sada moglo bi ih odbaciti",
     "outOfDate": "Nije ažurno",
     "outOfDateSince": "Nije ažurno · ažurirano u {{time}}",
-    "outOfDateAction": "Ova kopija zaostaje za poslužiteljem. Kliknite za učitavanje najnovije verzije."
+    "outOfDateAction": "Ova kopija zaostaje za poslužiteljem. Kliknite za učitavanje najnovije verzije.",
+    "loadLatest": "__TODO__"
   },
   "mutationPrompts": {
     "modify": "Izmijeniti?",
@@ -5978,5 +6031,49 @@
   },
   "draw": {
     "deletedByAnother": "Ždrijeb koji ste pregledavali uklonio je drugi korisnik."
+  },
+  "queue": {
+    "columns": {
+      "waiting": "__TODO__",
+      "onCourt": "__TODO__",
+      "completed": "__TODO__"
+    },
+    "sorts": {
+      "court": "__TODO__",
+      "finishingNext": "__TODO__",
+      "finish": "__TODO__",
+      "competitiveness": "__TODO__"
+    },
+    "actions": {
+      "score": "__TODO__",
+      "call": "__TODO__",
+      "court": "__TODO__",
+      "uncall": "__TODO__",
+      "moveUp": "__TODO__",
+      "moveDown": "__TODO__"
+    },
+    "unassigned": "__TODO__",
+    "empty": "__TODO__",
+    "sort": "__TODO__",
+    "columnSwitch": "__TODO__",
+    "changed": "__TODO__",
+    "showPanel": "__TODO__",
+    "hidePanel": "__TODO__",
+    "forCourt": "__TODO__",
+    "pickCourt": "__TODO__",
+    "noCourt": "__TODO__",
+    "courtTaken": "__TODO__",
+    "finishing": "__TODO__",
+    "aboutMinutes": "__TODO__",
+    "stats": {
+      "title": "__TODO__",
+      "completed": "__TODO__",
+      "remaining": "__TODO__",
+      "onCourt": "__TODO__",
+      "liveScores": "__TODO__",
+      "ofLive": "__TODO__",
+      "averageMatch": "__TODO__",
+      "minutes": "__TODO__"
+    }
   }
 }

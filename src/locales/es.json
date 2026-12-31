@@ -1323,7 +1323,13 @@
         "planned": "Planificado",
         "match": "Partido",
         "status": "Llamada"
-      }
+      },
+      "noCallTimes_one": "__TODO__",
+      "noCallTimes_many": "__TODO__",
+      "noCallTimes_other": "__TODO__",
+      "uncalledCount_one": "__TODO__",
+      "uncalledCount_many": "__TODO__",
+      "uncalledCount_other": "__TODO__"
     },
     "showCourtsWithNew_one": "Mostrar la cancha con un partido nuevo",
     "showCourtsWithNew_many": "Mostrar las {{count}} canchas con partidos nuevos",
@@ -1334,7 +1340,7 @@
     "newOnHiddenCourts_one": "{{count}} partido agregado en una cancha oculta",
     "newOnHiddenCourts_many": "{{count}} partidos agregados en canchas ocultas",
     "newOnHiddenCourts_other": "{{count}} partidos agregados en canchas ocultas",
-    "revealHiddenOnNew": "Mostrar una cancha oculta cuando se le agregue un partido",
+    "revealHiddenOnNew": "__STALE__Mostrar una cancha oculta cuando se le agregue un partido",
     "sendMatchUp": "Enviar {{matchUp}} a la cancha",
     "courtQueue": "Cola",
     "noSendCourts": "No hay canchas disponibles",
@@ -1369,7 +1375,9 @@
       "outOfDate": "Es posible que los resultados en vivo no estén actualizados.",
       "lastUpdated": "Última actualización {{time}}.",
       "retry": "Reintentar"
-    }
+    },
+    "callBlockedNowOccupied": "__TODO__",
+    "revealHiddenOnNewHint": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Obscenidad Audible",
@@ -1420,7 +1428,10 @@
     "remove": "Quitar",
     "continueAndUnschedule": "Continuar y desprogramar",
     "noScore": "sin puntaje",
-    "returnToEvent": "Volver al evento"
+    "returnToEvent": "Volver al evento",
+    "decreaseValue": "__TODO__",
+    "increaseValue": "__TODO__",
+    "clearSearch": "__TODO__"
   },
   "modals": {
     "deleteEvents": {
@@ -2664,7 +2675,15 @@
     "importTeamSaveFailed": "Los individuales se guardaron, pero no se pudieron guardar los equipos. Repita la importación para terminar de crear los equipos.",
     "scheduleCleared_one": "{{count}} partido quitado",
     "scheduleCleared_many": "{{count}} partidos quitados",
-    "scheduleCleared_other": "{{count}} partidos quitados"
+    "scheduleCleared_other": "{{count}} partidos quitados",
+    "blocking": {
+      "clear": "__TODO__",
+      "correction": "__TODO__",
+      "feedEligibility": "__TODO__",
+      "other": "__TODO__",
+      "laterMatch": "__TODO__",
+      "show": "__TODO__"
+    }
   },
   "loginMenu": {
     "authorization": "Autorización",
@@ -3473,7 +3492,10 @@
     "embargoUnreadable": "No se pudo leer la hora del embargo en el reloj de la sede, así que no se fijó. Revise la fecha y la hora, y la zona horaria del torneo.",
     "dateEmbargoButton": "Definir una hora de publicación para {{date}}",
     "dateEmbargoTitle": "Hora de publicación para {{date}}",
-    "dateEmbargoPending": "Retenido hasta {{when}}"
+    "dateEmbargoPending": "Retenido hasta {{when}}",
+    "togglePublished": "__TODO__",
+    "toggleUnpublished": "__TODO__",
+    "openPublicPage": "__TODO__"
   },
   "cal": "Calendario",
   "tpl": "Plantillas",
@@ -4395,7 +4417,8 @@
       "anon": "ANÓN",
       "verified": "VERIFICADO",
       "nominated": "NOMINADO",
-      "scorekeeper": "ANOTADOR"
+      "scorekeeper": "ANOTADOR",
+      "provider": "__TODO__"
     },
     "reason": {
       "signInRequired": "Se requiere iniciar sesión para ser nominado",
@@ -4418,14 +4441,23 @@
       "crowdSessions_many": "{{count}} anotadores del público en este partido — haga clic para revisar",
       "crowdTrusted_one": "{{count}} anotador del público, promovido — su puntuación se muestra en vivo. Haga clic para revisar",
       "crowdTrusted_other": "{{count}} anotadores del público, uno promovido — su puntuación se muestra en vivo. Haga clic para revisar",
-      "crowdTrusted_many": "{{count}} anotadores del público, uno promovido — su puntuación se muestra en vivo. Haga clic para revisar"
+      "crowdTrusted_many": "{{count}} anotadores del público, uno promovido — su puntuación se muestra en vivo. Haga clic para revisar",
+      "lastReported": "__TODO__"
     },
     "accept": "Aceptar",
     "nominateScorekeeper": "Designar anotador",
     "removeScorekeeper": "Quitar el anotador designado",
     "approveScorekeeper": "Aprobar como anotador",
     "removeScorekeeperApproval": "Retirar la aprobación del anotador",
-    "live": "EN VIVO"
+    "live": "EN VIVO",
+    "autoPromote": "__TODO__",
+    "autoPromoteHint": "__TODO__",
+    "savingPolicy": "__TODO__",
+    "policySaved": "__TODO__",
+    "policyUnavailable": "__TODO__",
+    "retryPolicy": "__TODO__",
+    "earlier": "__TODO__",
+    "lastReported": "__TODO__"
   },
   "providerSetup": {
     "wizardTitle": "Configura tu proveedor",
@@ -4705,7 +4737,7 @@
       "courtUnassigned": "Cancha sin asignar",
       "present": "Entrada registrada",
       "noParticipants": "No hay participantes disponibles para registrar la entrada.",
-      "checkOutLocked": "No se puede registrar la salida una vez iniciado el juego o registrado un puntaje.",
+      "checkOutLocked": "__STALE__No se puede registrar la salida una vez iniciado el juego o registrado un puntaje.",
       "readOnly": "No se pueden hacer cambios de registro de entrada en este partido."
     }
   },
@@ -5444,7 +5476,24 @@
     "dayIncludingCompleted": "Borrar este día (incluidos los completados)",
     "allData": "Borrar todos los datos de programación",
     "nothingInScope": "No hay partidos que borrar en este ámbito.",
-    "nothingVisible": "No hay nada programado en las canchas visibles."
+    "nothingVisible": "No hay nada programado en las canchas visibles.",
+    "dayUnplaced": "__TODO__",
+    "dayUnplayed": "__TODO__",
+    "dayUnplacedSummary_one": "__TODO__",
+    "dayUnplacedSummary_many": "__TODO__",
+    "dayUnplacedSummary_other": "__TODO__",
+    "dayUnplayedSummary_one": "__TODO__",
+    "dayUnplayedSummary_many": "__TODO__",
+    "dayUnplayedSummary_other": "__TODO__",
+    "exitBulkMode": "__TODO__",
+    "listedTitle": "__TODO__",
+    "listedTip": "__TODO__",
+    "listedSummary_one": "__TODO__",
+    "listedSummary_many": "__TODO__",
+    "listedSummary_other": "__TODO__",
+    "listedKept_one": "__TODO__",
+    "listedKept_many": "__TODO__",
+    "listedKept_other": "__TODO__"
   },
   "gridActions": {
     "minWidth": "Ancho mín.",
@@ -5480,7 +5529,9 @@
     "availability": "Disponibilidad",
     "plan": "Plan",
     "discardChanges": "¿Descartar los cambios sin guardar?",
-    "discard": "Descartar"
+    "discard": "Descartar",
+    "queue": "__TODO__",
+    "queueTodayOnly": "__TODO__"
   },
   "linkedTournaments": {
     "intro": "Torneos que comparten esta instalación. Vincularlos permite que sus programaciones se tengan en cuenta mutuamente en las canchas compartidas.",
@@ -5493,7 +5544,8 @@
     "schedulePlan": "Plan de programación",
     "desktopNotifications": " Notificaciones de escritorio",
     "serverUrl": "URL del servidor",
-    "workOffline": " Trabajar sin conexión"
+    "workOffline": " Trabajar sin conexión",
+    "scheduleQueue": "__TODO__"
   },
   "venueDetail": {
     "noCourts": "Todavía no hay canchas en esta sede.",
@@ -5523,7 +5575,8 @@
     "refreshBlocked": "Los cambios más recientes se pueden cargar cuando termine su entrada sin guardar o su cambio pendiente. Cargarlos ahora podría descartarlo",
     "outOfDate": "Desactualizado",
     "outOfDateSince": "Desactualizado · actualizado {{time}}",
-    "outOfDateAction": "Esta copia va por detrás del servidor. Haga clic para cargar lo más reciente."
+    "outOfDateAction": "Esta copia va por detrás del servidor. Haga clic para cargar lo más reciente.",
+    "loadLatest": "__TODO__"
   },
   "mutationPrompts": {
     "modify": "¿Modificar?",
@@ -5978,5 +6031,49 @@
   },
   "draw": {
     "deletedByAnother": "El cuadro que estaba viendo fue eliminado por otro usuario."
+  },
+  "queue": {
+    "columns": {
+      "waiting": "__TODO__",
+      "onCourt": "__TODO__",
+      "completed": "__TODO__"
+    },
+    "sorts": {
+      "court": "__TODO__",
+      "finishingNext": "__TODO__",
+      "finish": "__TODO__",
+      "competitiveness": "__TODO__"
+    },
+    "actions": {
+      "score": "__TODO__",
+      "call": "__TODO__",
+      "court": "__TODO__",
+      "uncall": "__TODO__",
+      "moveUp": "__TODO__",
+      "moveDown": "__TODO__"
+    },
+    "unassigned": "__TODO__",
+    "empty": "__TODO__",
+    "sort": "__TODO__",
+    "columnSwitch": "__TODO__",
+    "changed": "__TODO__",
+    "showPanel": "__TODO__",
+    "hidePanel": "__TODO__",
+    "forCourt": "__TODO__",
+    "pickCourt": "__TODO__",
+    "noCourt": "__TODO__",
+    "courtTaken": "__TODO__",
+    "finishing": "__TODO__",
+    "aboutMinutes": "__TODO__",
+    "stats": {
+      "title": "__TODO__",
+      "completed": "__TODO__",
+      "remaining": "__TODO__",
+      "onCourt": "__TODO__",
+      "liveScores": "__TODO__",
+      "ofLive": "__TODO__",
+      "averageMatch": "__TODO__",
+      "minutes": "__TODO__"
+    }
   }
 }
