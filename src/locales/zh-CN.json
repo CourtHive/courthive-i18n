@@ -1469,7 +1469,11 @@
         "planned": "计划",
         "match": "比赛",
         "status": "叫场"
-      }
+      },
+      "noCallTimes_other": "已进行 {{count}} 场 · 未记录叫场时间",
+      "noCallTimes_one": "已进行 {{count}} 场 · 未记录叫场时间",
+      "uncalledCount_other": "{{count}} 场已进行但无叫场时间",
+      "uncalledCount_one": "{{count}} 场已进行但无叫场时间"
     },
     "showCourtsWithNew_other": "显示有新比赛的 {{count}} 个球场",
     "showCourtsWithNew_one": "显示有新比赛的球场",
@@ -1477,7 +1481,7 @@
     "newOnCourt_one": "+{{count}} 新",
     "newOnHiddenCourts_other": "{{count}} 场比赛被添加到隐藏的球场",
     "newOnHiddenCourts_one": "{{count}} 场比赛被添加到隐藏的球场",
-    "revealHiddenOnNew": "当有比赛添加到隐藏的球场时显示该球场",
+    "revealHiddenOnNew": "有新比赛时显示球场",
     "sendMatchUp": "将 {{matchUp}} 发送到球场",
     "courtQueue": "队列",
     "noSendCourts": "没有可用的球场",
@@ -1496,7 +1500,7 @@
       "tbd": "待定",
       "bye": "轮空",
       "winner": "胜者",
-      "byeReserved": "__TODO__"
+      "byeReserved": "轮空 — 球场已预留"
     },
     "previousCourt": "上一个球场",
     "nextCourt": "下一个球场",
@@ -1510,7 +1514,12 @@
       "outOfDate": "实时比分可能已过时。",
       "lastUpdated": "最后更新于 {{time}}。",
       "retry": "重试"
-    }
+    },
+    "layout": "布局",
+    "layoutCards": "卡片",
+    "layoutTiles": "平铺",
+    "callBlockedNowOccupied": "{{court}} 的“现在”栏位已有比赛。请在该比赛结束或取消叫场后再叫下一场。",
+    "revealHiddenOnNewHint": "当有比赛添加到隐藏的球场时显示该球场"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "言语猥亵",
@@ -1561,7 +1570,10 @@
     "remove": "移除",
     "continueAndUnschedule": "继续并取消排期",
     "noScore": "无比分",
-    "returnToEvent": "返回赛事"
+    "returnToEvent": "返回赛事",
+    "decreaseValue": "减少 {{label}}",
+    "increaseValue": "增加 {{label}}",
+    "clearSearch": "清除搜索"
   },
   "modals": {
     "deleteEvents": {
@@ -2786,7 +2798,15 @@
     "importIdentityCollision": "导入在第 {{row}} 行数据处停止，因为有多名选手可能匹配同一 ID。请检查标识列后重试。",
     "importTeamSaveFailed": "个人已保存，但队伍无法保存。请重新导入以完成队伍创建。",
     "scheduleCleared_other": "已清除 {{count}} 场比赛",
-    "scheduleCleared_one": "已清除 {{count}} 场比赛"
+    "scheduleCleared_one": "已清除 {{count}} 场比赛",
+    "blocking": {
+      "clear": "无法清除此结果：{{matchUp}} 依赖此结果。请先清除该比赛的结果。",
+      "correction": "无法更改此结果：{{matchUp}} 依赖此结果。请先清除该比赛的结果。",
+      "feedEligibility": "此更改会改变进入 {{matchUp}} 的选手，而该比赛已有结果。请先清除该比赛的结果。",
+      "other": "{{matchUp}} 依赖此结果。请先清除该比赛的结果。",
+      "laterMatch": "一场后续比赛",
+      "show": "查看比赛"
+    }
   },
   "loginMenu": {
     "authorization": "授权",
@@ -3586,7 +3606,10 @@
     "embargoUnreadable": "无法按场馆时钟读取禁令时间，因此未设置。请检查日期和时间，以及锦标赛的时区。",
     "dateEmbargoButton": "为 {{date}} 设置发布时间",
     "dateEmbargoTitle": "{{date}} 的发布时间",
-    "dateEmbargoPending": "暂不发布，直至 {{when}}"
+    "dateEmbargoPending": "暂不发布，直至 {{when}}",
+    "togglePublished": "{{name}}：已发布。取消发布",
+    "toggleUnpublished": "{{name}}：未发布。发布",
+    "openPublicPage": "打开 {{name}} 的公开页面"
   },
   "cal": "日历",
   "tpl": "模板",
@@ -4332,7 +4355,8 @@
       "anon": "匿名",
       "verified": "已验证",
       "nominated": "已提名",
-      "scorekeeper": "记分员"
+      "scorekeeper": "记分员",
+      "provider": "供应商数据"
     },
     "reason": {
       "signInRequired": "需要登录才能被提名",
@@ -4353,14 +4377,23 @@
       "crowdSessions_one": "本场比赛有 {{count}} 名众包记分员 — 点击查看",
       "crowdSessions_other": "本场比赛有 {{count}} 名众包记分员 — 点击查看",
       "crowdTrusted_one": "{{count}} 名众包记分员，已提升 — 其比分正在实时显示。点击查看",
-      "crowdTrusted_other": "{{count}} 名众包记分员，其中一名已提升 — 其比分正在实时显示。点击查看"
+      "crowdTrusted_other": "{{count}} 名众包记分员，其中一名已提升 — 其比分正在实时显示。点击查看",
+      "lastReported": "最后上报于 {{time}}（场馆时间）。非官方比分。"
     },
     "accept": "接受",
     "nominateScorekeeper": "提名记分员",
     "removeScorekeeper": "移除已提名的记分员",
     "approveScorekeeper": "批准为记分员",
     "removeScorekeeperApproval": "撤销记分员批准",
-    "live": "实时"
+    "live": "实时",
+    "autoPromote": "自动提升供应商数据源",
+    "autoPromoteHint": "将此锦标赛供应商的当前及新比分共享到实时显示屏。手动选择仍然有效。官方结果不受影响。",
+    "savingPolicy": "正在保存…",
+    "policySaved": "已为此锦标赛保存。",
+    "policyUnavailable": "无法确认此设置。请重新加载以检查。",
+    "retryPolicy": "重新加载设置",
+    "earlier": "更早",
+    "lastReported": "最后上报"
   },
   "providerSetup": {
     "wizardTitle": "设置您的服务商",
@@ -4468,7 +4501,8 @@
     "policies": "策略",
     "tournamentAccess": "锦标赛权限",
     "verifyEmail": "验证邮箱",
-    "resetPassword": "重置密码"
+    "resetPassword": "重置密码",
+    "publicTournaments": "公开锦标赛"
   },
   "hero": {
     "events_one": "{{count}} 项赛事",
@@ -4476,7 +4510,12 @@
     "entries_one": "{{count}} 项报名",
     "entries_other": "{{count}} 项报名",
     "venues_one": "{{count}} 个场馆",
-    "venues_other": "{{count}} 个场馆"
+    "venues_other": "{{count}} 个场馆",
+    "status": {
+      "upcoming": "即将开始",
+      "live": "进行中",
+      "finished": "已结束"
+    }
   },
   "venuePanel": {
     "title": "场馆与球场",
@@ -4632,7 +4671,7 @@
       "courtUnassigned": "未分配球场",
       "present": "已签到",
       "noParticipants": "没有可签到的参赛者。",
-      "checkOutLocked": "比赛开始或已记录比分后，无法取消签到。",
+      "checkOutLocked": "比赛已叫场、已开始或已记录比分后，无法取消签到。",
       "readOnly": "此比赛无法更改签到。"
     }
   },
@@ -5360,7 +5399,20 @@
     "dayIncludingCompleted": "清除这一天（含已完成）",
     "allData": "清除所有赛程数据",
     "nothingInScope": "此范围内没有可清除的比赛。",
-    "nothingVisible": "可见球场上没有任何安排。"
+    "nothingVisible": "可见球场上没有任何安排。",
+    "dayUnplaced": "清除这一天未分配球场的比赛",
+    "dayUnplayed": "清除这一天未开始的比赛",
+    "dayUnplacedSummary_other": "将把 {{count}} 场日期为 {{date}} 但未分配球场的比赛退回“未安排”。已在球场上、进行中或已完成的比赛不受影响。",
+    "dayUnplacedSummary_one": "将把 {{count}} 场日期为 {{date}} 但未分配球场的比赛退回“未安排”。已在球场上、进行中或已完成的比赛不受影响。",
+    "dayUnplayedSummary_other": "将清除 {{date}} 的 {{count}} 场未开始的比赛（无论是否已分配球场）。进行中或已完成的比赛将保留。",
+    "dayUnplayedSummary_one": "将清除 {{date}} 的 {{count}} 场未开始的比赛（无论是否已分配球场）。进行中或已完成的比赛将保留。",
+    "exitBulkMode": "退出批量模式以使用清除操作",
+    "listedTitle": "清除列出的比赛",
+    "listedTip": "将列出的未开始比赛退回“未安排”",
+    "listedSummary_other": "将把列出的 {{count}} 场日期为 {{date}} 的比赛退回“未安排”。",
+    "listedSummary_one": "将把列出的 {{count}} 场日期为 {{date}} 的比赛退回“未安排”。",
+    "listedKept_other": "列出的比赛中有 {{count}} 场正在进行或已完成，将保留其赛程安排。",
+    "listedKept_one": "列出的比赛中有 {{count}} 场正在进行或已完成，将保留其赛程安排。"
   },
   "gridActions": {
     "minWidth": "最小宽度",
@@ -5396,7 +5448,9 @@
     "availability": "可用性",
     "plan": "方案",
     "discardChanges": "放弃未保存的更改？",
-    "discard": "放弃"
+    "discard": "放弃",
+    "queue": "队列",
+    "queueTodayOnly": "队列仅显示今天"
   },
   "linkedTournaments": {
     "intro": "共用此场地设施的锦标赛。关联后，它们的赛程会在共用球场上相互考虑。",
@@ -5409,7 +5463,8 @@
     "schedulePlan": "赛程方案",
     "desktopNotifications": " 桌面通知",
     "serverUrl": "服务器地址",
-    "workOffline": " 离线工作"
+    "workOffline": " 离线工作",
+    "scheduleQueue": "赛程队列"
   },
   "venueDetail": {
     "noCourts": "该场馆尚无球场。",
@@ -5439,7 +5494,8 @@
     "refreshBlocked": "更新的更改可在你未保存的输入或待处理的更改完成后加载。现在加载可能会丢弃它",
     "outOfDate": "已过时",
     "outOfDateSince": "已过时 · 更新于 {{time}}",
-    "outOfDateAction": "此副本落后于服务器。点击加载最新版本。"
+    "outOfDateAction": "此副本落后于服务器。点击加载最新版本。",
+    "loadLatest": "从服务器加载最新更改"
   },
   "mutationPrompts": {
     "modify": "要修改吗？",
@@ -5890,5 +5946,61 @@
   },
   "draw": {
     "deletedByAnother": "您正在查看的签表已被其他用户移除。"
+  },
+  "publicTournaments": {
+    "heading": "公开锦标赛",
+    "openPublic": "打开公开网站",
+    "opensInNewTab": "在新标签页中打开",
+    "loading": "正在加载公开锦标赛…",
+    "inProgress": "今日进行中",
+    "upcoming": "未来 {{days}} 天内开始",
+    "noneInProgress": "今天没有进行中的已发布锦标赛。在 TMX 中发布锦标赛即可在此列出。",
+    "noneUpcoming": "未来 {{days}} 天内没有将开始的已发布锦标赛。",
+    "failed": "无法加载公开锦标赛。搜索服务可能不可用。",
+    "retry": "重试"
+  },
+  "queue": {
+    "columns": {
+      "waiting": "等待中",
+      "onCourt": "上场中",
+      "completed": "已完成"
+    },
+    "sorts": {
+      "court": "按球场",
+      "finishingNext": "即将结束",
+      "finish": "结束顺序",
+      "competitiveness": "胶着程度"
+    },
+    "actions": {
+      "score": "记分",
+      "call": "叫场",
+      "court": "球场",
+      "uncall": "取消叫场",
+      "moveUp": "上移",
+      "moveDown": "下移"
+    },
+    "unassigned": "未分配球场",
+    "empty": "暂无内容",
+    "sort": "排序",
+    "columnSwitch": "队列分栏",
+    "changed": "已更改",
+    "showPanel": "显示面板",
+    "hidePanel": "隐藏面板",
+    "forCourt": "目标：{{court}}",
+    "pickCourt": "哪个球场？",
+    "noCourt": "没有空闲球场",
+    "courtTaken": "{{court}} 已有已叫场或进行中的比赛。一个球场同一时间只能叫一场。",
+    "finishing": "即将结束",
+    "aboutMinutes": "约 {{minutes}} 分钟",
+    "stats": {
+      "title": "今日",
+      "completed": "已完成",
+      "remaining": "剩余",
+      "onCourt": "上场中",
+      "liveScores": "实时比分",
+      "ofLive": "{{covered}} / {{live}}",
+      "averageMatch": "平均比赛时长",
+      "minutes": "{{minutes}} 分钟"
+    }
   }
 }

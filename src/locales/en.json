@@ -1473,7 +1473,11 @@
         "planned": "Planned",
         "match": "Match",
         "status": "Call"
-      }
+      },
+      "noCallTimes_one": "{{count}} played · no call times recorded",
+      "noCallTimes_other": "{{count}} played · no call times recorded",
+      "uncalledCount_one": "{{count}} played without a call time",
+      "uncalledCount_other": "{{count}} played without a call time"
     },
     "showCourtsWithNew_one": "Show the court with a new match",
     "showCourtsWithNew_other": "Show the {{count}} courts with new matches",
@@ -1481,7 +1485,7 @@
     "newOnCourt_other": "+{{count}} new",
     "newOnHiddenCourts_one": "{{count}} match added on a hidden court",
     "newOnHiddenCourts_other": "{{count}} matches added on hidden courts",
-    "revealHiddenOnNew": "Show a hidden court when a match is added to it",
+    "revealHiddenOnNew": "Show court on new match",
     "sendMatchUp": "Send {{matchUp}} to court",
     "courtQueue": "Queue",
     "noSendCourts": "No courts available",
@@ -1514,7 +1518,12 @@
       "outOfDate": "Live scores may be out of date.",
       "lastUpdated": "Last updated {{time}}.",
       "retry": "Retry"
-    }
+    },
+    "layout": "Layout",
+    "layoutCards": "Cards",
+    "layoutTiles": "Tiles",
+    "callBlockedNowOccupied": "{{court}} has a match in its Now slot. Call the next one once that match is finished or uncalled.",
+    "revealHiddenOnNewHint": "Show a hidden court when a match is added to it"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Audible Obscenity",
@@ -1565,7 +1574,10 @@
     "remove": "Remove",
     "continueAndUnschedule": "Continue & unschedule",
     "noScore": "no score",
-    "returnToEvent": "Return to event"
+    "returnToEvent": "Return to event",
+    "decreaseValue": "Decrease {{label}}",
+    "increaseValue": "Increase {{label}}",
+    "clearSearch": "Clear search"
   },
   "modals": {
     "deleteEvents": {
@@ -2790,7 +2802,15 @@
     "importIdentityCollision": "Import stopped at data row {{row}} because more than one player could match the same ID. Check the identifier column and retry.",
     "importTeamSaveFailed": "The individuals are saved, but the teams could not be saved. Retry the import to finish creating the teams.",
     "scheduleCleared_one": "Cleared {{count}} matchUp",
-    "scheduleCleared_other": "Cleared {{count}} matchUps"
+    "scheduleCleared_other": "Cleared {{count}} matchUps",
+    "blocking": {
+      "clear": "This result can't be cleared: {{matchUp}} depends on it. Clear that match first.",
+      "correction": "This result can't be changed: {{matchUp}} depends on it. Clear that match first.",
+      "feedEligibility": "This change would alter who was fed into {{matchUp}}, which already has a result. Clear that match first.",
+      "other": "{{matchUp}} depends on this result. Clear that match first.",
+      "laterMatch": "a later match",
+      "show": "Show match"
+    }
   },
   "loginMenu": {
     "authorization": "Authorization",
@@ -3590,7 +3610,10 @@
     "embargoUnreadable": "The embargo time could not be read on the venue’s clock, so it was not set. Check the date and time, and the tournament’s time zone.",
     "dateEmbargoButton": "Set a release time for {{date}}",
     "dateEmbargoTitle": "Release time for {{date}}",
-    "dateEmbargoPending": "Withheld until {{when}}"
+    "dateEmbargoPending": "Withheld until {{when}}",
+    "togglePublished": "{{name}}: published. Unpublish",
+    "toggleUnpublished": "{{name}}: not published. Publish",
+    "openPublicPage": "Open the public page for {{name}}"
   },
   "formatWizard": {
     "title": "Format Wizard",
@@ -4332,7 +4355,8 @@
       "anon": "ANON",
       "verified": "VERIFIED",
       "nominated": "NOMINATED",
-      "scorekeeper": "SCOREKEEPER"
+      "scorekeeper": "SCOREKEEPER",
+      "provider": "PROVIDER FEED"
     },
     "reason": {
       "signInRequired": "Sign-in required to be nominated",
@@ -4353,14 +4377,23 @@
       "crowdSessions_one": "{{count}} crowd scorer on this match — click to review",
       "crowdSessions_other": "{{count}} crowd scorers on this match — click to review",
       "crowdTrusted_one": "{{count}} crowd scorer, promoted — their score is shown live. Click to review",
-      "crowdTrusted_other": "{{count}} crowd scorers, one promoted — its score is shown live. Click to review"
+      "crowdTrusted_other": "{{count}} crowd scorers, one promoted — its score is shown live. Click to review",
+      "lastReported": "Last reported at {{time}} (venue time). Unofficial score."
     },
     "accept": "Accept",
     "nominateScorekeeper": "Nominate scorekeeper",
     "removeScorekeeper": "Remove nominated scorekeeper",
     "approveScorekeeper": "Approve as scorekeeper",
     "removeScorekeeperApproval": "Remove scorekeeper approval",
-    "live": "LIVE"
+    "live": "LIVE",
+    "autoPromote": "Auto-promote provider feeds",
+    "autoPromoteHint": "Share current and new scores from this tournament’s provider with live displays. Manual choices stay in effect. Official results are unchanged.",
+    "savingPolicy": "Saving…",
+    "policySaved": "Saved for this tournament.",
+    "policyUnavailable": "Couldn’t confirm this setting. Reload it to check.",
+    "retryPolicy": "Reload setting",
+    "earlier": "Earlier",
+    "lastReported": "Last reported"
   },
   "providerSetup": {
     "wizardTitle": "Set up your provider",
@@ -4468,7 +4501,8 @@
     "policies": "Policies",
     "tournamentAccess": "Tournament Access",
     "verifyEmail": "Verify Email",
-    "resetPassword": "Reset Password"
+    "resetPassword": "Reset Password",
+    "publicTournaments": "Public tournaments"
   },
   "hero": {
     "events_one": "{{count}} event",
@@ -4476,7 +4510,12 @@
     "entries_one": "{{count}} entry",
     "entries_other": "{{count}} entries",
     "venues_one": "{{count}} venue",
-    "venues_other": "{{count}} venues"
+    "venues_other": "{{count}} venues",
+    "status": {
+      "upcoming": "Upcoming",
+      "live": "In progress",
+      "finished": "Finished"
+    }
   },
   "venuePanel": {
     "title": "Venue & Courts",
@@ -4632,7 +4671,7 @@
       "courtUnassigned": "Court unassigned",
       "present": "Checked in",
       "noParticipants": "There are no participants available for check-in.",
-      "checkOutLocked": "Check-out is unavailable once play has started or a score has been recorded.",
+      "checkOutLocked": "Check-out is unavailable once the match has been called, has started or has a score.",
       "readOnly": "Check-in changes are unavailable for this match."
     }
   },
@@ -5360,7 +5399,20 @@
     "dayIncludingCompleted": "Clear this day (including completed)",
     "allData": "Clear all schedule data",
     "nothingInScope": "No matchUps to clear in this scope.",
-    "nothingVisible": "Nothing scheduled on visible courts."
+    "nothingVisible": "Nothing scheduled on visible courts.",
+    "dayUnplaced": "Clear this day's unplaced",
+    "dayUnplayed": "Clear this day's unplayed",
+    "dayUnplacedSummary_one": "Will return {{count}} matchUp dated {{date}} but not placed on a court to Unscheduled. MatchUps on courts, under way or completed are not changed.",
+    "dayUnplacedSummary_other": "Will return {{count}} matchUps dated {{date}} but not placed on a court to Unscheduled. MatchUps on courts, under way or completed are not changed.",
+    "dayUnplayedSummary_one": "Will clear {{count}} matchUp on {{date}} that has not started, placed on a court or not. MatchUps under way or completed are preserved.",
+    "dayUnplayedSummary_other": "Will clear {{count}} matchUps on {{date}} that have not started, placed on a court or not. MatchUps under way or completed are preserved.",
+    "exitBulkMode": "Exit bulk mode to use Clear actions",
+    "listedTitle": "Clear the listed matchUps",
+    "listedTip": "Return the listed matchUps that have not started to Unscheduled",
+    "listedSummary_one": "Will return {{count}} listed matchUp dated {{date}} to Unscheduled.",
+    "listedSummary_other": "Will return {{count}} listed matchUps dated {{date}} to Unscheduled.",
+    "listedKept_one": "{{count}} listed matchUp is under way or completed and keeps its schedule.",
+    "listedKept_other": "{{count}} listed matchUps are under way or completed and keep their schedule."
   },
   "gridActions": {
     "minWidth": "Min Width",
@@ -5396,7 +5448,9 @@
     "availability": "Availability",
     "plan": "Plan",
     "discardChanges": "Discard unsaved changes?",
-    "discard": "Discard"
+    "discard": "Discard",
+    "queue": "Queue",
+    "queueTodayOnly": "The Queue shows today only"
   },
   "linkedTournaments": {
     "intro": "Tournaments sharing this facility. Linking lets their schedules account for each other on shared courts.",
@@ -5409,7 +5463,8 @@
     "schedulePlan": "Schedule Plan",
     "desktopNotifications": " Desktop Notifications",
     "serverUrl": "Server URL",
-    "workOffline": " Work Offline"
+    "workOffline": " Work Offline",
+    "scheduleQueue": "Schedule Queue"
   },
   "venueDetail": {
     "noCourts": "No courts at this venue yet.",
@@ -5439,7 +5494,8 @@
     "refreshBlocked": "Newer changes can load once your unsaved entry or pending change finishes. Loading them now could discard it",
     "outOfDate": "Out of date",
     "outOfDateSince": "Out of date · updated {{time}}",
-    "outOfDateAction": "This copy is behind the server. Click to load the latest."
+    "outOfDateAction": "This copy is behind the server. Click to load the latest.",
+    "loadLatest": "Load the latest changes from the server"
   },
   "mutationPrompts": {
     "modify": "Modify?",
@@ -5890,5 +5946,61 @@
   },
   "draw": {
     "deletedByAnother": "The draw you were viewing was removed by another user."
+  },
+  "publicTournaments": {
+    "heading": "Public tournaments",
+    "openPublic": "Open the public site",
+    "opensInNewTab": "Opens in a new tab",
+    "loading": "Loading public tournaments…",
+    "inProgress": "In progress today",
+    "upcoming": "Starting in the next {{days}} days",
+    "noneInProgress": "No published tournament is in progress today. Publish one in TMX to list it here.",
+    "noneUpcoming": "No published tournament starts in the next {{days}} days.",
+    "failed": "Could not load public tournaments. The search service may be unavailable.",
+    "retry": "Retry"
+  },
+  "queue": {
+    "columns": {
+      "waiting": "Waiting",
+      "onCourt": "On court",
+      "completed": "Completed"
+    },
+    "sorts": {
+      "court": "By court",
+      "finishingNext": "Finishing next",
+      "finish": "Order of finish",
+      "competitiveness": "Competitiveness"
+    },
+    "actions": {
+      "score": "Score",
+      "call": "Call",
+      "court": "Court",
+      "uncall": "Uncall",
+      "moveUp": "Move up",
+      "moveDown": "Move down"
+    },
+    "unassigned": "No court",
+    "empty": "Nothing here",
+    "sort": "Sort",
+    "columnSwitch": "Queue columns",
+    "changed": "changed",
+    "showPanel": "Show panel",
+    "hidePanel": "Hide panel",
+    "forCourt": "For {{court}}",
+    "pickCourt": "Which court?",
+    "noCourt": "No court is free",
+    "courtTaken": "{{court}} already has a match called or in play. A court takes one call at a time.",
+    "finishing": "Finishing",
+    "aboutMinutes": "About {{minutes}} min",
+    "stats": {
+      "title": "Today",
+      "completed": "Completed",
+      "remaining": "Remaining",
+      "onCourt": "On court",
+      "liveScores": "Live scores",
+      "ofLive": "{{covered}} of {{live}}",
+      "averageMatch": "Average match",
+      "minutes": "{{minutes}} min"
+    }
   }
 }

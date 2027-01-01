@@ -1525,7 +1525,15 @@
         "planned": "Plánováno",
         "match": "Zápas",
         "status": "Vyvolání"
-      }
+      },
+      "noCallTimes_one": "{{count}} odehrán · bez zaznamenaných časů vyvolání",
+      "noCallTimes_few": "{{count}} odehrány · bez zaznamenaných časů vyvolání",
+      "noCallTimes_many": "{{count}} odehráno · bez zaznamenaných časů vyvolání",
+      "noCallTimes_other": "{{count}} odehráno · bez zaznamenaných časů vyvolání",
+      "uncalledCount_one": "{{count}} odehrán bez času vyvolání",
+      "uncalledCount_few": "{{count}} odehrány bez času vyvolání",
+      "uncalledCount_many": "{{count}} odehráno bez času vyvolání",
+      "uncalledCount_other": "{{count}} odehráno bez času vyvolání"
     },
     "showCourtsWithNew_one": "Zobrazit kurt s novým zápasem",
     "showCourtsWithNew_few": "Zobrazit {{count}} kurty s novými zápasy",
@@ -1539,7 +1547,7 @@
     "newOnHiddenCourts_few": "{{count}} zápasy přidány na skryté kurty",
     "newOnHiddenCourts_many": "{{count}} zápasu přidáno na skryté kurty",
     "newOnHiddenCourts_other": "{{count}} zápasů přidáno na skryté kurty",
-    "revealHiddenOnNew": "Zobrazit skrytý kurt, když na něj přibude zápas",
+    "revealHiddenOnNew": "Zobrazit kurt při novém zápasu",
     "sendMatchUp": "Poslat {{matchUp}} na kurt",
     "courtQueue": "Fronta",
     "noSendCourts": "Žádné dostupné kurty",
@@ -1558,7 +1566,7 @@
       "tbd": "Upřesní se",
       "bye": "BYE",
       "winner": "vítěz",
-      "byeReserved": "__TODO__"
+      "byeReserved": "BYE — kurt rezervován"
     },
     "previousCourt": "Předchozí kurt",
     "nextCourt": "Další kurt",
@@ -1576,7 +1584,12 @@
       "outOfDate": "Živé výsledky nemusí být aktuální.",
       "lastUpdated": "Naposledy aktualizováno {{time}}.",
       "retry": "Zkusit znovu"
-    }
+    },
+    "layout": "Rozvržení",
+    "layoutCards": "Karty",
+    "layoutTiles": "Dlaždice",
+    "callBlockedNowOccupied": "{{court}} má ve slotu Nyní zápas. Další vyvolejte, až tento zápas skončí nebo bude jeho vyvolání zrušeno.",
+    "revealHiddenOnNewHint": "Zobrazit skrytý kurt, když na něj přibude zápas"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Slyšitelná obscenita",
@@ -1627,7 +1640,10 @@
     "remove": "Odebrat",
     "continueAndUnschedule": "Pokračovat a zrušit naplánování",
     "noScore": "bez skóre",
-    "returnToEvent": "Zpět na soutěž"
+    "returnToEvent": "Zpět na soutěž",
+    "decreaseValue": "Snížit {{label}}",
+    "increaseValue": "Zvýšit {{label}}",
+    "clearSearch": "Vymazat hledání"
   },
   "modals": {
     "deleteEvents": {
@@ -2890,7 +2906,15 @@
     "scheduleCleared_one": "Odebrán {{count}} zápas",
     "scheduleCleared_few": "Odebrány {{count}} zápasy",
     "scheduleCleared_many": "Odebráno {{count}} zápasu",
-    "scheduleCleared_other": "Odebráno {{count}} zápasů"
+    "scheduleCleared_other": "Odebráno {{count}} zápasů",
+    "blocking": {
+      "clear": "Tento výsledek nelze vymazat: závisí na něm {{matchUp}}. Nejprve vymažte ten zápas.",
+      "correction": "Tento výsledek nelze změnit: závisí na něm {{matchUp}}. Nejprve vymažte ten zápas.",
+      "feedEligibility": "Tato změna by ovlivnila, kdo byl zařazen do zápasu, který už má výsledek: {{matchUp}}. Nejprve vymažte ten zápas.",
+      "other": "Na tomto výsledku závisí {{matchUp}}. Nejprve vymažte ten zápas.",
+      "laterMatch": "pozdější zápas",
+      "show": "Zobrazit zápas"
+    }
   },
   "loginMenu": {
     "authorization": "Autorizace",
@@ -3708,7 +3732,10 @@
     "embargoUnreadable": "Čas embarga nešlo přečíst podle hodin místa konání, a proto nebyl nastaven. Zkontrolujte datum a čas a časové pásmo turnaje.",
     "dateEmbargoButton": "Nastavit čas zveřejnění pro {{date}}",
     "dateEmbargoTitle": "Čas zveřejnění pro {{date}}",
-    "dateEmbargoPending": "Zadrženo do {{when}}"
+    "dateEmbargoPending": "Zadrženo do {{when}}",
+    "togglePublished": "{{name}}: publikováno. Zrušit publikování",
+    "toggleUnpublished": "{{name}}: nepublikováno. Publikovat",
+    "openPublicPage": "Otevřít veřejnou stránku: {{name}}"
   },
   "formatWizard": {
     "title": "Průvodce formátem",
@@ -4458,7 +4485,8 @@
       "anon": "ANON",
       "verified": "OVĚŘENO",
       "nominated": "NOMINOVÁN",
-      "scorekeeper": "ZAPISOVATEL"
+      "scorekeeper": "ZAPISOVATEL",
+      "provider": "ZDROJ POSKYTOVATELE"
     },
     "reason": {
       "signInRequired": "Pro nominaci je nutné přihlášení",
@@ -4483,14 +4511,23 @@
       "crowdTrusted_one": "{{count}} zapisovatel z davu, povýšený — jeho skóre se zobrazuje živě. Kliknutím zkontrolujte",
       "crowdTrusted_other": "Zapisovatelé z davu: {{count}}, jeden povýšený — jeho skóre se zobrazuje živě. Kliknutím zkontrolujte",
       "crowdTrusted_few": "Zapisovatelé z davu: {{count}}, jeden povýšený — jeho skóre se zobrazuje živě. Kliknutím zkontrolujte",
-      "crowdTrusted_many": "Zapisovatelé z davu: {{count}}, jeden povýšený — jeho skóre se zobrazuje živě. Kliknutím zkontrolujte"
+      "crowdTrusted_many": "Zapisovatelé z davu: {{count}}, jeden povýšený — jeho skóre se zobrazuje živě. Kliknutím zkontrolujte",
+      "lastReported": "Naposledy nahlášeno v {{time}} (čas v místě konání). Neoficiální skóre."
     },
     "accept": "Přijmout",
     "nominateScorekeeper": "Určit zapisovatele",
     "removeScorekeeper": "Odebrat určeného zapisovatele",
     "approveScorekeeper": "Schválit jako zapisovatele",
     "removeScorekeeperApproval": "Odebrat schválení zapisovatele",
-    "live": "ŽIVĚ"
+    "live": "ŽIVĚ",
+    "autoPromote": "Automaticky povyšovat zdroje poskytovatele",
+    "autoPromoteHint": "Sdílet aktuální i nová skóre od poskytovatele tohoto turnaje se živými obrazovkami. Ruční volby zůstávají v platnosti. Oficiální výsledky se nemění.",
+    "savingPolicy": "Ukládání…",
+    "policySaved": "Uloženo pro tento turnaj.",
+    "policyUnavailable": "Toto nastavení se nepodařilo ověřit. Pro kontrolu ho načtěte znovu.",
+    "retryPolicy": "Znovu načíst nastavení",
+    "earlier": "Dříve",
+    "lastReported": "Naposledy nahlášeno"
   },
   "providerSetup": {
     "wizardTitle": "Nastavte svého poskytovatele",
@@ -4598,7 +4635,8 @@
     "policies": "Zásady",
     "tournamentAccess": "Přístup k turnaji",
     "verifyEmail": "Ověřit e-mail",
-    "resetPassword": "Obnovit heslo"
+    "resetPassword": "Obnovit heslo",
+    "publicTournaments": "Veřejné turnaje"
   },
   "hero": {
     "events_one": "{{count}} soutěž",
@@ -4612,7 +4650,12 @@
     "venues_one": "{{count}} místo konání",
     "venues_other": "{{count}} míst konání",
     "venues_few": "{{count}} místa konání",
-    "venues_many": "{{count}} místa konání"
+    "venues_many": "{{count}} místa konání",
+    "status": {
+      "upcoming": "Nadcházející",
+      "live": "Probíhá",
+      "finished": "Dokončeno"
+    }
   },
   "venuePanel": {
     "title": "Místo konání a kurty",
@@ -4778,7 +4821,7 @@
       "courtUnassigned": "Kurt nepřiřazen",
       "present": "Prezentován",
       "noParticipants": "Nejsou k dispozici žádní účastníci k prezenci.",
-      "checkOutLocked": "Zrušení prezence není možné, jakmile hra začala nebo bylo zaznamenáno skóre.",
+      "checkOutLocked": "Zrušení prezence není možné, jakmile byl zápas vyvolán, začal nebo bylo zaznamenáno skóre.",
       "readOnly": "Změny prezence nejsou u tohoto zápasu k dispozici."
     }
   },
@@ -5528,7 +5571,28 @@
     "dayIncludingCompleted": "Vymazat tento den (včetně dokončených)",
     "allData": "Vymazat všechna data rozpisu",
     "nothingInScope": "V tomto rozsahu není co vymazat.",
-    "nothingVisible": "Na viditelných kurtech není nic naplánováno."
+    "nothingVisible": "Na viditelných kurtech není nic naplánováno.",
+    "dayUnplaced": "Vymazat neumístěné zápasy tohoto dne",
+    "dayUnplayed": "Vymazat neodehrané zápasy tohoto dne",
+    "dayUnplacedSummary_one": "Vrátí do seznamu Nenaplánováno {{count}} zápas s datem {{date}} bez přiděleného kurtu. Zápasy na kurtech, probíhající nebo dokončené se nemění.",
+    "dayUnplacedSummary_few": "Vrátí do seznamu Nenaplánováno {{count}} zápasy s datem {{date}} bez přiděleného kurtu. Zápasy na kurtech, probíhající nebo dokončené se nemění.",
+    "dayUnplacedSummary_many": "Vrátí do seznamu Nenaplánováno {{count}} zápasu s datem {{date}} bez přiděleného kurtu. Zápasy na kurtech, probíhající nebo dokončené se nemění.",
+    "dayUnplacedSummary_other": "Vrátí do seznamu Nenaplánováno {{count}} zápasů s datem {{date}} bez přiděleného kurtu. Zápasy na kurtech, probíhající nebo dokončené se nemění.",
+    "dayUnplayedSummary_one": "Vymaže {{count}} nezahájený zápas s datem {{date}}, s kurtem i bez něj. Probíhající a dokončené zápasy zůstanou zachovány.",
+    "dayUnplayedSummary_few": "Vymaže {{count}} nezahájené zápasy s datem {{date}}, s kurtem i bez něj. Probíhající a dokončené zápasy zůstanou zachovány.",
+    "dayUnplayedSummary_many": "Vymaže {{count}} nezahájeného zápasu s datem {{date}}, s kurtem i bez něj. Probíhající a dokončené zápasy zůstanou zachovány.",
+    "dayUnplayedSummary_other": "Vymaže {{count}} nezahájených zápasů s datem {{date}}, s kurtem i bez něj. Probíhající a dokončené zápasy zůstanou zachovány.",
+    "exitBulkMode": "Pro použití akcí Vymazat ukončete hromadný režim",
+    "listedTitle": "Vymazat uvedené zápasy",
+    "listedTip": "Vrátit uvedené nezahájené zápasy do seznamu Nenaplánováno",
+    "listedSummary_one": "Vrátí do seznamu Nenaplánováno {{count}} uvedený zápas s datem {{date}}.",
+    "listedSummary_few": "Vrátí do seznamu Nenaplánováno {{count}} uvedené zápasy s datem {{date}}.",
+    "listedSummary_many": "Vrátí do seznamu Nenaplánováno {{count}} uvedeného zápasu s datem {{date}}.",
+    "listedSummary_other": "Vrátí do seznamu Nenaplánováno {{count}} uvedených zápasů s datem {{date}}.",
+    "listedKept_one": "{{count}} uvedený zápas probíhá nebo je dokončen a zůstává naplánován.",
+    "listedKept_few": "{{count}} uvedené zápasy probíhají nebo jsou dokončeny a zůstávají naplánovány.",
+    "listedKept_many": "{{count}} uvedeného zápasu probíhá nebo je dokončeno a zůstává naplánováno.",
+    "listedKept_other": "{{count}} uvedených zápasů probíhá nebo je dokončeno a zůstává naplánováno."
   },
   "gridActions": {
     "minWidth": "Min. šířka",
@@ -5564,7 +5628,9 @@
     "availability": "Dostupnost",
     "plan": "Plán",
     "discardChanges": "Zahodit neuložené změny?",
-    "discard": "Zahodit"
+    "discard": "Zahodit",
+    "queue": "Fronta",
+    "queueTodayOnly": "Fronta zobrazuje pouze dnešek"
   },
   "linkedTournaments": {
     "intro": "Turnaje sdílející toto zařízení. Propojení umožní, aby jejich rozpisy braly ohled jeden na druhý na sdílených kurtech.",
@@ -5577,7 +5643,8 @@
     "schedulePlan": "Plán rozpisu",
     "desktopNotifications": " Oznámení na ploše",
     "serverUrl": "URL serveru",
-    "workOffline": " Pracovat offline"
+    "workOffline": " Pracovat offline",
+    "scheduleQueue": "Fronta rozpisu"
   },
   "venueDetail": {
     "noCourts": "Na tomto místě konání zatím nejsou žádné kurty.",
@@ -5607,7 +5674,8 @@
     "refreshBlocked": "Novější změny lze načíst, jakmile se dokončí vaše neuložené zadání nebo čekající změna. Jejich načtením nyní byste ho mohli ztratit",
     "outOfDate": "Neaktuální",
     "outOfDateSince": "Neaktuální · aktualizováno {{time}}",
-    "outOfDateAction": "Tato kopie zaostává za serverem. Klikněte pro načtení nejnovější verze."
+    "outOfDateAction": "Tato kopie zaostává za serverem. Klikněte pro načtení nejnovější verze.",
+    "loadLatest": "Načíst nejnovější změny ze serveru"
   },
   "mutationPrompts": {
     "modify": "Upravit?",
@@ -6066,5 +6134,61 @@
   },
   "draw": {
     "deletedByAnother": "Pavouka, kterého jste prohlíželi, odstranil jiný uživatel."
+  },
+  "publicTournaments": {
+    "heading": "Veřejné turnaje",
+    "openPublic": "Otevřít veřejný web",
+    "opensInNewTab": "Otevře se na nové kartě",
+    "loading": "Načítání veřejných turnajů…",
+    "inProgress": "Probíhající dnes",
+    "upcoming": "Začínající v příštích {{days}} dnech",
+    "noneInProgress": "Dnes neprobíhá žádný publikovaný turnaj. Publikujte nějaký v TMX, aby se zde zobrazil.",
+    "noneUpcoming": "V příštích {{days}} dnech nezačíná žádný publikovaný turnaj.",
+    "failed": "Veřejné turnaje se nepodařilo načíst. Vyhledávací služba může být nedostupná.",
+    "retry": "Zkusit znovu"
+  },
+  "queue": {
+    "columns": {
+      "waiting": "Čekající",
+      "onCourt": "Na kurtě",
+      "completed": "Dokončené"
+    },
+    "sorts": {
+      "court": "Podle kurtu",
+      "finishingNext": "Nejdříve končící",
+      "finish": "Pořadí dokončení",
+      "competitiveness": "Vyrovnanost"
+    },
+    "actions": {
+      "score": "Skóre",
+      "call": "Vyvolat",
+      "court": "Kurt",
+      "uncall": "Zrušit vyvolání",
+      "moveUp": "Posunout nahoru",
+      "moveDown": "Posunout dolů"
+    },
+    "unassigned": "Bez kurtu",
+    "empty": "Nic tu není",
+    "sort": "Řazení",
+    "columnSwitch": "Sloupce fronty",
+    "changed": "změněno",
+    "showPanel": "Zobrazit panel",
+    "hidePanel": "Skrýt panel",
+    "forCourt": "Pro {{court}}",
+    "pickCourt": "Který kurt?",
+    "noCourt": "Žádný kurt není volný",
+    "courtTaken": "{{court}} už má vyvolaný nebo probíhající zápas. Na kurt lze vyvolat vždy jen jeden zápas.",
+    "finishing": "Končí",
+    "aboutMinutes": "Asi {{minutes}} min",
+    "stats": {
+      "title": "Dnes",
+      "completed": "Dokončeno",
+      "remaining": "Zbývá",
+      "onCourt": "Na kurtě",
+      "liveScores": "Živé skóre",
+      "ofLive": "{{covered}} z {{live}}",
+      "averageMatch": "Průměrný zápas",
+      "minutes": "{{minutes}} min"
+    }
   }
 }

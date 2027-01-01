@@ -1323,7 +1323,13 @@
         "planned": "Planificado",
         "match": "Partido",
         "status": "Llamada"
-      }
+      },
+      "noCallTimes_one": "{{count}} jugado · sin horas de llamada registradas",
+      "noCallTimes_many": "{{count}} jugados · sin horas de llamada registradas",
+      "noCallTimes_other": "{{count}} jugados · sin horas de llamada registradas",
+      "uncalledCount_one": "{{count}} jugado sin hora de llamada",
+      "uncalledCount_many": "{{count}} jugados sin hora de llamada",
+      "uncalledCount_other": "{{count}} jugados sin hora de llamada"
     },
     "showCourtsWithNew_one": "Mostrar la cancha con un partido nuevo",
     "showCourtsWithNew_many": "Mostrar las {{count}} canchas con partidos nuevos",
@@ -1334,7 +1340,7 @@
     "newOnHiddenCourts_one": "{{count}} partido agregado en una cancha oculta",
     "newOnHiddenCourts_many": "{{count}} partidos agregados en canchas ocultas",
     "newOnHiddenCourts_other": "{{count}} partidos agregados en canchas ocultas",
-    "revealHiddenOnNew": "Mostrar una cancha oculta cuando se le agregue un partido",
+    "revealHiddenOnNew": "Mostrar cancha con partido nuevo",
     "sendMatchUp": "Enviar {{matchUp}} a la cancha",
     "courtQueue": "Cola",
     "noSendCourts": "No hay canchas disponibles",
@@ -1353,7 +1359,7 @@
       "tbd": "Por definir",
       "bye": "BYE",
       "winner": "ganador",
-      "byeReserved": "__TODO__"
+      "byeReserved": "BYE — Cancha reservada"
     },
     "previousCourt": "Cancha anterior",
     "nextCourt": "Cancha siguiente",
@@ -1369,7 +1375,12 @@
       "outOfDate": "Es posible que los resultados en vivo no estén actualizados.",
       "lastUpdated": "Última actualización {{time}}.",
       "retry": "Reintentar"
-    }
+    },
+    "layout": "Diseño",
+    "layoutCards": "Tarjetas",
+    "layoutTiles": "Mosaicos",
+    "callBlockedNowOccupied": "{{court}} tiene un partido en su casilla Ahora. Llame al siguiente cuando ese partido haya terminado o se haya anulado su llamada.",
+    "revealHiddenOnNewHint": "Mostrar una cancha oculta cuando se le agregue un partido"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Obscenidad Audible",
@@ -1420,7 +1431,10 @@
     "remove": "Quitar",
     "continueAndUnschedule": "Continuar y desprogramar",
     "noScore": "sin puntaje",
-    "returnToEvent": "Volver al evento"
+    "returnToEvent": "Volver al evento",
+    "decreaseValue": "Disminuir {{label}}",
+    "increaseValue": "Aumentar {{label}}",
+    "clearSearch": "Borrar búsqueda"
   },
   "modals": {
     "deleteEvents": {
@@ -2664,7 +2678,15 @@
     "importTeamSaveFailed": "Los individuales se guardaron, pero no se pudieron guardar los equipos. Repita la importación para terminar de crear los equipos.",
     "scheduleCleared_one": "{{count}} partido quitado",
     "scheduleCleared_many": "{{count}} partidos quitados",
-    "scheduleCleared_other": "{{count}} partidos quitados"
+    "scheduleCleared_other": "{{count}} partidos quitados",
+    "blocking": {
+      "clear": "Este resultado no se puede borrar: {{matchUp}} depende de él. Borre primero el resultado de ese partido.",
+      "correction": "Este resultado no se puede cambiar: {{matchUp}} depende de él. Borre primero el resultado de ese partido.",
+      "feedEligibility": "Este cambio alteraría quién se incorporó a {{matchUp}}, que ya tiene un resultado. Borre primero el resultado de ese partido.",
+      "other": "{{matchUp}} depende de este resultado. Borre primero el resultado de ese partido.",
+      "laterMatch": "un partido posterior",
+      "show": "Mostrar partido"
+    }
   },
   "loginMenu": {
     "authorization": "Autorización",
@@ -3473,7 +3495,10 @@
     "embargoUnreadable": "No se pudo leer la hora del embargo en el reloj de la sede, así que no se fijó. Revise la fecha y la hora, y la zona horaria del torneo.",
     "dateEmbargoButton": "Definir una hora de publicación para {{date}}",
     "dateEmbargoTitle": "Hora de publicación para {{date}}",
-    "dateEmbargoPending": "Retenido hasta {{when}}"
+    "dateEmbargoPending": "Retenido hasta {{when}}",
+    "togglePublished": "{{name}}: publicado. Despublicar",
+    "toggleUnpublished": "{{name}}: no publicado. Publicar",
+    "openPublicPage": "Abrir la página pública de {{name}}"
   },
   "cal": "Calendario",
   "tpl": "Plantillas",
@@ -4395,7 +4420,8 @@
       "anon": "ANÓN",
       "verified": "VERIFICADO",
       "nominated": "NOMINADO",
-      "scorekeeper": "ANOTADOR"
+      "scorekeeper": "ANOTADOR",
+      "provider": "FUENTE DEL PROVEEDOR"
     },
     "reason": {
       "signInRequired": "Se requiere iniciar sesión para ser nominado",
@@ -4418,14 +4444,23 @@
       "crowdSessions_many": "{{count}} anotadores del público en este partido — haga clic para revisar",
       "crowdTrusted_one": "{{count}} anotador del público, promovido — su puntuación se muestra en vivo. Haga clic para revisar",
       "crowdTrusted_other": "{{count}} anotadores del público, uno promovido — su puntuación se muestra en vivo. Haga clic para revisar",
-      "crowdTrusted_many": "{{count}} anotadores del público, uno promovido — su puntuación se muestra en vivo. Haga clic para revisar"
+      "crowdTrusted_many": "{{count}} anotadores del público, uno promovido — su puntuación se muestra en vivo. Haga clic para revisar",
+      "lastReported": "Último reporte a las {{time}} (hora de la sede). Puntuación no oficial."
     },
     "accept": "Aceptar",
     "nominateScorekeeper": "Designar anotador",
     "removeScorekeeper": "Quitar el anotador designado",
     "approveScorekeeper": "Aprobar como anotador",
     "removeScorekeeperApproval": "Retirar la aprobación del anotador",
-    "live": "EN VIVO"
+    "live": "EN VIVO",
+    "autoPromote": "Promover automáticamente las fuentes del proveedor",
+    "autoPromoteHint": "Compartir con las pantallas en vivo las puntuaciones actuales y nuevas del proveedor de este torneo. Las elecciones manuales siguen vigentes. Los resultados oficiales no cambian.",
+    "savingPolicy": "Guardando…",
+    "policySaved": "Guardado para este torneo.",
+    "policyUnavailable": "No se pudo confirmar esta configuración. Vuelva a cargarla para comprobarlo.",
+    "retryPolicy": "Recargar configuración",
+    "earlier": "Anteriores",
+    "lastReported": "Último reporte"
   },
   "providerSetup": {
     "wizardTitle": "Configura tu proveedor",
@@ -4533,7 +4568,8 @@
     "policies": "Políticas",
     "tournamentAccess": "Acceso al torneo",
     "verifyEmail": "Verificar el email",
-    "resetPassword": "Restablecer contraseña"
+    "resetPassword": "Restablecer contraseña",
+    "publicTournaments": "Torneos públicos"
   },
   "hero": {
     "events_one": "{{count}} evento",
@@ -4544,7 +4580,12 @@
     "entries_many": "{{count}} inscripciones",
     "venues_one": "{{count}} sede",
     "venues_other": "{{count}} sedes",
-    "venues_many": "{{count}} sedes"
+    "venues_many": "{{count}} sedes",
+    "status": {
+      "upcoming": "Próximo",
+      "live": "En curso",
+      "finished": "Finalizado"
+    }
   },
   "venuePanel": {
     "title": "Sede y canchas",
@@ -4705,7 +4746,7 @@
       "courtUnassigned": "Cancha sin asignar",
       "present": "Entrada registrada",
       "noParticipants": "No hay participantes disponibles para registrar la entrada.",
-      "checkOutLocked": "No se puede registrar la salida una vez iniciado el juego o registrado un puntaje.",
+      "checkOutLocked": "No se puede registrar la salida una vez que el partido ha sido llamado, ha comenzado o tiene un puntaje.",
       "readOnly": "No se pueden hacer cambios de registro de entrada en este partido."
     }
   },
@@ -5444,7 +5485,24 @@
     "dayIncludingCompleted": "Borrar este día (incluidos los completados)",
     "allData": "Borrar todos los datos de programación",
     "nothingInScope": "No hay partidos que borrar en este ámbito.",
-    "nothingVisible": "No hay nada programado en las canchas visibles."
+    "nothingVisible": "No hay nada programado en las canchas visibles.",
+    "dayUnplaced": "Borrar los no ubicados de este día",
+    "dayUnplayed": "Borrar los no jugados de este día",
+    "dayUnplacedSummary_one": "Devolverá a No programados {{count}} partido con fecha {{date}} que no está ubicado en una cancha. Los partidos en canchas, en curso o completados no se modifican.",
+    "dayUnplacedSummary_many": "Devolverá a No programados {{count}} partidos con fecha {{date}} que no están ubicados en una cancha. Los partidos en canchas, en curso o completados no se modifican.",
+    "dayUnplacedSummary_other": "Devolverá a No programados {{count}} partidos con fecha {{date}} que no están ubicados en una cancha. Los partidos en canchas, en curso o completados no se modifican.",
+    "dayUnplayedSummary_one": "Borrará {{count}} partido del {{date}} que no ha comenzado, esté o no en una cancha. Los partidos en curso o completados se conservan.",
+    "dayUnplayedSummary_many": "Borrará {{count}} partidos del {{date}} que no han comenzado, estén o no en una cancha. Los partidos en curso o completados se conservan.",
+    "dayUnplayedSummary_other": "Borrará {{count}} partidos del {{date}} que no han comenzado, estén o no en una cancha. Los partidos en curso o completados se conservan.",
+    "exitBulkMode": "Salga del modo masivo para usar las acciones de borrado",
+    "listedTitle": "Borrar los partidos listados",
+    "listedTip": "Devolver a No programados los partidos listados que no han comenzado",
+    "listedSummary_one": "Devolverá a No programados {{count}} partido listado con fecha {{date}}.",
+    "listedSummary_many": "Devolverá a No programados {{count}} partidos listados con fecha {{date}}.",
+    "listedSummary_other": "Devolverá a No programados {{count}} partidos listados con fecha {{date}}.",
+    "listedKept_one": "{{count}} partido listado está en curso o completado y conserva su programación.",
+    "listedKept_many": "{{count}} partidos listados están en curso o completados y conservan su programación.",
+    "listedKept_other": "{{count}} partidos listados están en curso o completados y conservan su programación."
   },
   "gridActions": {
     "minWidth": "Ancho mín.",
@@ -5480,7 +5538,9 @@
     "availability": "Disponibilidad",
     "plan": "Plan",
     "discardChanges": "¿Descartar los cambios sin guardar?",
-    "discard": "Descartar"
+    "discard": "Descartar",
+    "queue": "Cola",
+    "queueTodayOnly": "La Cola muestra solo el día de hoy"
   },
   "linkedTournaments": {
     "intro": "Torneos que comparten esta instalación. Vincularlos permite que sus programaciones se tengan en cuenta mutuamente en las canchas compartidas.",
@@ -5493,7 +5553,8 @@
     "schedulePlan": "Plan de programación",
     "desktopNotifications": " Notificaciones de escritorio",
     "serverUrl": "URL del servidor",
-    "workOffline": " Trabajar sin conexión"
+    "workOffline": " Trabajar sin conexión",
+    "scheduleQueue": "Cola de programación"
   },
   "venueDetail": {
     "noCourts": "Todavía no hay canchas en esta sede.",
@@ -5523,7 +5584,8 @@
     "refreshBlocked": "Los cambios más recientes se pueden cargar cuando termine su entrada sin guardar o su cambio pendiente. Cargarlos ahora podría descartarlo",
     "outOfDate": "Desactualizado",
     "outOfDateSince": "Desactualizado · actualizado {{time}}",
-    "outOfDateAction": "Esta copia va por detrás del servidor. Haga clic para cargar lo más reciente."
+    "outOfDateAction": "Esta copia va por detrás del servidor. Haga clic para cargar lo más reciente.",
+    "loadLatest": "Cargar los cambios más recientes del servidor"
   },
   "mutationPrompts": {
     "modify": "¿Modificar?",
@@ -5978,5 +6040,61 @@
   },
   "draw": {
     "deletedByAnother": "El cuadro que estaba viendo fue eliminado por otro usuario."
+  },
+  "publicTournaments": {
+    "heading": "Torneos públicos",
+    "openPublic": "Abrir el sitio público",
+    "opensInNewTab": "Se abre en una pestaña nueva",
+    "loading": "Cargando torneos públicos…",
+    "inProgress": "En curso hoy",
+    "upcoming": "Comienzan en los próximos {{days}} días",
+    "noneInProgress": "Ningún torneo publicado está en curso hoy. Publique uno en TMX para que aparezca aquí.",
+    "noneUpcoming": "Ningún torneo publicado comienza en los próximos {{days}} días.",
+    "failed": "No se pudieron cargar los torneos públicos. Es posible que el servicio de búsqueda no esté disponible.",
+    "retry": "Reintentar"
+  },
+  "queue": {
+    "columns": {
+      "waiting": "En espera",
+      "onCourt": "En cancha",
+      "completed": "Completados"
+    },
+    "sorts": {
+      "court": "Por cancha",
+      "finishingNext": "Próximos en terminar",
+      "finish": "Orden de finalización",
+      "competitiveness": "Competitividad"
+    },
+    "actions": {
+      "score": "Puntaje",
+      "call": "Llamar",
+      "court": "Cancha",
+      "uncall": "Anular llamada",
+      "moveUp": "Subir",
+      "moveDown": "Bajar"
+    },
+    "unassigned": "Sin cancha",
+    "empty": "No hay nada aquí",
+    "sort": "Ordenar",
+    "columnSwitch": "Columnas de la cola",
+    "changed": "cambiado",
+    "showPanel": "Mostrar panel",
+    "hidePanel": "Ocultar panel",
+    "forCourt": "Para {{court}}",
+    "pickCourt": "¿Qué cancha?",
+    "noCourt": "No hay ninguna cancha libre",
+    "courtTaken": "{{court}} ya tiene un partido llamado o en juego. Una cancha admite una sola llamada a la vez.",
+    "finishing": "Terminando",
+    "aboutMinutes": "Unos {{minutes}} min",
+    "stats": {
+      "title": "Hoy",
+      "completed": "Completados",
+      "remaining": "Restantes",
+      "onCourt": "En cancha",
+      "liveScores": "Puntajes en vivo",
+      "ofLive": "{{covered}} de {{live}}",
+      "averageMatch": "Duración media",
+      "minutes": "{{minutes}} min"
+    }
   }
 }

@@ -1499,7 +1499,13 @@
         "planned": "Planirano",
         "match": "Meč",
         "status": "Poziv"
-      }
+      },
+      "noCallTimes_one": "{{count}} odigran · nema zabilježenih vremena poziva",
+      "noCallTimes_few": "{{count}} odigrana · nema zabilježenih vremena poziva",
+      "noCallTimes_other": "{{count}} odigrano · nema zabilježenih vremena poziva",
+      "uncalledCount_one": "{{count}} odigran bez vremena poziva",
+      "uncalledCount_few": "{{count}} odigrana bez vremena poziva",
+      "uncalledCount_other": "{{count}} odigrano bez vremena poziva"
     },
     "showCourtsWithNew_one": "Prikaži teren s novim mečem",
     "showCourtsWithNew_few": "Prikaži {{count}} terena s novim mečevima",
@@ -1510,7 +1516,7 @@
     "newOnHiddenCourts_one": "{{count}} meč dodan na skriveni teren",
     "newOnHiddenCourts_few": "{{count}} meča dodana na skrivene terene",
     "newOnHiddenCourts_other": "{{count}} mečeva dodano na skrivene terene",
-    "revealHiddenOnNew": "Prikaži skriveni teren kada mu se doda meč",
+    "revealHiddenOnNew": "Prikaži teren pri novom meču",
     "sendMatchUp": "Pošalji {{matchUp}} na teren",
     "courtQueue": "Red čekanja",
     "noSendCourts": "Nema dostupnih terena",
@@ -1529,7 +1535,7 @@
       "tbd": "Neodređeno",
       "bye": "BYE",
       "winner": "pobjednik",
-      "byeReserved": "__TODO__"
+      "byeReserved": "BYE — Teren rezerviran"
     },
     "previousCourt": "Prethodni teren",
     "nextCourt": "Sljedeći teren",
@@ -1545,7 +1551,12 @@
       "outOfDate": "Rezultati uživo možda nisu ažurni.",
       "lastUpdated": "Zadnje ažuriranje {{time}}.",
       "retry": "Pokušaj ponovno"
-    }
+    },
+    "layout": "Raspored prikaza",
+    "layoutCards": "Kartice",
+    "layoutTiles": "Pločice",
+    "callBlockedNowOccupied": "{{court}} ima meč u polju Sada. Sljedeći pozovite kada taj meč završi ili mu se poništi poziv.",
+    "revealHiddenOnNewHint": "Prikaži skriveni teren kada mu se doda meč"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Čujna opscenost",
@@ -1596,7 +1607,10 @@
     "remove": "Ukloni",
     "continueAndUnschedule": "Nastavi i ukloni iz rasporeda",
     "noScore": "bez rezultata",
-    "returnToEvent": "Povratak na natjecanje"
+    "returnToEvent": "Povratak na natjecanje",
+    "decreaseValue": "Smanji {{label}}",
+    "increaseValue": "Povećaj {{label}}",
+    "clearSearch": "Očisti pretragu"
   },
   "modals": {
     "deleteEvents": {
@@ -2840,7 +2854,15 @@
     "importTeamSaveFailed": "Pojedinci su spremljeni, ali ekipe nije bilo moguće spremiti. Ponovite uvoz da dovršite stvaranje ekipa.",
     "scheduleCleared_one": "Uklonjen {{count}} meč",
     "scheduleCleared_few": "Uklonjena {{count}} meča",
-    "scheduleCleared_other": "Uklonjeno {{count}} mečeva"
+    "scheduleCleared_other": "Uklonjeno {{count}} mečeva",
+    "blocking": {
+      "clear": "Ovaj rezultat ne može se ukloniti: o njemu ovisi {{matchUp}}. Najprije uklonite taj meč.",
+      "correction": "Ovaj rezultat ne može se promijeniti: o njemu ovisi {{matchUp}}. Najprije uklonite taj meč.",
+      "feedEligibility": "Ova bi promjena izmijenila tko je doveden u {{matchUp}}, koji već ima rezultat. Najprije uklonite taj meč.",
+      "other": "O ovom rezultatu ovisi {{matchUp}}. Najprije uklonite taj meč.",
+      "laterMatch": "kasniji meč",
+      "show": "Prikaži meč"
+    }
   },
   "loginMenu": {
     "authorization": "Autorizacija",
@@ -3649,7 +3671,10 @@
     "embargoUnreadable": "Vrijeme embarga nije bilo moguće pročitati po satu lokacije, pa nije postavljeno. Provjerite datum i vrijeme te vremensku zonu turnira.",
     "dateEmbargoButton": "Postavi vrijeme objave za {{date}}",
     "dateEmbargoTitle": "Vrijeme objave za {{date}}",
-    "dateEmbargoPending": "Zadržano do {{when}}"
+    "dateEmbargoPending": "Zadržano do {{when}}",
+    "togglePublished": "{{name}}: objavljeno. Skini s objave",
+    "toggleUnpublished": "{{name}}: nije objavljeno. Objavi",
+    "openPublicPage": "Otvori javnu stranicu za {{name}}"
   },
   "formatWizard": {
     "title": "Čarobnjak formata",
@@ -4395,7 +4420,8 @@
       "anon": "ANONIMNO",
       "verified": "POTVRĐENO",
       "nominated": "NOMINIRAN",
-      "scorekeeper": "ZAPISNIČAR"
+      "scorekeeper": "ZAPISNIČAR",
+      "provider": "KANAL PRUŽATELJA"
     },
     "reason": {
       "signInRequired": "Za nominaciju je potrebna prijava",
@@ -4418,14 +4444,23 @@
       "crowdSessions_few": "Zapisničari iz publike na ovom meču: {{count}} — kliknite za pregled",
       "crowdTrusted_one": "{{count}} zapisničar iz publike, promoviran — njegov rezultat prikazuje se uživo. Kliknite za pregled",
       "crowdTrusted_other": "Zapisničari iz publike: {{count}}, jedan promoviran — njegov rezultat prikazuje se uživo. Kliknite za pregled",
-      "crowdTrusted_few": "Zapisničari iz publike: {{count}}, jedan promoviran — njegov rezultat prikazuje se uživo. Kliknite za pregled"
+      "crowdTrusted_few": "Zapisničari iz publike: {{count}}, jedan promoviran — njegov rezultat prikazuje se uživo. Kliknite za pregled",
+      "lastReported": "Posljednje prijavljeno u {{time}} (vrijeme lokacije). Neslužbeni rezultat."
     },
     "accept": "Prihvati",
     "nominateScorekeeper": "Imenuj zapisničara",
     "removeScorekeeper": "Ukloni imenovanog zapisničara",
     "approveScorekeeper": "Odobri kao zapisničara",
     "removeScorekeeperApproval": "Povuci odobrenje zapisničara",
-    "live": "UŽIVO"
+    "live": "UŽIVO",
+    "autoPromote": "Automatski promoviraj kanale pružatelja",
+    "autoPromoteHint": "Dijeli trenutne i nove rezultate pružatelja ovog turnira s prikazima uživo. Ručni odabiri ostaju na snazi. Službeni rezultati ostaju nepromijenjeni.",
+    "savingPolicy": "Spremanje…",
+    "policySaved": "Spremljeno za ovaj turnir.",
+    "policyUnavailable": "Nije moguće potvrditi ovu postavku. Ponovno je učitajte radi provjere.",
+    "retryPolicy": "Ponovno učitaj postavku",
+    "earlier": "Ranije",
+    "lastReported": "Posljednje prijavljeno"
   },
   "providerSetup": {
     "wizardTitle": "Postavite svog pružatelja",
@@ -4533,7 +4568,8 @@
     "policies": "Pravila",
     "tournamentAccess": "Pristup turniru",
     "verifyEmail": "Potvrdi e-mail",
-    "resetPassword": "Poništi lozinku"
+    "resetPassword": "Poništi lozinku",
+    "publicTournaments": "Javni turniri"
   },
   "hero": {
     "events_one": "{{count}} natjecanje",
@@ -4544,7 +4580,12 @@
     "entries_few": "{{count}} prijave",
     "venues_one": "{{count}} lokacija",
     "venues_other": "{{count}} lokacija",
-    "venues_few": "{{count}} lokacije"
+    "venues_few": "{{count}} lokacije",
+    "status": {
+      "upcoming": "Nadolazeći",
+      "live": "U tijeku",
+      "finished": "Završen"
+    }
   },
   "venuePanel": {
     "title": "Lokacija i tereni",
@@ -4705,7 +4746,7 @@
       "courtUnassigned": "Teren nije dodijeljen",
       "present": "Prijavljen",
       "noParticipants": "Nema sudionika dostupnih za prijavu.",
-      "checkOutLocked": "Odjava nije dostupna nakon što je igra započela ili je rezultat zabilježen.",
+      "checkOutLocked": "Odjava nije dostupna nakon što je meč pozvan, započeo ili ima rezultat.",
       "readOnly": "Promjene prijave nisu dostupne za ovaj meč."
     }
   },
@@ -5444,7 +5485,24 @@
     "dayIncludingCompleted": "Obriši ovaj dan (uključujući dovršene)",
     "allData": "Obriši sve podatke rasporeda",
     "nothingInScope": "U ovom opsegu nema mečeva za brisanje.",
-    "nothingVisible": "Na vidljivim terenima nije ništa zakazano."
+    "nothingVisible": "Na vidljivim terenima nije ništa zakazano.",
+    "dayUnplaced": "Obriši nepostavljene ovog dana",
+    "dayUnplayed": "Obriši neodigrane ovog dana",
+    "dayUnplacedSummary_one": "U Neraspoređeno vratit će {{count}} meč s datumom {{date}} koji nije postavljen na teren. Mečevi na terenima, u tijeku ili dovršeni ne mijenjaju se.",
+    "dayUnplacedSummary_few": "U Neraspoređeno vratit će {{count}} meča s datumom {{date}} koji nisu postavljeni na teren. Mečevi na terenima, u tijeku ili dovršeni ne mijenjaju se.",
+    "dayUnplacedSummary_other": "U Neraspoređeno vratit će {{count}} mečeva s datumom {{date}} koji nisu postavljeni na teren. Mečevi na terenima, u tijeku ili dovršeni ne mijenjaju se.",
+    "dayUnplayedSummary_one": "Obrisat će {{count}} meč na dan {{date}} koji nije započeo, bez obzira je li postavljen na teren. Mečevi u tijeku ili dovršeni ostaju sačuvani.",
+    "dayUnplayedSummary_few": "Obrisat će {{count}} meča na dan {{date}} koji nisu započeli, bez obzira jesu li postavljeni na teren. Mečevi u tijeku ili dovršeni ostaju sačuvani.",
+    "dayUnplayedSummary_other": "Obrisat će {{count}} mečeva na dan {{date}} koji nisu započeli, bez obzira jesu li postavljeni na teren. Mečevi u tijeku ili dovršeni ostaju sačuvani.",
+    "exitBulkMode": "Izađite iz skupnog načina rada da biste koristili radnje brisanja",
+    "listedTitle": "Obriši navedene mečeve",
+    "listedTip": "Vrati navedene mečeve koji nisu započeli u Neraspoređeno",
+    "listedSummary_one": "U Neraspoređeno vratit će {{count}} navedeni meč s datumom {{date}}.",
+    "listedSummary_few": "U Neraspoređeno vratit će {{count}} navedena meča s datumom {{date}}.",
+    "listedSummary_other": "U Neraspoređeno vratit će {{count}} navedenih mečeva s datumom {{date}}.",
+    "listedKept_one": "{{count}} navedeni meč je u tijeku ili dovršen i zadržava svoj raspored.",
+    "listedKept_few": "{{count}} navedena meča su u tijeku ili dovršena i zadržavaju svoj raspored.",
+    "listedKept_other": "{{count}} navedenih mečeva je u tijeku ili dovršeno i zadržava svoj raspored."
   },
   "gridActions": {
     "minWidth": "Min. širina",
@@ -5480,7 +5538,9 @@
     "availability": "Dostupnost",
     "plan": "Plan",
     "discardChanges": "Odbaciti nespremljene promjene?",
-    "discard": "Odbaci"
+    "discard": "Odbaci",
+    "queue": "Red čekanja",
+    "queueTodayOnly": "Red čekanja prikazuje samo današnji dan"
   },
   "linkedTournaments": {
     "intro": "Turniri koji dijele ovaj objekt. Povezivanje omogućuje da njihovi rasporedi uzimaju u obzir jedan drugoga na zajedničkim terenima.",
@@ -5493,7 +5553,8 @@
     "schedulePlan": "Plan rasporeda",
     "desktopNotifications": " Obavijesti na radnoj površini",
     "serverUrl": "URL poslužitelja",
-    "workOffline": " Rad izvan mreže"
+    "workOffline": " Rad izvan mreže",
+    "scheduleQueue": "Red čekanja rasporeda"
   },
   "venueDetail": {
     "noCourts": "Na ovoj lokaciji još nema terena.",
@@ -5523,7 +5584,8 @@
     "refreshBlocked": "Novije promjene mogu se učitati kada završi vaš nespremljeni unos ili promjena na čekanju. Učitavanje sada moglo bi ih odbaciti",
     "outOfDate": "Nije ažurno",
     "outOfDateSince": "Nije ažurno · ažurirano u {{time}}",
-    "outOfDateAction": "Ova kopija zaostaje za poslužiteljem. Kliknite za učitavanje najnovije verzije."
+    "outOfDateAction": "Ova kopija zaostaje za poslužiteljem. Kliknite za učitavanje najnovije verzije.",
+    "loadLatest": "Učitaj najnovije promjene s poslužitelja"
   },
   "mutationPrompts": {
     "modify": "Izmijeniti?",
@@ -5978,5 +6040,61 @@
   },
   "draw": {
     "deletedByAnother": "Ždrijeb koji ste pregledavali uklonio je drugi korisnik."
+  },
+  "publicTournaments": {
+    "heading": "Javni turniri",
+    "openPublic": "Otvori javnu stranicu",
+    "opensInNewTab": "Otvara se u novoj kartici",
+    "loading": "Učitavanje javnih turnira…",
+    "inProgress": "U tijeku danas",
+    "upcoming": "Počinju u sljedećih {{days}} dana",
+    "noneInProgress": "Danas nije u tijeku nijedan objavljeni turnir. Objavite ga u TMX-u da bi se ovdje prikazao.",
+    "noneUpcoming": "Nijedan objavljeni turnir ne počinje u sljedećih {{days}} dana.",
+    "failed": "Nije moguće učitati javne turnire. Usluga pretraživanja možda nije dostupna.",
+    "retry": "Pokušaj ponovno"
+  },
+  "queue": {
+    "columns": {
+      "waiting": "Na čekanju",
+      "onCourt": "Na terenu",
+      "completed": "Završeno"
+    },
+    "sorts": {
+      "court": "Po terenu",
+      "finishingNext": "Uskoro završavaju",
+      "finish": "Redoslijed završetka",
+      "competitiveness": "Izjednačenost"
+    },
+    "actions": {
+      "score": "Rezultat",
+      "call": "Pozovi",
+      "court": "Teren",
+      "uncall": "Poništi poziv",
+      "moveUp": "Pomakni gore",
+      "moveDown": "Pomakni dolje"
+    },
+    "unassigned": "Bez terena",
+    "empty": "Ovdje nema ničega",
+    "sort": "Sortiraj",
+    "columnSwitch": "Stupci reda čekanja",
+    "changed": "promijenjeno",
+    "showPanel": "Prikaži ploču",
+    "hidePanel": "Sakrij ploču",
+    "forCourt": "Za {{court}}",
+    "pickCourt": "Koji teren?",
+    "noCourt": "Nijedan teren nije slobodan",
+    "courtTaken": "{{court}} već ima pozvan meč ili meč u igri. Na teren se može pozvati samo jedan meč odjednom.",
+    "finishing": "Završava",
+    "aboutMinutes": "Oko {{minutes}} min",
+    "stats": {
+      "title": "Danas",
+      "completed": "Završeno",
+      "remaining": "Preostalo",
+      "onCourt": "Na terenu",
+      "liveScores": "Rezultati uživo",
+      "ofLive": "{{covered}} od {{live}}",
+      "averageMatch": "Prosječni meč",
+      "minutes": "{{minutes}} min"
+    }
   }
 }
