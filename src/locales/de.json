@@ -4471,7 +4471,8 @@
     "policies": "Richtlinien",
     "tournamentAccess": "Turnierzugriff",
     "verifyEmail": "E-Mail bestätigen",
-    "resetPassword": "Passwort zurücksetzen"
+    "resetPassword": "Passwort zurücksetzen",
+    "publicTournaments": "__TODO__"
   },
   "hero": {
     "events_one": "{{count}} Bewerb",
@@ -5898,5 +5899,17 @@
   },
   "draw": {
     "deletedByAnother": "Die angezeigte Auslosung wurde von einem anderen Benutzer entfernt."
+  },
+  "publicTournaments": {
+    "heading": "__TODO__",
+    "openPublic": "__TODO__",
+    "opensInNewTab": "__TODO__",
+    "loading": "__TODO__",
+    "inProgress": "__TODO__",
+    "upcoming": "__TODO__",
+    "noneInProgress": "__TODO__",
+    "noneUpcoming": "__TODO__",
+    "failed": "__TODO__",
+    "retry": "__TODO__"
   }
 }

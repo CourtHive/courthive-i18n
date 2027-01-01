@@ -4536,7 +4536,8 @@
     "policies": "Políticas",
     "tournamentAccess": "Acceso al torneo",
     "verifyEmail": "Verificar el email",
-    "resetPassword": "Restablecer contraseña"
+    "resetPassword": "Restablecer contraseña",
+    "publicTournaments": "__TODO__"
   },
   "hero": {
     "events_one": "{{count}} evento",
@@ -5986,5 +5987,17 @@
   },
   "draw": {
     "deletedByAnother": "El cuadro que estaba viendo fue eliminado por otro usuario."
+  },
+  "publicTournaments": {
+    "heading": "__TODO__",
+    "openPublic": "__TODO__",
+    "opensInNewTab": "__TODO__",
+    "loading": "__TODO__",
+    "inProgress": "__TODO__",
+    "upcoming": "__TODO__",
+    "noneInProgress": "__TODO__",
+    "noneUpcoming": "__TODO__",
+    "failed": "__TODO__",
+    "retry": "__TODO__"
   }
 }
