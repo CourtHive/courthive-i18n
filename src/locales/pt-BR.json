@@ -1369,7 +1369,10 @@
       "outOfDate": "Os placares ao vivo podem estar desatualizados.",
       "lastUpdated": "Última atualização {{time}}.",
       "retry": "Tentar novamente"
-    }
+    },
+    "layout": "__TODO__",
+    "layoutCards": "__TODO__",
+    "layoutTiles": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Obscenidade Audível",
@@ -4545,7 +4548,12 @@
     "entries_many": "{{count}} inscrições",
     "venues_one": "{{count}} local",
     "venues_other": "{{count}} locais",
-    "venues_many": "{{count}} locais"
+    "venues_many": "{{count}} locais",
+    "status": {
+      "upcoming": "__TODO__",
+      "live": "__TODO__",
+      "finished": "__TODO__"
+    }
   },
   "venuePanel": {
     "title": "Local e quadras",

@@ -1338,7 +1338,10 @@
       "outOfDate": "Live-Ergebnisse sind möglicherweise nicht aktuell.",
       "lastUpdated": "Zuletzt aktualisiert {{time}}.",
       "retry": "Erneut versuchen"
-    }
+    },
+    "layout": "__TODO__",
+    "layoutCards": "__TODO__",
+    "layoutTiles": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Hörbare Obszönität",
@@ -4477,7 +4480,12 @@
     "entries_one": "{{count}} Meldung",
     "entries_other": "{{count}} Meldungen",
     "venues_one": "{{count}} Anlage",
-    "venues_other": "{{count}} Anlagen"
+    "venues_other": "{{count}} Anlagen",
+    "status": {
+      "upcoming": "__TODO__",
+      "live": "__TODO__",
+      "finished": "__TODO__"
+    }
   },
   "venuePanel": {
     "title": "Anlage & Plätze",

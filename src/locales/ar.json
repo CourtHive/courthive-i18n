@@ -1462,7 +1462,10 @@
       "outOfDate": "قد تكون النتائج المباشرة قديمة.",
       "lastUpdated": "آخر تحديث {{time}}.",
       "retry": "إعادة المحاولة"
-    }
+    },
+    "layout": "__TODO__",
+    "layoutCards": "__TODO__",
+    "layoutTiles": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "سباب مسموع",
@@ -4749,7 +4752,12 @@
     "venues_zero": "{{count}} أماكن",
     "venues_two": "{{count}} مكانان",
     "venues_few": "{{count}} أماكن",
-    "venues_many": "{{count}} مكانًا"
+    "venues_many": "{{count}} مكانًا",
+    "status": {
+      "upcoming": "__TODO__",
+      "live": "__TODO__",
+      "finished": "__TODO__"
+    }
   },
   "venuePanel": {
     "title": "المكان والملاعب",

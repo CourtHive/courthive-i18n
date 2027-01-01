@@ -1369,7 +1369,10 @@
       "outOfDate": "Les scores en direct ne sont peut-être pas à jour.",
       "lastUpdated": "Dernière mise à jour {{time}}.",
       "retry": "Réessayer"
-    }
+    },
+    "layout": "__TODO__",
+    "layoutCards": "__TODO__",
+    "layoutTiles": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Obscénité audible",
@@ -4545,7 +4548,12 @@
     "entries_many": "{{count}} inscriptions",
     "venues_one": "{{count}} site",
     "venues_other": "{{count}} sites",
-    "venues_many": "{{count}} sites"
+    "venues_many": "{{count}} sites",
+    "status": {
+      "upcoming": "__TODO__",
+      "live": "__TODO__",
+      "finished": "__TODO__"
+    }
   },
   "venuePanel": {
     "title": "Site et courts",

@@ -1545,7 +1545,10 @@
       "outOfDate": "Rezultati uživo možda nisu ažurni.",
       "lastUpdated": "Zadnje ažuriranje {{time}}.",
       "retry": "Pokušaj ponovno"
-    }
+    },
+    "layout": "__TODO__",
+    "layoutCards": "__TODO__",
+    "layoutTiles": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Čujna opscenost",
@@ -4545,7 +4548,12 @@
     "entries_few": "{{count}} prijave",
     "venues_one": "{{count}} lokacija",
     "venues_other": "{{count}} lokacija",
-    "venues_few": "{{count}} lokacije"
+    "venues_few": "{{count}} lokacije",
+    "status": {
+      "upcoming": "__TODO__",
+      "live": "__TODO__",
+      "finished": "__TODO__"
+    }
   },
   "venuePanel": {
     "title": "Lokacija i tereni",

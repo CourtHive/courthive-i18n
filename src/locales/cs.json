@@ -1576,7 +1576,10 @@
       "outOfDate": "Živé výsledky nemusí být aktuální.",
       "lastUpdated": "Naposledy aktualizováno {{time}}.",
       "retry": "Zkusit znovu"
-    }
+    },
+    "layout": "__TODO__",
+    "layoutCards": "__TODO__",
+    "layoutTiles": "__TODO__"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Slyšitelná obscenita",
@@ -4613,7 +4616,12 @@
     "venues_one": "{{count}} místo konání",
     "venues_other": "{{count}} míst konání",
     "venues_few": "{{count}} místa konání",
-    "venues_many": "{{count}} místa konání"
+    "venues_many": "{{count}} místa konání",
+    "status": {
+      "upcoming": "__TODO__",
+      "live": "__TODO__",
+      "finished": "__TODO__"
+    }
   },
   "venuePanel": {
     "title": "Místo konání a kurty",
