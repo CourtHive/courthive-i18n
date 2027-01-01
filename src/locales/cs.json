@@ -4598,7 +4598,8 @@
     "policies": "Zásady",
     "tournamentAccess": "Přístup k turnaji",
     "verifyEmail": "Ověřit e-mail",
-    "resetPassword": "Obnovit heslo"
+    "resetPassword": "Obnovit heslo",
+    "publicTournaments": "__TODO__"
   },
   "hero": {
     "events_one": "{{count}} soutěž",
@@ -6066,5 +6067,17 @@
   },
   "draw": {
     "deletedByAnother": "Pavouka, kterého jste prohlíželi, odstranil jiný uživatel."
+  },
+  "publicTournaments": {
+    "heading": "__TODO__",
+    "openPublic": "__TODO__",
+    "opensInNewTab": "__TODO__",
+    "loading": "__TODO__",
+    "inProgress": "__TODO__",
+    "upcoming": "__TODO__",
+    "noneInProgress": "__TODO__",
+    "noneUpcoming": "__TODO__",
+    "failed": "__TODO__",
+    "retry": "__TODO__"
   }
 }

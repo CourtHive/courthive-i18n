@@ -4468,7 +4468,8 @@
     "policies": "Policies",
     "tournamentAccess": "Tournament Access",
     "verifyEmail": "Verify Email",
-    "resetPassword": "Reset Password"
+    "resetPassword": "Reset Password",
+    "publicTournaments": "Public tournaments"
   },
   "hero": {
     "events_one": "{{count}} event",
@@ -5890,5 +5891,17 @@
   },
   "draw": {
     "deletedByAnother": "The draw you were viewing was removed by another user."
+  },
+  "publicTournaments": {
+    "heading": "Public tournaments",
+    "openPublic": "Open the public site",
+    "opensInNewTab": "Opens in a new tab",
+    "loading": "Loading public tournaments…",
+    "inProgress": "In progress today",
+    "upcoming": "Starting in the next {{days}} days",
+    "noneInProgress": "No published tournament is in progress today. Publish one in TMX to list it here.",
+    "noneUpcoming": "No published tournament starts in the next {{days}} days.",
+    "failed": "Could not load public tournaments. The search service may be unavailable.",
+    "retry": "Retry"
   }
 }
