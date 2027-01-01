@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.13.7](https://github.com/CourtHive/courthive-i18n/compare/v0.13.6...v0.13.7) (2027-01-01)
+
+
+### Bug Fixes
+
+* **i18n:** sync en.json from courthive-console ([#226](https://github.com/CourtHive/courthive-i18n/issues/226)) ([e67a327](https://github.com/CourtHive/courthive-i18n/commit/e67a327741b9fec72073dd48d3bdc2cdb7afaed3))
+* **i18n:** sync en.json from courthive-public ([#225](https://github.com/CourtHive/courthive-i18n/issues/225)) ([08b8777](https://github.com/CourtHive/courthive-i18n/commit/08b87777e25cf58636a169baf43d46c47d4aa1bb))
+* **i18n:** sync en.json from TMX ([#221](https://github.com/CourtHive/courthive-i18n/issues/221)) ([72e0f10](https://github.com/CourtHive/courthive-i18n/commit/72e0f109be3f4c4f60a3c8497ee099f186793986))
+* **i18n:** translate the strings synced from the console, courthive-public and TMX ([#230](https://github.com/CourtHive/courthive-i18n/issues/230)) ([6ae1cf6](https://github.com/CourtHive/courthive-i18n/commit/6ae1cf608e086fada585e706bc10cdb71ab27de1))
+
 ## [0.13.6](https://github.com/CourtHive/courthive-i18n/compare/v0.13.5...v0.13.6) (2026-12-25)
 
 
