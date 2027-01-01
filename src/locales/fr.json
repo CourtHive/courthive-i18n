@@ -1324,12 +1324,12 @@
         "match": "Match",
         "status": "Appel"
       },
-      "noCallTimes_one": "__TODO__",
-      "noCallTimes_many": "__TODO__",
-      "noCallTimes_other": "__TODO__",
-      "uncalledCount_one": "__TODO__",
-      "uncalledCount_many": "__TODO__",
-      "uncalledCount_other": "__TODO__"
+      "noCallTimes_one": "{{count}} joué · aucune heure d’appel enregistrée",
+      "noCallTimes_many": "{{count}} de matchs joués · aucune heure d’appel enregistrée",
+      "noCallTimes_other": "{{count}} joués · aucune heure d’appel enregistrée",
+      "uncalledCount_one": "{{count}} joué sans heure d’appel",
+      "uncalledCount_many": "{{count}} de matchs joués sans heure d’appel",
+      "uncalledCount_other": "{{count}} joués sans heure d’appel"
     },
     "showCourtsWithNew_one": "Afficher le court avec un nouveau match",
     "showCourtsWithNew_many": "Afficher les {{count}} courts avec de nouveaux matchs",
@@ -1340,7 +1340,7 @@
     "newOnHiddenCourts_one": "{{count}} match ajouté sur un court masqué",
     "newOnHiddenCourts_many": "{{count}} matchs ajoutés sur des courts masqués",
     "newOnHiddenCourts_other": "{{count}} matchs ajoutés sur des courts masqués",
-    "revealHiddenOnNew": "__STALE__Afficher un court masqué lorsqu’un match y est ajouté",
+    "revealHiddenOnNew": "Afficher le court à l’ajout d’un match",
     "sendMatchUp": "Envoyer {{matchUp}} sur le court",
     "courtQueue": "File d’attente",
     "noSendCourts": "Aucun court disponible",
@@ -1359,7 +1359,7 @@
       "tbd": "À déterminer",
       "bye": "BYE",
       "winner": "vainqueur",
-      "byeReserved": "__TODO__"
+      "byeReserved": "BYE — Court réservé"
     },
     "previousCourt": "Court précédent",
     "nextCourt": "Court suivant",
@@ -1376,11 +1376,11 @@
       "lastUpdated": "Dernière mise à jour {{time}}.",
       "retry": "Réessayer"
     },
-    "layout": "__TODO__",
-    "layoutCards": "__TODO__",
-    "layoutTiles": "__TODO__",
-    "callBlockedNowOccupied": "__TODO__",
-    "revealHiddenOnNewHint": "__TODO__"
+    "layout": "Disposition",
+    "layoutCards": "Cartes",
+    "layoutTiles": "Tuiles",
+    "callBlockedNowOccupied": "{{court}} a un match dans son créneau Maintenant. Appelez le suivant une fois ce match terminé ou son appel annulé.",
+    "revealHiddenOnNewHint": "Afficher un court masqué lorsqu’un match y est ajouté"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Obscénité audible",
@@ -1432,9 +1432,9 @@
     "continueAndUnschedule": "Continuer et déprogrammer",
     "noScore": "pas de score",
     "returnToEvent": "Retour à l’épreuve",
-    "decreaseValue": "__TODO__",
-    "increaseValue": "__TODO__",
-    "clearSearch": "__TODO__"
+    "decreaseValue": "Diminuer {{label}}",
+    "increaseValue": "Augmenter {{label}}",
+    "clearSearch": "Effacer la recherche"
   },
   "modals": {
     "deleteEvents": {
@@ -2680,12 +2680,12 @@
     "scheduleCleared_many": "{{count}} matchs retirés",
     "scheduleCleared_other": "{{count}} matchs retirés",
     "blocking": {
-      "clear": "__TODO__",
-      "correction": "__TODO__",
-      "feedEligibility": "__TODO__",
-      "other": "__TODO__",
-      "laterMatch": "__TODO__",
-      "show": "__TODO__"
+      "clear": "Ce résultat ne peut pas être effacé : {{matchUp}} en dépend. Effacez d’abord ce match.",
+      "correction": "Ce résultat ne peut pas être modifié : {{matchUp}} en dépend. Effacez d’abord ce match.",
+      "feedEligibility": "Cette modification changerait les participants placés dans {{matchUp}}, qui a déjà un résultat. Effacez d’abord ce match.",
+      "other": "{{matchUp}} dépend de ce résultat. Effacez d’abord ce match.",
+      "laterMatch": "un match ultérieur",
+      "show": "Afficher le match"
     }
   },
   "loginMenu": {
@@ -3496,9 +3496,9 @@
     "dateEmbargoButton": "Définir une heure de publication pour le {{date}}",
     "dateEmbargoTitle": "Heure de publication pour le {{date}}",
     "dateEmbargoPending": "Retenu jusqu’à {{when}}",
-    "togglePublished": "__TODO__",
-    "toggleUnpublished": "__TODO__",
-    "openPublicPage": "__TODO__"
+    "togglePublished": "{{name}} : publié. Dépublier",
+    "toggleUnpublished": "{{name}} : non publié. Publier",
+    "openPublicPage": "Ouvrir la page publique de {{name}}"
   },
   "cal": "Calendrier",
   "tpl": "Modèles",
@@ -4421,7 +4421,7 @@
       "verified": "VÉRIFIÉ",
       "nominated": "NOMMÉ",
       "scorekeeper": "MARQUEUR",
-      "provider": "__TODO__"
+      "provider": "FLUX FOURNISSEUR"
     },
     "reason": {
       "signInRequired": "Connexion requise pour être nommé",
@@ -4445,7 +4445,7 @@
       "crowdTrusted_one": "{{count}} marqueur du public, promu — son score est affiché en direct. Cliquez pour examiner",
       "crowdTrusted_other": "{{count}} marqueurs du public, dont un promu — son score est affiché en direct. Cliquez pour examiner",
       "crowdTrusted_many": "{{count}} marqueurs du public, dont un promu — son score est affiché en direct. Cliquez pour examiner",
-      "lastReported": "__TODO__"
+      "lastReported": "Dernière mise à jour à {{time}} (heure du site). Score non officiel."
     },
     "accept": "Accepter",
     "nominateScorekeeper": "Désigner un marqueur",
@@ -4453,14 +4453,14 @@
     "approveScorekeeper": "Approuver comme marqueur",
     "removeScorekeeperApproval": "Retirer l’approbation du marqueur",
     "live": "EN DIRECT",
-    "autoPromote": "__TODO__",
-    "autoPromoteHint": "__TODO__",
-    "savingPolicy": "__TODO__",
-    "policySaved": "__TODO__",
-    "policyUnavailable": "__TODO__",
-    "retryPolicy": "__TODO__",
-    "earlier": "__TODO__",
-    "lastReported": "__TODO__"
+    "autoPromote": "Promouvoir automatiquement les flux du fournisseur",
+    "autoPromoteHint": "Partager avec les affichages en direct les scores actuels et à venir du fournisseur de ce tournoi. Les choix manuels restent en vigueur. Les résultats officiels ne sont pas modifiés.",
+    "savingPolicy": "Enregistrement…",
+    "policySaved": "Enregistré pour ce tournoi.",
+    "policyUnavailable": "Impossible de confirmer ce paramètre. Rechargez-le pour vérifier.",
+    "retryPolicy": "Recharger le paramètre",
+    "earlier": "Plus tôt",
+    "lastReported": "Dernière mise à jour"
   },
   "providerSetup": {
     "wizardTitle": "Configurer votre fournisseur",
@@ -4569,7 +4569,7 @@
     "tournamentAccess": "Accès au tournoi",
     "verifyEmail": "Vérifier l’e-mail",
     "resetPassword": "Réinitialiser le mot de passe",
-    "publicTournaments": "__TODO__"
+    "publicTournaments": "Tournois publics"
   },
   "hero": {
     "events_one": "{{count}} épreuve",
@@ -4582,9 +4582,9 @@
     "venues_other": "{{count}} sites",
     "venues_many": "{{count}} sites",
     "status": {
-      "upcoming": "__TODO__",
-      "live": "__TODO__",
-      "finished": "__TODO__"
+      "upcoming": "À venir",
+      "live": "En cours",
+      "finished": "Terminé"
     }
   },
   "venuePanel": {
@@ -4746,7 +4746,7 @@
       "courtUnassigned": "Court non attribué",
       "present": "Pointé",
       "noParticipants": "Aucun participant n’est disponible pour le pointage.",
-      "checkOutLocked": "__STALE__Le dépointage n’est plus possible une fois le jeu commencé ou un score enregistré.",
+      "checkOutLocked": "Le dépointage n’est plus possible dès que le match est appelé, a commencé ou a un score.",
       "readOnly": "Les modifications de pointage ne sont pas disponibles pour ce match."
     }
   },
@@ -5486,23 +5486,23 @@
     "allData": "Effacer toutes les données de programmation",
     "nothingInScope": "Aucun match à effacer dans ce périmètre.",
     "nothingVisible": "Rien de programmé sur les courts visibles.",
-    "dayUnplaced": "__TODO__",
-    "dayUnplayed": "__TODO__",
-    "dayUnplacedSummary_one": "__TODO__",
-    "dayUnplacedSummary_many": "__TODO__",
-    "dayUnplacedSummary_other": "__TODO__",
-    "dayUnplayedSummary_one": "__TODO__",
-    "dayUnplayedSummary_many": "__TODO__",
-    "dayUnplayedSummary_other": "__TODO__",
-    "exitBulkMode": "__TODO__",
-    "listedTitle": "__TODO__",
-    "listedTip": "__TODO__",
-    "listedSummary_one": "__TODO__",
-    "listedSummary_many": "__TODO__",
-    "listedSummary_other": "__TODO__",
-    "listedKept_one": "__TODO__",
-    "listedKept_many": "__TODO__",
-    "listedKept_other": "__TODO__"
+    "dayUnplaced": "Effacer les matchs non placés de cette journée",
+    "dayUnplayed": "Effacer les matchs non joués de cette journée",
+    "dayUnplacedSummary_one": "{{count}} match daté du {{date}} mais non placé sur un court sera remis dans Non programmés. Les matchs sur les courts, en cours ou terminés ne sont pas modifiés.",
+    "dayUnplacedSummary_many": "{{count}} de matchs datés du {{date}} mais non placés sur un court seront remis dans Non programmés. Les matchs sur les courts, en cours ou terminés ne sont pas modifiés.",
+    "dayUnplacedSummary_other": "{{count}} matchs datés du {{date}} mais non placés sur un court seront remis dans Non programmés. Les matchs sur les courts, en cours ou terminés ne sont pas modifiés.",
+    "dayUnplayedSummary_one": "{{count}} match du {{date}} non commencé, placé sur un court ou non, sera effacé. Les matchs en cours ou terminés sont conservés.",
+    "dayUnplayedSummary_many": "{{count}} de matchs du {{date}} non commencés, placés sur un court ou non, seront effacés. Les matchs en cours ou terminés sont conservés.",
+    "dayUnplayedSummary_other": "{{count}} matchs du {{date}} non commencés, placés sur un court ou non, seront effacés. Les matchs en cours ou terminés sont conservés.",
+    "exitBulkMode": "Quittez le mode groupé pour utiliser les actions d’effacement",
+    "listedTitle": "Effacer les matchs listés",
+    "listedTip": "Remettre dans Non programmés les matchs listés non commencés",
+    "listedSummary_one": "{{count}} match listé daté du {{date}} sera remis dans Non programmés.",
+    "listedSummary_many": "{{count}} de matchs listés datés du {{date}} seront remis dans Non programmés.",
+    "listedSummary_other": "{{count}} matchs listés datés du {{date}} seront remis dans Non programmés.",
+    "listedKept_one": "{{count}} match listé est en cours ou terminé et conserve sa programmation.",
+    "listedKept_many": "{{count}} de matchs listés sont en cours ou terminés et conservent leur programmation.",
+    "listedKept_other": "{{count}} matchs listés sont en cours ou terminés et conservent leur programmation."
   },
   "gridActions": {
     "minWidth": "Largeur min.",
@@ -5539,8 +5539,8 @@
     "plan": "Plan",
     "discardChanges": "Abandonner les modifications non enregistrées ?",
     "discard": "Abandonner",
-    "queue": "__TODO__",
-    "queueTodayOnly": "__TODO__"
+    "queue": "File d’attente",
+    "queueTodayOnly": "La file d’attente affiche uniquement aujourd’hui"
   },
   "linkedTournaments": {
     "intro": "Tournois partageant cet établissement. Les lier permet à leurs programmations de se prendre mutuellement en compte sur les courts partagés.",
@@ -5554,7 +5554,7 @@
     "desktopNotifications": " Notifications bureau",
     "serverUrl": "URL du serveur",
     "workOffline": " Travailler hors ligne",
-    "scheduleQueue": "__TODO__"
+    "scheduleQueue": "File d’attente de programmation"
   },
   "venueDetail": {
     "noCourts": "Aucun court sur ce site pour le moment.",
@@ -5585,7 +5585,7 @@
     "outOfDate": "Pas à jour",
     "outOfDateSince": "Pas à jour · mis à jour à {{time}}",
     "outOfDateAction": "Cette copie est en retard sur le serveur. Cliquez pour charger la dernière version.",
-    "loadLatest": "__TODO__"
+    "loadLatest": "Charger les dernières modifications depuis le serveur"
   },
   "mutationPrompts": {
     "modify": "Modifier ?",
@@ -6042,59 +6042,59 @@
     "deletedByAnother": "Le tableau que vous consultiez a été supprimé par un autre utilisateur."
   },
   "publicTournaments": {
-    "heading": "__TODO__",
-    "openPublic": "__TODO__",
-    "opensInNewTab": "__TODO__",
-    "loading": "__TODO__",
-    "inProgress": "__TODO__",
-    "upcoming": "__TODO__",
-    "noneInProgress": "__TODO__",
-    "noneUpcoming": "__TODO__",
-    "failed": "__TODO__",
-    "retry": "__TODO__"
+    "heading": "Tournois publics",
+    "openPublic": "Ouvrir le site public",
+    "opensInNewTab": "S’ouvre dans un nouvel onglet",
+    "loading": "Chargement des tournois publics…",
+    "inProgress": "En cours aujourd’hui",
+    "upcoming": "À venir dans les {{days}} prochains jours",
+    "noneInProgress": "Aucun tournoi publié n’est en cours aujourd’hui. Publiez-en un dans TMX pour qu’il apparaisse ici.",
+    "noneUpcoming": "Aucun tournoi publié ne commence dans les {{days}} prochains jours.",
+    "failed": "Impossible de charger les tournois publics. Le service de recherche est peut-être indisponible.",
+    "retry": "Réessayer"
   },
   "queue": {
     "columns": {
-      "waiting": "__TODO__",
-      "onCourt": "__TODO__",
-      "completed": "__TODO__"
+      "waiting": "En attente",
+      "onCourt": "Sur le court",
+      "completed": "Terminés"
     },
     "sorts": {
-      "court": "__TODO__",
-      "finishingNext": "__TODO__",
-      "finish": "__TODO__",
-      "competitiveness": "__TODO__"
+      "court": "Par court",
+      "finishingNext": "Prochains à finir",
+      "finish": "Ordre de fin",
+      "competitiveness": "Compétitivité"
     },
     "actions": {
-      "score": "__TODO__",
-      "call": "__TODO__",
-      "court": "__TODO__",
-      "uncall": "__TODO__",
-      "moveUp": "__TODO__",
-      "moveDown": "__TODO__"
+      "score": "Score",
+      "call": "Appeler",
+      "court": "Court",
+      "uncall": "Annuler l’appel",
+      "moveUp": "Monter",
+      "moveDown": "Descendre"
     },
-    "unassigned": "__TODO__",
-    "empty": "__TODO__",
-    "sort": "__TODO__",
-    "columnSwitch": "__TODO__",
-    "changed": "__TODO__",
-    "showPanel": "__TODO__",
-    "hidePanel": "__TODO__",
-    "forCourt": "__TODO__",
-    "pickCourt": "__TODO__",
-    "noCourt": "__TODO__",
-    "courtTaken": "__TODO__",
-    "finishing": "__TODO__",
-    "aboutMinutes": "__TODO__",
+    "unassigned": "Sans court",
+    "empty": "Rien ici",
+    "sort": "Tri",
+    "columnSwitch": "Colonnes de la file d’attente",
+    "changed": "modifié",
+    "showPanel": "Afficher le panneau",
+    "hidePanel": "Masquer le panneau",
+    "forCourt": "Pour {{court}}",
+    "pickCourt": "Quel court ?",
+    "noCourt": "Aucun court libre",
+    "courtTaken": "{{court}} a déjà un match appelé ou en cours. Un court n’accepte qu’un appel à la fois.",
+    "finishing": "Bientôt terminé",
+    "aboutMinutes": "Environ {{minutes}} min",
     "stats": {
-      "title": "__TODO__",
-      "completed": "__TODO__",
-      "remaining": "__TODO__",
-      "onCourt": "__TODO__",
-      "liveScores": "__TODO__",
-      "ofLive": "__TODO__",
-      "averageMatch": "__TODO__",
-      "minutes": "__TODO__"
+      "title": "Aujourd’hui",
+      "completed": "Terminés",
+      "remaining": "Restants",
+      "onCourt": "Sur le court",
+      "liveScores": "Scores en direct",
+      "ofLive": "{{covered}} sur {{live}}",
+      "averageMatch": "Durée moyenne",
+      "minutes": "{{minutes}} min"
     }
   }
 }
