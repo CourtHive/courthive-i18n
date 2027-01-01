@@ -1519,6 +1519,9 @@
       "lastUpdated": "Last updated {{time}}.",
       "retry": "Retry"
     },
+    "layout": "Layout",
+    "layoutCards": "Cards",
+    "layoutTiles": "Tiles",
     "callBlockedNowOccupied": "{{court}} has a match in its Now slot. Call the next one once that match is finished or uncalled.",
     "revealHiddenOnNewHint": "Show a hidden court when a match is added to it"
   },
@@ -4498,7 +4501,8 @@
     "policies": "Policies",
     "tournamentAccess": "Tournament Access",
     "verifyEmail": "Verify Email",
-    "resetPassword": "Reset Password"
+    "resetPassword": "Reset Password",
+    "publicTournaments": "Public tournaments"
   },
   "hero": {
     "events_one": "{{count}} event",
@@ -4506,7 +4510,12 @@
     "entries_one": "{{count}} entry",
     "entries_other": "{{count}} entries",
     "venues_one": "{{count}} venue",
-    "venues_other": "{{count}} venues"
+    "venues_other": "{{count}} venues",
+    "status": {
+      "upcoming": "Upcoming",
+      "live": "In progress",
+      "finished": "Finished"
+    }
   },
   "venuePanel": {
     "title": "Venue & Courts",
@@ -5937,6 +5946,18 @@
   },
   "draw": {
     "deletedByAnother": "The draw you were viewing was removed by another user."
+  },
+  "publicTournaments": {
+    "heading": "Public tournaments",
+    "openPublic": "Open the public site",
+    "opensInNewTab": "Opens in a new tab",
+    "loading": "Loading public tournaments…",
+    "inProgress": "In progress today",
+    "upcoming": "Starting in the next {{days}} days",
+    "noneInProgress": "No published tournament is in progress today. Publish one in TMX to list it here.",
+    "noneUpcoming": "No published tournament starts in the next {{days}} days.",
+    "failed": "Could not load public tournaments. The search service may be unavailable.",
+    "retry": "Retry"
   },
   "queue": {
     "columns": {

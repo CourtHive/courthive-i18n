@@ -1585,6 +1585,9 @@
       "lastUpdated": "Naposledy aktualizováno {{time}}.",
       "retry": "Zkusit znovu"
     },
+    "layout": "__TODO__",
+    "layoutCards": "__TODO__",
+    "layoutTiles": "__TODO__",
     "callBlockedNowOccupied": "__TODO__",
     "revealHiddenOnNewHint": "__TODO__"
   },
@@ -4632,7 +4635,8 @@
     "policies": "Zásady",
     "tournamentAccess": "Přístup k turnaji",
     "verifyEmail": "Ověřit e-mail",
-    "resetPassword": "Obnovit heslo"
+    "resetPassword": "Obnovit heslo",
+    "publicTournaments": "__TODO__"
   },
   "hero": {
     "events_one": "{{count}} soutěž",
@@ -4646,7 +4650,12 @@
     "venues_one": "{{count}} místo konání",
     "venues_other": "{{count}} míst konání",
     "venues_few": "{{count}} místa konání",
-    "venues_many": "{{count}} místa konání"
+    "venues_many": "{{count}} místa konání",
+    "status": {
+      "upcoming": "__TODO__",
+      "live": "__TODO__",
+      "finished": "__TODO__"
+    }
   },
   "venuePanel": {
     "title": "Místo konání a kurty",
@@ -6125,6 +6134,18 @@
   },
   "draw": {
     "deletedByAnother": "Pavouka, kterého jste prohlíželi, odstranil jiný uživatel."
+  },
+  "publicTournaments": {
+    "heading": "__TODO__",
+    "openPublic": "__TODO__",
+    "opensInNewTab": "__TODO__",
+    "loading": "__TODO__",
+    "inProgress": "__TODO__",
+    "upcoming": "__TODO__",
+    "noneInProgress": "__TODO__",
+    "noneUpcoming": "__TODO__",
+    "failed": "__TODO__",
+    "retry": "__TODO__"
   },
   "queue": {
     "columns": {

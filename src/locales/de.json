@@ -1343,6 +1343,9 @@
       "lastUpdated": "Zuletzt aktualisiert {{time}}.",
       "retry": "Erneut versuchen"
     },
+    "layout": "__TODO__",
+    "layoutCards": "__TODO__",
+    "layoutTiles": "__TODO__",
     "callBlockedNowOccupied": "__TODO__",
     "revealHiddenOnNewHint": "__TODO__"
   },
@@ -4498,7 +4501,8 @@
     "policies": "Richtlinien",
     "tournamentAccess": "Turnierzugriff",
     "verifyEmail": "E-Mail bestätigen",
-    "resetPassword": "Passwort zurücksetzen"
+    "resetPassword": "Passwort zurücksetzen",
+    "publicTournaments": "__TODO__"
   },
   "hero": {
     "events_one": "{{count}} Bewerb",
@@ -4506,7 +4510,12 @@
     "entries_one": "{{count}} Meldung",
     "entries_other": "{{count}} Meldungen",
     "venues_one": "{{count}} Anlage",
-    "venues_other": "{{count}} Anlagen"
+    "venues_other": "{{count}} Anlagen",
+    "status": {
+      "upcoming": "__TODO__",
+      "live": "__TODO__",
+      "finished": "__TODO__"
+    }
   },
   "venuePanel": {
     "title": "Anlage & Plätze",
@@ -5937,6 +5946,18 @@
   },
   "draw": {
     "deletedByAnother": "Die angezeigte Auslosung wurde von einem anderen Benutzer entfernt."
+  },
+  "publicTournaments": {
+    "heading": "__TODO__",
+    "openPublic": "__TODO__",
+    "opensInNewTab": "__TODO__",
+    "loading": "__TODO__",
+    "inProgress": "__TODO__",
+    "upcoming": "__TODO__",
+    "noneInProgress": "__TODO__",
+    "noneUpcoming": "__TODO__",
+    "failed": "__TODO__",
+    "retry": "__TODO__"
   },
   "queue": {
     "columns": {

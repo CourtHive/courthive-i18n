@@ -1376,6 +1376,9 @@
       "lastUpdated": "Dernière mise à jour {{time}}.",
       "retry": "Réessayer"
     },
+    "layout": "__TODO__",
+    "layoutCards": "__TODO__",
+    "layoutTiles": "__TODO__",
     "callBlockedNowOccupied": "__TODO__",
     "revealHiddenOnNewHint": "__TODO__"
   },
@@ -4565,7 +4568,8 @@
     "policies": "Politiques",
     "tournamentAccess": "Accès au tournoi",
     "verifyEmail": "Vérifier l’e-mail",
-    "resetPassword": "Réinitialiser le mot de passe"
+    "resetPassword": "Réinitialiser le mot de passe",
+    "publicTournaments": "__TODO__"
   },
   "hero": {
     "events_one": "{{count}} épreuve",
@@ -4576,7 +4580,12 @@
     "entries_many": "{{count}} inscriptions",
     "venues_one": "{{count}} site",
     "venues_other": "{{count}} sites",
-    "venues_many": "{{count}} sites"
+    "venues_many": "{{count}} sites",
+    "status": {
+      "upcoming": "__TODO__",
+      "live": "__TODO__",
+      "finished": "__TODO__"
+    }
   },
   "venuePanel": {
     "title": "Site et courts",
@@ -6031,6 +6040,18 @@
   },
   "draw": {
     "deletedByAnother": "Le tableau que vous consultiez a été supprimé par un autre utilisateur."
+  },
+  "publicTournaments": {
+    "heading": "__TODO__",
+    "openPublic": "__TODO__",
+    "opensInNewTab": "__TODO__",
+    "loading": "__TODO__",
+    "inProgress": "__TODO__",
+    "upcoming": "__TODO__",
+    "noneInProgress": "__TODO__",
+    "noneUpcoming": "__TODO__",
+    "failed": "__TODO__",
+    "retry": "__TODO__"
   },
   "queue": {
     "columns": {

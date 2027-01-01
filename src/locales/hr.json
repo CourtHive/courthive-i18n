@@ -1552,6 +1552,9 @@
       "lastUpdated": "Zadnje ažuriranje {{time}}.",
       "retry": "Pokušaj ponovno"
     },
+    "layout": "__TODO__",
+    "layoutCards": "__TODO__",
+    "layoutTiles": "__TODO__",
     "callBlockedNowOccupied": "__TODO__",
     "revealHiddenOnNewHint": "__TODO__"
   },
@@ -4565,7 +4568,8 @@
     "policies": "Pravila",
     "tournamentAccess": "Pristup turniru",
     "verifyEmail": "Potvrdi e-mail",
-    "resetPassword": "Poništi lozinku"
+    "resetPassword": "Poništi lozinku",
+    "publicTournaments": "__TODO__"
   },
   "hero": {
     "events_one": "{{count}} natjecanje",
@@ -4576,7 +4580,12 @@
     "entries_few": "{{count}} prijave",
     "venues_one": "{{count}} lokacija",
     "venues_other": "{{count}} lokacija",
-    "venues_few": "{{count}} lokacije"
+    "venues_few": "{{count}} lokacije",
+    "status": {
+      "upcoming": "__TODO__",
+      "live": "__TODO__",
+      "finished": "__TODO__"
+    }
   },
   "venuePanel": {
     "title": "Lokacija i tereni",
@@ -6031,6 +6040,18 @@
   },
   "draw": {
     "deletedByAnother": "Ždrijeb koji ste pregledavali uklonio je drugi korisnik."
+  },
+  "publicTournaments": {
+    "heading": "__TODO__",
+    "openPublic": "__TODO__",
+    "opensInNewTab": "__TODO__",
+    "loading": "__TODO__",
+    "inProgress": "__TODO__",
+    "upcoming": "__TODO__",
+    "noneInProgress": "__TODO__",
+    "noneUpcoming": "__TODO__",
+    "failed": "__TODO__",
+    "retry": "__TODO__"
   },
   "queue": {
     "columns": {
