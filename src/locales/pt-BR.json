@@ -1324,12 +1324,12 @@
         "match": "Partida",
         "status": "Chamada"
       },
-      "noCallTimes_one": "__TODO__",
-      "noCallTimes_many": "__TODO__",
-      "noCallTimes_other": "__TODO__",
-      "uncalledCount_one": "__TODO__",
-      "uncalledCount_many": "__TODO__",
-      "uncalledCount_other": "__TODO__"
+      "noCallTimes_one": "{{count}} disputada · nenhum horário de chamada registrado",
+      "noCallTimes_many": "{{count}} de partidas disputadas · nenhum horário de chamada registrado",
+      "noCallTimes_other": "{{count}} disputadas · nenhum horário de chamada registrado",
+      "uncalledCount_one": "{{count}} disputada sem horário de chamada",
+      "uncalledCount_many": "{{count}} de partidas disputadas sem horário de chamada",
+      "uncalledCount_other": "{{count}} disputadas sem horário de chamada"
     },
     "showCourtsWithNew_one": "Mostrar a quadra com uma nova partida",
     "showCourtsWithNew_many": "Mostrar as {{count}} quadras com novas partidas",
@@ -1340,7 +1340,7 @@
     "newOnHiddenCourts_one": "{{count}} partida adicionada em uma quadra oculta",
     "newOnHiddenCourts_many": "{{count}} partidas adicionadas em quadras ocultas",
     "newOnHiddenCourts_other": "{{count}} partidas adicionadas em quadras ocultas",
-    "revealHiddenOnNew": "__STALE__Mostrar uma quadra oculta quando uma partida for adicionada a ela",
+    "revealHiddenOnNew": "Mostrar quadra ao receber partida",
     "sendMatchUp": "Enviar {{matchUp}} para a quadra",
     "courtQueue": "Fila",
     "noSendCourts": "Nenhuma quadra disponível",
@@ -1359,7 +1359,7 @@
       "tbd": "A definir",
       "bye": "BYE",
       "winner": "vencedor",
-      "byeReserved": "__TODO__"
+      "byeReserved": "BYE — Quadra reservada"
     },
     "previousCourt": "Quadra anterior",
     "nextCourt": "Próxima quadra",
@@ -1376,11 +1376,11 @@
       "lastUpdated": "Última atualização {{time}}.",
       "retry": "Tentar novamente"
     },
-    "layout": "__TODO__",
-    "layoutCards": "__TODO__",
-    "layoutTiles": "__TODO__",
-    "callBlockedNowOccupied": "__TODO__",
-    "revealHiddenOnNewHint": "__TODO__"
+    "layout": "Layout",
+    "layoutCards": "Cartões",
+    "layoutTiles": "Blocos",
+    "callBlockedNowOccupied": "{{court}} tem uma partida na faixa Agora. Chame a próxima quando essa partida terminar ou tiver a chamada cancelada.",
+    "revealHiddenOnNewHint": "Mostrar uma quadra oculta quando uma partida for adicionada a ela"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "Obscenidade Audível",
@@ -1432,9 +1432,9 @@
     "continueAndUnschedule": "Continuar e desagendar",
     "noScore": "sem placar",
     "returnToEvent": "Voltar ao evento",
-    "decreaseValue": "__TODO__",
-    "increaseValue": "__TODO__",
-    "clearSearch": "__TODO__"
+    "decreaseValue": "Diminuir {{label}}",
+    "increaseValue": "Aumentar {{label}}",
+    "clearSearch": "Limpar busca"
   },
   "modals": {
     "deleteEvents": {
@@ -2680,12 +2680,12 @@
     "scheduleCleared_many": "{{count}} partidas removidas",
     "scheduleCleared_other": "{{count}} partidas removidas",
     "blocking": {
-      "clear": "__TODO__",
-      "correction": "__TODO__",
-      "feedEligibility": "__TODO__",
-      "other": "__TODO__",
-      "laterMatch": "__TODO__",
-      "show": "__TODO__"
+      "clear": "Este resultado não pode ser limpo: {{matchUp}} depende dele. Limpe essa partida primeiro.",
+      "correction": "Este resultado não pode ser alterado: {{matchUp}} depende dele. Limpe essa partida primeiro.",
+      "feedEligibility": "Esta alteração mudaria quem foi encaminhado para {{matchUp}}, que já tem um resultado. Limpe essa partida primeiro.",
+      "other": "{{matchUp}} depende deste resultado. Limpe essa partida primeiro.",
+      "laterMatch": "uma partida posterior",
+      "show": "Mostrar partida"
     }
   },
   "loginMenu": {
@@ -3496,9 +3496,9 @@
     "dateEmbargoButton": "Definir um horário de liberação para {{date}}",
     "dateEmbargoTitle": "Horário de liberação para {{date}}",
     "dateEmbargoPending": "Retido até {{when}}",
-    "togglePublished": "__TODO__",
-    "toggleUnpublished": "__TODO__",
-    "openPublicPage": "__TODO__"
+    "togglePublished": "{{name}}: publicado. Despublicar",
+    "toggleUnpublished": "{{name}}: não publicado. Publicar",
+    "openPublicPage": "Abrir a página pública de {{name}}"
   },
   "cal": "Calendário",
   "tpl": "Modelos",
@@ -4421,7 +4421,7 @@
       "verified": "VERIFICADO",
       "nominated": "NOMEADO",
       "scorekeeper": "MARCADOR",
-      "provider": "__TODO__"
+      "provider": "FEED DO PROVEDOR"
     },
     "reason": {
       "signInRequired": "Login necessário para ser nomeado",
@@ -4445,7 +4445,7 @@
       "crowdTrusted_one": "{{count}} marcador do público, promovido — o placar dele é exibido ao vivo. Clique para revisar",
       "crowdTrusted_other": "{{count}} marcadores do público, um promovido — o placar dele é exibido ao vivo. Clique para revisar",
       "crowdTrusted_many": "{{count}} marcadores do público, um promovido — o placar dele é exibido ao vivo. Clique para revisar",
-      "lastReported": "__TODO__"
+      "lastReported": "Último registro em {{time}} (horário do local). Placar não oficial."
     },
     "accept": "Aceitar",
     "nominateScorekeeper": "Indicar marcador",
@@ -4453,14 +4453,14 @@
     "approveScorekeeper": "Aprovar como marcador",
     "removeScorekeeperApproval": "Remover a aprovação do marcador",
     "live": "AO VIVO",
-    "autoPromote": "__TODO__",
-    "autoPromoteHint": "__TODO__",
-    "savingPolicy": "__TODO__",
-    "policySaved": "__TODO__",
-    "policyUnavailable": "__TODO__",
-    "retryPolicy": "__TODO__",
-    "earlier": "__TODO__",
-    "lastReported": "__TODO__"
+    "autoPromote": "Promover automaticamente os feeds do provedor",
+    "autoPromoteHint": "Compartilhar os placares atuais e novos do provedor deste torneio com as telas ao vivo. As escolhas manuais continuam valendo. Os resultados oficiais não mudam.",
+    "savingPolicy": "Salvando…",
+    "policySaved": "Salvo para este torneio.",
+    "policyUnavailable": "Não foi possível confirmar esta configuração. Recarregue-a para verificar.",
+    "retryPolicy": "Recarregar configuração",
+    "earlier": "Anterior",
+    "lastReported": "Último registro"
   },
   "providerSetup": {
     "wizardTitle": "Configure seu provedor",
@@ -4569,7 +4569,7 @@
     "tournamentAccess": "Acesso ao torneio",
     "verifyEmail": "Verificar email",
     "resetPassword": "Redefinir senha",
-    "publicTournaments": "__TODO__"
+    "publicTournaments": "Torneios públicos"
   },
   "hero": {
     "events_one": "{{count}} evento",
@@ -4582,9 +4582,9 @@
     "venues_other": "{{count}} locais",
     "venues_many": "{{count}} locais",
     "status": {
-      "upcoming": "__TODO__",
-      "live": "__TODO__",
-      "finished": "__TODO__"
+      "upcoming": "Em breve",
+      "live": "Em andamento",
+      "finished": "Encerrado"
     }
   },
   "venuePanel": {
@@ -4746,7 +4746,7 @@
       "courtUnassigned": "Quadra não atribuída",
       "present": "Check-in feito",
       "noParticipants": "Não há participantes disponíveis para check-in.",
-      "checkOutLocked": "__STALE__O check-out não está disponível depois que o jogo começou ou um placar foi registrado.",
+      "checkOutLocked": "O check-out não está disponível depois que a partida foi chamada, começou ou tem um placar registrado.",
       "readOnly": "Alterações de check-in não estão disponíveis para esta partida."
     }
   },
@@ -5486,23 +5486,23 @@
     "allData": "Limpar todos os dados de programação",
     "nothingInScope": "Nenhuma partida a limpar neste escopo.",
     "nothingVisible": "Nada programado nas quadras visíveis.",
-    "dayUnplaced": "__TODO__",
-    "dayUnplayed": "__TODO__",
-    "dayUnplacedSummary_one": "__TODO__",
-    "dayUnplacedSummary_many": "__TODO__",
-    "dayUnplacedSummary_other": "__TODO__",
-    "dayUnplayedSummary_one": "__TODO__",
-    "dayUnplayedSummary_many": "__TODO__",
-    "dayUnplayedSummary_other": "__TODO__",
-    "exitBulkMode": "__TODO__",
-    "listedTitle": "__TODO__",
-    "listedTip": "__TODO__",
-    "listedSummary_one": "__TODO__",
-    "listedSummary_many": "__TODO__",
-    "listedSummary_other": "__TODO__",
-    "listedKept_one": "__TODO__",
-    "listedKept_many": "__TODO__",
-    "listedKept_other": "__TODO__"
+    "dayUnplaced": "Limpar as sem quadra deste dia",
+    "dayUnplayed": "Limpar as não disputadas deste dia",
+    "dayUnplacedSummary_one": "Devolverá para Não agendados {{count}} partida com data de {{date}}, mas sem quadra. Partidas em quadras, em andamento ou concluídas não são alteradas.",
+    "dayUnplacedSummary_many": "Devolverá para Não agendados {{count}} de partidas com data de {{date}}, mas sem quadra. Partidas em quadras, em andamento ou concluídas não são alteradas.",
+    "dayUnplacedSummary_other": "Devolverá para Não agendados {{count}} partidas com data de {{date}}, mas sem quadra. Partidas em quadras, em andamento ou concluídas não são alteradas.",
+    "dayUnplayedSummary_one": "Limpará {{count}} partida de {{date}} que ainda não começou, com ou sem quadra. Partidas em andamento ou concluídas são mantidas.",
+    "dayUnplayedSummary_many": "Limpará {{count}} de partidas de {{date}} que ainda não começaram, com ou sem quadra. Partidas em andamento ou concluídas são mantidas.",
+    "dayUnplayedSummary_other": "Limpará {{count}} partidas de {{date}} que ainda não começaram, com ou sem quadra. Partidas em andamento ou concluídas são mantidas.",
+    "exitBulkMode": "Saia do modo em massa para usar as ações de limpeza",
+    "listedTitle": "Limpar as partidas listadas",
+    "listedTip": "Devolver para Não agendados as partidas listadas que ainda não começaram",
+    "listedSummary_one": "Devolverá para Não agendados {{count}} partida listada com data de {{date}}.",
+    "listedSummary_many": "Devolverá para Não agendados {{count}} de partidas listadas com data de {{date}}.",
+    "listedSummary_other": "Devolverá para Não agendados {{count}} partidas listadas com data de {{date}}.",
+    "listedKept_one": "{{count}} partida listada está em andamento ou concluída e mantém sua programação.",
+    "listedKept_many": "{{count}} de partidas listadas estão em andamento ou concluídas e mantêm sua programação.",
+    "listedKept_other": "{{count}} partidas listadas estão em andamento ou concluídas e mantêm sua programação."
   },
   "gridActions": {
     "minWidth": "Largura mín.",
@@ -5539,8 +5539,8 @@
     "plan": "Plano",
     "discardChanges": "Descartar as alterações não salvas?",
     "discard": "Descartar",
-    "queue": "__TODO__",
-    "queueTodayOnly": "__TODO__"
+    "queue": "Fila",
+    "queueTodayOnly": "A Fila mostra apenas hoje"
   },
   "linkedTournaments": {
     "intro": "Torneios que compartilham esta instalação. Vinculá-los faz com que suas programações considerem umas às outras nas quadras compartilhadas.",
@@ -5554,7 +5554,7 @@
     "desktopNotifications": " Notificações da área de trabalho",
     "serverUrl": "URL do servidor",
     "workOffline": " Trabalhar offline",
-    "scheduleQueue": "__TODO__"
+    "scheduleQueue": "Fila de programação"
   },
   "venueDetail": {
     "noCourts": "Ainda não há quadras neste local.",
@@ -5585,7 +5585,7 @@
     "outOfDate": "Desatualizado",
     "outOfDateSince": "Desatualizado · atualizado às {{time}}",
     "outOfDateAction": "Esta cópia está atrás do servidor. Clique para carregar a versão mais recente.",
-    "loadLatest": "__TODO__"
+    "loadLatest": "Carregar as alterações mais recentes do servidor"
   },
   "mutationPrompts": {
     "modify": "Modificar?",
@@ -6042,59 +6042,59 @@
     "deletedByAnother": "A chave que você estava vendo foi removida por outro usuário."
   },
   "publicTournaments": {
-    "heading": "__TODO__",
-    "openPublic": "__TODO__",
-    "opensInNewTab": "__TODO__",
-    "loading": "__TODO__",
-    "inProgress": "__TODO__",
-    "upcoming": "__TODO__",
-    "noneInProgress": "__TODO__",
-    "noneUpcoming": "__TODO__",
-    "failed": "__TODO__",
-    "retry": "__TODO__"
+    "heading": "Torneios públicos",
+    "openPublic": "Abrir o site público",
+    "opensInNewTab": "Abre em uma nova aba",
+    "loading": "Carregando torneios públicos…",
+    "inProgress": "Em andamento hoje",
+    "upcoming": "Começam nos próximos {{days}} dias",
+    "noneInProgress": "Nenhum torneio publicado está em andamento hoje. Publique um no TMX para listá-lo aqui.",
+    "noneUpcoming": "Nenhum torneio publicado começa nos próximos {{days}} dias.",
+    "failed": "Não foi possível carregar os torneios públicos. O serviço de busca pode estar indisponível.",
+    "retry": "Tentar novamente"
   },
   "queue": {
     "columns": {
-      "waiting": "__TODO__",
-      "onCourt": "__TODO__",
-      "completed": "__TODO__"
+      "waiting": "Aguardando",
+      "onCourt": "Em quadra",
+      "completed": "Concluídas"
     },
     "sorts": {
-      "court": "__TODO__",
-      "finishingNext": "__TODO__",
-      "finish": "__TODO__",
-      "competitiveness": "__TODO__"
+      "court": "Por quadra",
+      "finishingNext": "Próximas a terminar",
+      "finish": "Ordem de término",
+      "competitiveness": "Competitividade"
     },
     "actions": {
-      "score": "__TODO__",
-      "call": "__TODO__",
-      "court": "__TODO__",
-      "uncall": "__TODO__",
-      "moveUp": "__TODO__",
-      "moveDown": "__TODO__"
+      "score": "Placar",
+      "call": "Chamar",
+      "court": "Quadra",
+      "uncall": "Cancelar chamada",
+      "moveUp": "Mover para cima",
+      "moveDown": "Mover para baixo"
     },
-    "unassigned": "__TODO__",
-    "empty": "__TODO__",
-    "sort": "__TODO__",
-    "columnSwitch": "__TODO__",
-    "changed": "__TODO__",
-    "showPanel": "__TODO__",
-    "hidePanel": "__TODO__",
-    "forCourt": "__TODO__",
-    "pickCourt": "__TODO__",
-    "noCourt": "__TODO__",
-    "courtTaken": "__TODO__",
-    "finishing": "__TODO__",
-    "aboutMinutes": "__TODO__",
+    "unassigned": "Sem quadra",
+    "empty": "Nada aqui",
+    "sort": "Ordenar",
+    "columnSwitch": "Colunas da fila",
+    "changed": "com alterações",
+    "showPanel": "Mostrar painel",
+    "hidePanel": "Ocultar painel",
+    "forCourt": "Para {{court}}",
+    "pickCourt": "Qual quadra?",
+    "noCourt": "Nenhuma quadra livre",
+    "courtTaken": "{{court}} já tem uma partida chamada ou em jogo. Cada quadra recebe uma chamada por vez.",
+    "finishing": "Terminando",
+    "aboutMinutes": "Cerca de {{minutes}} min",
     "stats": {
-      "title": "__TODO__",
-      "completed": "__TODO__",
-      "remaining": "__TODO__",
-      "onCourt": "__TODO__",
-      "liveScores": "__TODO__",
-      "ofLive": "__TODO__",
-      "averageMatch": "__TODO__",
-      "minutes": "__TODO__"
+      "title": "Hoje",
+      "completed": "Concluídas",
+      "remaining": "Restantes",
+      "onCourt": "Em quadra",
+      "liveScores": "Placares ao vivo",
+      "ofLive": "{{covered}} de {{live}}",
+      "averageMatch": "Média por partida",
+      "minutes": "{{minutes}} min"
     }
   }
 }

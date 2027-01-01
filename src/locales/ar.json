@@ -1402,18 +1402,18 @@
         "match": "المباراة",
         "status": "النداء"
       },
-      "noCallTimes_zero": "__TODO__",
-      "noCallTimes_one": "__TODO__",
-      "noCallTimes_two": "__TODO__",
-      "noCallTimes_few": "__TODO__",
-      "noCallTimes_many": "__TODO__",
-      "noCallTimes_other": "__TODO__",
-      "uncalledCount_zero": "__TODO__",
-      "uncalledCount_one": "__TODO__",
-      "uncalledCount_two": "__TODO__",
-      "uncalledCount_few": "__TODO__",
-      "uncalledCount_many": "__TODO__",
-      "uncalledCount_other": "__TODO__"
+      "noCallTimes_zero": "لُعبت {{count}} مباريات · لم تُسجَّل أوقات نداء",
+      "noCallTimes_one": "لُعبت {{count}} مباراة · لم تُسجَّل أوقات نداء",
+      "noCallTimes_two": "لُعبت {{count}} مباراتان · لم تُسجَّل أوقات نداء",
+      "noCallTimes_few": "لُعبت {{count}} مباريات · لم تُسجَّل أوقات نداء",
+      "noCallTimes_many": "لُعبت {{count}} مباراة · لم تُسجَّل أوقات نداء",
+      "noCallTimes_other": "لُعبت {{count}} مباراة · لم تُسجَّل أوقات نداء",
+      "uncalledCount_zero": "لُعبت {{count}} مباريات دون وقت نداء",
+      "uncalledCount_one": "لُعبت {{count}} مباراة دون وقت نداء",
+      "uncalledCount_two": "لُعبت {{count}} مباراتان دون وقت نداء",
+      "uncalledCount_few": "لُعبت {{count}} مباريات دون وقت نداء",
+      "uncalledCount_many": "لُعبت {{count}} مباراة دون وقت نداء",
+      "uncalledCount_other": "لُعبت {{count}} مباراة دون وقت نداء"
     },
     "showCourtsWithNew_zero": "عرض الملاعب الـ {{count}} التي بها مباريات جديدة",
     "showCourtsWithNew_one": "عرض الملعب الذي به مباراة جديدة",
@@ -1433,7 +1433,7 @@
     "newOnHiddenCourts_few": "أُضيفت {{count}} مباريات على ملاعب مخفية",
     "newOnHiddenCourts_many": "أُضيفت {{count}} مباراة على ملاعب مخفية",
     "newOnHiddenCourts_other": "أُضيفت {{count}} مباراة على ملاعب مخفية",
-    "revealHiddenOnNew": "__STALE__إظهار الملعب المخفي عند إضافة مباراة إليه",
+    "revealHiddenOnNew": "إظهار الملعب عند إضافة مباراة",
     "sendMatchUp": "إرسال {{matchUp}} إلى ملعب",
     "courtQueue": "قائمة الانتظار",
     "noSendCourts": "لا توجد ملاعب متاحة",
@@ -1452,7 +1452,7 @@
       "tbd": "يُحدد لاحقًا",
       "bye": "BYE",
       "winner": "الفائز",
-      "byeReserved": "__TODO__"
+      "byeReserved": "BYE — الملعب محجوز"
     },
     "previousCourt": "الملعب السابق",
     "nextCourt": "الملعب التالي",
@@ -1475,11 +1475,11 @@
       "lastUpdated": "آخر تحديث {{time}}.",
       "retry": "إعادة المحاولة"
     },
-    "layout": "__TODO__",
-    "layoutCards": "__TODO__",
-    "layoutTiles": "__TODO__",
-    "callBlockedNowOccupied": "__TODO__",
-    "revealHiddenOnNewHint": "__TODO__"
+    "layout": "التخطيط",
+    "layoutCards": "بطاقات",
+    "layoutTiles": "بلاطات",
+    "callBlockedNowOccupied": "توجد مباراة في فترة «الآن» على {{court}}. نادِ على المباراة التالية بعد انتهاء تلك المباراة أو إلغاء النداء عليها.",
+    "revealHiddenOnNewHint": "إظهار الملعب المخفي عند إضافة مباراة إليه"
   },
   "penalties": {
     "AUDIBLE_OBSCENITY": "سباب مسموع",
@@ -1531,9 +1531,9 @@
     "continueAndUnschedule": "المتابعة وإلغاء الجدولة",
     "noScore": "لا توجد نتيجة",
     "returnToEvent": "العودة إلى الحدث",
-    "decreaseValue": "__TODO__",
-    "increaseValue": "__TODO__",
-    "clearSearch": "__TODO__"
+    "decreaseValue": "تقليل {{label}}",
+    "increaseValue": "زيادة {{label}}",
+    "clearSearch": "مسح البحث"
   },
   "modals": {
     "deleteEvents": {
@@ -2836,12 +2836,12 @@
     "scheduleCleared_many": "تمت إزالة {{count}} مباراة",
     "scheduleCleared_other": "تمت إزالة {{count}} مباراة",
     "blocking": {
-      "clear": "__TODO__",
-      "correction": "__TODO__",
-      "feedEligibility": "__TODO__",
-      "other": "__TODO__",
-      "laterMatch": "__TODO__",
-      "show": "__TODO__"
+      "clear": "لا يمكن مسح هذه النتيجة: تعتمد عليها {{matchUp}}. امسح تلك المباراة أولًا.",
+      "correction": "لا يمكن تغيير هذه النتيجة: تعتمد عليها {{matchUp}}. امسح تلك المباراة أولًا.",
+      "feedEligibility": "سيغيّر هذا التعديل من تأهّل إلى {{matchUp}}، ولها نتيجة بالفعل. امسح تلك المباراة أولًا.",
+      "other": "تعتمد {{matchUp}} على هذه النتيجة. امسح تلك المباراة أولًا.",
+      "laterMatch": "مباراة لاحقة",
+      "show": "عرض المباراة"
     }
   },
   "loginMenu": {
@@ -3679,9 +3679,9 @@
     "dateEmbargoButton": "تعيين وقت النشر لـ {{date}}",
     "dateEmbargoTitle": "وقت النشر لـ {{date}}",
     "dateEmbargoPending": "محجوب حتى {{when}}",
-    "togglePublished": "__TODO__",
-    "toggleUnpublished": "__TODO__",
-    "openPublicPage": "__TODO__"
+    "togglePublished": "{{name}}: تم النشر. إلغاء النشر",
+    "toggleUnpublished": "{{name}}: لم يتم النشر. نشر",
+    "openPublicPage": "فتح الصفحة العامة لـ {{name}}"
   },
   "cal": "التقويم",
   "tpl": "القوالب",
@@ -4616,7 +4616,7 @@
       "verified": "مُوثَّق",
       "nominated": "مُرشَّح",
       "scorekeeper": "مسجّل النتائج",
-      "provider": "__TODO__"
+      "provider": "تغذية المزوّد"
     },
     "reason": {
       "signInRequired": "تسجيل الدخول مطلوب للترشيح",
@@ -4646,7 +4646,7 @@
       "crowdTrusted_two": "مسجّلو نتائج من الجمهور: {{count}}، تمت ترقية أحدهم — تُعرض نتيجته مباشرة. انقر للمراجعة",
       "crowdTrusted_few": "مسجّلو نتائج من الجمهور: {{count}}، تمت ترقية أحدهم — تُعرض نتيجته مباشرة. انقر للمراجعة",
       "crowdTrusted_many": "مسجّلو نتائج من الجمهور: {{count}}، تمت ترقية أحدهم — تُعرض نتيجته مباشرة. انقر للمراجعة",
-      "lastReported": "__TODO__"
+      "lastReported": "آخر إبلاغ في {{time}} (بتوقيت المكان). نتيجة غير رسمية."
     },
     "accept": "قبول",
     "nominateScorekeeper": "ترشيح مسجّل للنتائج",
@@ -4654,14 +4654,14 @@
     "approveScorekeeper": "اعتماده مسجّلاً للنتائج",
     "removeScorekeeperApproval": "سحب اعتماد مسجّل النتائج",
     "live": "مباشر",
-    "autoPromote": "__TODO__",
-    "autoPromoteHint": "__TODO__",
-    "savingPolicy": "__TODO__",
-    "policySaved": "__TODO__",
-    "policyUnavailable": "__TODO__",
-    "retryPolicy": "__TODO__",
-    "earlier": "__TODO__",
-    "lastReported": "__TODO__"
+    "autoPromote": "ترقية تغذية المزوّد تلقائيًا",
+    "autoPromoteHint": "مشاركة النتائج الحالية والجديدة من مزوّد هذه البطولة مع شاشات العرض المباشر. تظل الاختيارات اليدوية سارية. لا تتغير النتائج الرسمية.",
+    "savingPolicy": "جارٍ الحفظ…",
+    "policySaved": "تم الحفظ لهذه البطولة.",
+    "policyUnavailable": "تعذّر تأكيد هذا الإعداد. أعد تحميله للتحقق.",
+    "retryPolicy": "إعادة تحميل الإعداد",
+    "earlier": "سابقًا",
+    "lastReported": "آخر إبلاغ"
   },
   "providerSetup": {
     "wizardTitle": "أعدّ مزوّدك",
@@ -4770,7 +4770,7 @@
     "tournamentAccess": "صلاحية البطولة",
     "verifyEmail": "تأكيد البريد الإلكتروني",
     "resetPassword": "إعادة تعيين كلمة المرور",
-    "publicTournaments": "__TODO__"
+    "publicTournaments": "البطولات العامة"
   },
   "hero": {
     "events_one": "{{count}} حدث",
@@ -4792,9 +4792,9 @@
     "venues_few": "{{count}} أماكن",
     "venues_many": "{{count}} مكانًا",
     "status": {
-      "upcoming": "__TODO__",
-      "live": "__TODO__",
-      "finished": "__TODO__"
+      "upcoming": "قادمة",
+      "live": "قيد التقدم",
+      "finished": "منتهية"
     }
   },
   "venuePanel": {
@@ -4971,7 +4971,7 @@
       "courtUnassigned": "لم يُحدد الملعب",
       "present": "سجّل الحضور",
       "noParticipants": "لا يوجد مشاركون متاحون لتسجيل الحضور.",
-      "checkOutLocked": "__STALE__لا يمكن إلغاء تسجيل الحضور بعد بدء اللعب أو تسجيل نتيجة.",
+      "checkOutLocked": "لا يمكن إلغاء تسجيل الحضور بعد النداء على المباراة أو بدئها أو تسجيل نتيجة لها.",
       "readOnly": "لا يمكن تغيير تسجيل الحضور لهذه المباراة."
     }
   },
@@ -5744,35 +5744,35 @@
     "allData": "مسح جميع بيانات الجدول",
     "nothingInScope": "لا توجد مباريات لمسحها ضمن هذا النطاق.",
     "nothingVisible": "لا شيء مجدول على الملاعب الظاهرة.",
-    "dayUnplaced": "__TODO__",
-    "dayUnplayed": "__TODO__",
-    "dayUnplacedSummary_zero": "__TODO__",
-    "dayUnplacedSummary_one": "__TODO__",
-    "dayUnplacedSummary_two": "__TODO__",
-    "dayUnplacedSummary_few": "__TODO__",
-    "dayUnplacedSummary_many": "__TODO__",
-    "dayUnplacedSummary_other": "__TODO__",
-    "dayUnplayedSummary_zero": "__TODO__",
-    "dayUnplayedSummary_one": "__TODO__",
-    "dayUnplayedSummary_two": "__TODO__",
-    "dayUnplayedSummary_few": "__TODO__",
-    "dayUnplayedSummary_many": "__TODO__",
-    "dayUnplayedSummary_other": "__TODO__",
-    "exitBulkMode": "__TODO__",
-    "listedTitle": "__TODO__",
-    "listedTip": "__TODO__",
-    "listedSummary_zero": "__TODO__",
-    "listedSummary_one": "__TODO__",
-    "listedSummary_two": "__TODO__",
-    "listedSummary_few": "__TODO__",
-    "listedSummary_many": "__TODO__",
-    "listedSummary_other": "__TODO__",
-    "listedKept_zero": "__TODO__",
-    "listedKept_one": "__TODO__",
-    "listedKept_two": "__TODO__",
-    "listedKept_few": "__TODO__",
-    "listedKept_many": "__TODO__",
-    "listedKept_other": "__TODO__"
+    "dayUnplaced": "مسح مباريات هذا اليوم بلا ملعب",
+    "dayUnplayed": "مسح مباريات هذا اليوم غير الملعوبة",
+    "dayUnplacedSummary_zero": "ستُعاد إلى «غير مجدولة» {{count}} مباريات بتاريخ {{date}} لم توضع على ملعب. لن تتغير المباريات الموجودة على الملاعب أو الجارية أو المكتملة.",
+    "dayUnplacedSummary_one": "ستُعاد إلى «غير مجدولة» {{count}} مباراة بتاريخ {{date}} لم توضع على ملعب. لن تتغير المباريات الموجودة على الملاعب أو الجارية أو المكتملة.",
+    "dayUnplacedSummary_two": "ستُعاد إلى «غير مجدولة» {{count}} مباراتان بتاريخ {{date}} لم توضعا على ملعب. لن تتغير المباريات الموجودة على الملاعب أو الجارية أو المكتملة.",
+    "dayUnplacedSummary_few": "ستُعاد إلى «غير مجدولة» {{count}} مباريات بتاريخ {{date}} لم توضع على ملعب. لن تتغير المباريات الموجودة على الملاعب أو الجارية أو المكتملة.",
+    "dayUnplacedSummary_many": "ستُعاد إلى «غير مجدولة» {{count}} مباراة بتاريخ {{date}} لم توضع على ملعب. لن تتغير المباريات الموجودة على الملاعب أو الجارية أو المكتملة.",
+    "dayUnplacedSummary_other": "ستُعاد إلى «غير مجدولة» {{count}} مباراة بتاريخ {{date}} لم توضع على ملعب. لن تتغير المباريات الموجودة على الملاعب أو الجارية أو المكتملة.",
+    "dayUnplayedSummary_zero": "ستُمسح {{count}} مباريات في {{date}} لم تبدأ بعد، سواء كانت على ملعب أم لا. يُحتفظ بالمباريات الجارية أو المكتملة.",
+    "dayUnplayedSummary_one": "ستُمسح {{count}} مباراة في {{date}} لم تبدأ بعد، سواء كانت على ملعب أم لا. يُحتفظ بالمباريات الجارية أو المكتملة.",
+    "dayUnplayedSummary_two": "ستُمسح {{count}} مباراتان في {{date}} لم تبدآ بعد، سواء كانتا على ملعب أم لا. يُحتفظ بالمباريات الجارية أو المكتملة.",
+    "dayUnplayedSummary_few": "ستُمسح {{count}} مباريات في {{date}} لم تبدأ بعد، سواء كانت على ملعب أم لا. يُحتفظ بالمباريات الجارية أو المكتملة.",
+    "dayUnplayedSummary_many": "ستُمسح {{count}} مباراة في {{date}} لم تبدأ بعد، سواء كانت على ملعب أم لا. يُحتفظ بالمباريات الجارية أو المكتملة.",
+    "dayUnplayedSummary_other": "ستُمسح {{count}} مباراة في {{date}} لم تبدأ بعد، سواء كانت على ملعب أم لا. يُحتفظ بالمباريات الجارية أو المكتملة.",
+    "exitBulkMode": "اخرج من الوضع الجماعي لاستخدام إجراءات المسح",
+    "listedTitle": "مسح المباريات المدرجة",
+    "listedTip": "إعادة المباريات المدرجة التي لم تبدأ إلى «غير مجدولة»",
+    "listedSummary_zero": "ستُعاد {{count}} مباريات مدرجة بتاريخ {{date}} إلى «غير مجدولة».",
+    "listedSummary_one": "ستُعاد {{count}} مباراة مدرجة بتاريخ {{date}} إلى «غير مجدولة».",
+    "listedSummary_two": "ستُعاد {{count}} مباراتان مدرجتان بتاريخ {{date}} إلى «غير مجدولة».",
+    "listedSummary_few": "ستُعاد {{count}} مباريات مدرجة بتاريخ {{date}} إلى «غير مجدولة».",
+    "listedSummary_many": "ستُعاد {{count}} مباراة مدرجة بتاريخ {{date}} إلى «غير مجدولة».",
+    "listedSummary_other": "ستُعاد {{count}} مباراة مدرجة بتاريخ {{date}} إلى «غير مجدولة».",
+    "listedKept_zero": "تحتفظ {{count}} مباريات مدرجة بجدولها لأنها جارية أو مكتملة.",
+    "listedKept_one": "تحتفظ {{count}} مباراة مدرجة بجدولها لأنها جارية أو مكتملة.",
+    "listedKept_two": "تحتفظ {{count}} مباراتان مدرجتان بجدولهما لأنهما جاريتان أو مكتملتان.",
+    "listedKept_few": "تحتفظ {{count}} مباريات مدرجة بجدولها لأنها جارية أو مكتملة.",
+    "listedKept_many": "تحتفظ {{count}} مباراة مدرجة بجدولها لأنها جارية أو مكتملة.",
+    "listedKept_other": "تحتفظ {{count}} مباراة مدرجة بجدولها لأنها جارية أو مكتملة."
   },
   "gridActions": {
     "minWidth": "أقل عرض",
@@ -5809,8 +5809,8 @@
     "plan": "الخطة",
     "discardChanges": "تجاهل التغييرات غير المحفوظة؟",
     "discard": "تجاهل",
-    "queue": "__TODO__",
-    "queueTodayOnly": "__TODO__"
+    "queue": "قائمة الانتظار",
+    "queueTodayOnly": "تعرض قائمة الانتظار مباريات اليوم فقط"
   },
   "linkedTournaments": {
     "intro": "البطولات التي تتشارك هذا المرفق. الربط يجعل جداولها تراعي بعضها البعض على الملاعب المشتركة.",
@@ -5824,7 +5824,7 @@
     "desktopNotifications": " إشعارات سطح المكتب",
     "serverUrl": "عنوان الخادم",
     "workOffline": " العمل دون اتصال",
-    "scheduleQueue": "__TODO__"
+    "scheduleQueue": "قائمة انتظار الجدولة"
   },
   "venueDetail": {
     "noCourts": "لا توجد ملاعب في هذا المكان بعد.",
@@ -5855,7 +5855,7 @@
     "outOfDate": "غير محدَّث",
     "outOfDateSince": "غير محدَّث · آخر تحديث {{time}}",
     "outOfDateAction": "هذه النسخة متأخرة عن الخادم. انقر لتحميل أحدث نسخة.",
-    "loadLatest": "__TODO__"
+    "loadLatest": "تحميل أحدث التغييرات من الخادم"
   },
   "mutationPrompts": {
     "modify": "تعديل؟",
@@ -6324,59 +6324,59 @@
     "deletedByAnother": "أزال مستخدم آخر القرعة التي كنت تعرضها."
   },
   "publicTournaments": {
-    "heading": "__TODO__",
-    "openPublic": "__TODO__",
-    "opensInNewTab": "__TODO__",
-    "loading": "__TODO__",
-    "inProgress": "__TODO__",
-    "upcoming": "__TODO__",
-    "noneInProgress": "__TODO__",
-    "noneUpcoming": "__TODO__",
-    "failed": "__TODO__",
-    "retry": "__TODO__"
+    "heading": "البطولات العامة",
+    "openPublic": "فتح الموقع العام",
+    "opensInNewTab": "يُفتح في علامة تبويب جديدة",
+    "loading": "جارٍ تحميل البطولات العامة…",
+    "inProgress": "قيد التقدم اليوم",
+    "upcoming": "تبدأ خلال الأيام الـ {{days}} القادمة",
+    "noneInProgress": "لا توجد بطولة منشورة قيد التقدم اليوم. انشر بطولة في TMX لإدراجها هنا.",
+    "noneUpcoming": "لا توجد بطولة منشورة تبدأ خلال الأيام الـ {{days}} القادمة.",
+    "failed": "تعذّر تحميل البطولات العامة. قد تكون خدمة البحث غير متاحة.",
+    "retry": "إعادة المحاولة"
   },
   "queue": {
     "columns": {
-      "waiting": "__TODO__",
-      "onCourt": "__TODO__",
-      "completed": "__TODO__"
+      "waiting": "في الانتظار",
+      "onCourt": "في الملعب",
+      "completed": "مكتملة"
     },
     "sorts": {
-      "court": "__TODO__",
-      "finishingNext": "__TODO__",
-      "finish": "__TODO__",
-      "competitiveness": "__TODO__"
+      "court": "حسب الملعب",
+      "finishingNext": "الأقرب إلى الانتهاء",
+      "finish": "ترتيب الانتهاء",
+      "competitiveness": "شدة التنافس"
     },
     "actions": {
-      "score": "__TODO__",
-      "call": "__TODO__",
-      "court": "__TODO__",
-      "uncall": "__TODO__",
-      "moveUp": "__TODO__",
-      "moveDown": "__TODO__"
+      "score": "النتيجة",
+      "call": "نداء",
+      "court": "الملعب",
+      "uncall": "إلغاء النداء",
+      "moveUp": "نقل لأعلى",
+      "moveDown": "نقل لأسفل"
     },
-    "unassigned": "__TODO__",
-    "empty": "__TODO__",
-    "sort": "__TODO__",
-    "columnSwitch": "__TODO__",
-    "changed": "__TODO__",
-    "showPanel": "__TODO__",
-    "hidePanel": "__TODO__",
-    "forCourt": "__TODO__",
-    "pickCourt": "__TODO__",
-    "noCourt": "__TODO__",
-    "courtTaken": "__TODO__",
-    "finishing": "__TODO__",
-    "aboutMinutes": "__TODO__",
+    "unassigned": "بلا ملعب",
+    "empty": "لا شيء هنا",
+    "sort": "فرز",
+    "columnSwitch": "أعمدة قائمة الانتظار",
+    "changed": "تم التغيير",
+    "showPanel": "إظهار اللوحة",
+    "hidePanel": "إخفاء اللوحة",
+    "forCourt": "لـ {{court}}",
+    "pickCourt": "أي ملعب؟",
+    "noCourt": "لا يوجد ملعب شاغر",
+    "courtTaken": "لدى {{court}} بالفعل مباراة نودي عليها أو قيد اللعب. يقبل الملعب نداءً واحدًا في كل مرة.",
+    "finishing": "على وشك الانتهاء",
+    "aboutMinutes": "حوالي {{minutes}} دقيقة",
     "stats": {
-      "title": "__TODO__",
-      "completed": "__TODO__",
-      "remaining": "__TODO__",
-      "onCourt": "__TODO__",
-      "liveScores": "__TODO__",
-      "ofLive": "__TODO__",
-      "averageMatch": "__TODO__",
-      "minutes": "__TODO__"
+      "title": "اليوم",
+      "completed": "مكتملة",
+      "remaining": "متبقية",
+      "onCourt": "في الملعب",
+      "liveScores": "النتائج المباشرة",
+      "ofLive": "{{covered}} من {{live}}",
+      "averageMatch": "متوسط مدة المباراة",
+      "minutes": "{{minutes}} دقيقة"
     }
   }
 }
